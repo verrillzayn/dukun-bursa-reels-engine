@@ -1,0 +1,29 @@
+{
+  "inputHashes": "all 3 unchanged",
+  "audioSeconds": 140.88,
+  "audioRate": 1,
+  "audioTrimmed": false,
+  "compositionFrames": 4227,
+  "sceneBoundariesFrames": [
+    0,
+    540,
+    606,
+    819,
+    1119,
+    1362,
+    1488,
+    1740,
+    1962,
+    2151,
+    2502,
+    2697,
+    2874,
+    3282,
+    3564,
+    3816,
+    4227
+  ],
+  "scene01": "Opening function preserved; only composition continuation added",
+  "sceneCoverage": "continuous 0?4227 by sequence bounds",
+  "checks": "TypeScript and targeted ESLint passed; portability passed. Caption structure 261 words matches transcript. This assertion checks coverage arithmetic, not perceptual caption sync."
+}

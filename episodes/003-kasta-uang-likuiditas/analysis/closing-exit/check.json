@@ -1,0 +1,22 @@
+{
+  "id": "KastaUangReview",
+  "results": [
+    {
+      "frame": 4156,
+      "missingImages": []
+    },
+    {
+      "frame": 4174,
+      "missingImages": []
+    },
+    {
+      "frame": 4200,
+      "missingImages": []
+    },
+    {
+      "frame": 4225,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

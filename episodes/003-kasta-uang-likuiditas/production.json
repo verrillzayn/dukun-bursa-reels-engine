@@ -1,0 +1,97 @@
+{
+  "stage": "revision-02-preview-review",
+  "notes": [
+    "Analisis dan klasifikasi aset selesai; BoE/BIS dan brand diperoleh. BI/ECB serta referensi kreatif KONTEN 67 manual_required. Audio 140,88 detik pada 1x; target outline 120 detik perlu dibahas. Menunggu diskusi pengguna sebelum storyboard/implementasi. Lihat analysis/production-analysis.md dan assets/asset-plan.md.",
+    "Audio final 140,88 detik pada 1x diprioritaskan atas batas dokumen. Arah visual disetujui pengguna, belum ada izin implementasi. ECB berhasil via agent-browser; BoE/BIS/brand tersedia. BI manual_required setelah PDF dan homepage ERR_CONNECTION_RESET. Referensi kreatif KONTEN 67 opsional belum tersedia.",
+    "BI PDF 10 halaman diterima dari pengguna dan diperiksa. Tabel 1 halaman 1 cocok dengan outline; angka September sementara, M0 adjusted harus dibedakan dari M0 biasa. BI/ECB/BoE/BIS dan brand tersedia. Referensi kreatif KONTEN 67 opsional belum tersedia. Arah visual disetujui; audio 140,88 detik pada 1x. Siap menyusun storyboard setelah arahan lanjut; belum implementasi/render.",
+    "Audit scene 02?16 complete. Authentic rupiah banknote and coin photos manual_required; conceptual mechanisms and decor native, evidence and brand acquired. No implementation changes. Conditional full implementation authorization recorded.",
+    "Full preview implemented after user supplied currency illustrations and directly authorized continuation. TypeScript, targeted lint, portability and caption structure pass. Selected Studio frames and playback checked. Human listening verification of all caption words remains incomplete; see analysis/caption-targeted-review.json.",
+    "Revision 02: chapter palette continuity, texture, camera and overlapping transitions implemented; giant decorative lettering removed; ownership/payment/component/credit/withdrawal/production diagrams rebuilt. Targeted checks pass after one correction cycle. No final approval/export. See analysis/revision-02-checks.json."
+  ],
+  "approvals": [
+    {
+      "date": "2026-11-18",
+      "scope": "visual direction only",
+      "wording": "Untuk arah visual, gue aman sih.",
+      "implementationApproved": false
+    },
+    {
+      "date": "2026-11-18",
+      "scope": "storyboard creation",
+      "wording": "Lanjut, Bro, ke storyboard."
+    },
+    {
+      "date": "2026-11-18",
+      "scope": "scene 01 implementation only, full audio and black remainder",
+      "wording": "Sekalian aja ya, bro, lo generate scene pertama. Pakai juga audionya, tapi audionya nggak usah dipotong. Jadi, nanti scene pertama, lalu sisanya layar hitam aja.",
+      "renderApproved": false
+    },
+    {
+      "date": "2026-11-18",
+      "scope": "scene 02–16 implementation after asset audit complete; preserve scene 01",
+      "wording": "Gue mengizinkan implementasi scene 02–16 sesuai storyboard setelah tahap audit aset selesai. Kerjakan sampai preview episode lengkap siap direview di Remotion Studio. Jangan render/export.",
+      "implementationApproved": true,
+      "conditionalOn": "required assets supplied or user decision",
+      "renderApproved": false
+    },
+    {
+      "date": "2026-11-18",
+      "scope": "user-supplied illustrated banknotes and coin replace requested photographs; full scene 02–16 implementation",
+      "wording": "Gue ngerasa itu lebih cocok daripada foto atau gambar uang asli. Dan uang koin seribu juga udah. Lo boleh langsung implementasi.",
+      "implementationApproved": true,
+      "renderApproved": false
+    }
+  ],
+  "decisions": {
+    "durationSeconds": 140.88,
+    "audioRate": 1,
+    "durationAuthority": "original final audio; overrides document limits",
+    "nextAction": "User reviews revised transitions, camera, chapter palette and explanation diagrams in full Studio preview. No export.",
+    "assetDecision": "Use user-supplied rupiah illustrations and coin; photo requirement superseded.",
+    "scene01": "Content and reduced liquidity motion preserved; outgoing black fade removed and lifetime extended 0.55 s for transition.",
+    "palette": "Sage textured scenes 02–08 and 13–15; ink 09–12 and closing; connected reveals at chapter boundaries."
+  },
+  "preview": {
+    "url": "http://localhost:3000/KastaUangReview",
+    "visualEndSeconds": 140.88,
+    "blackFromFrame": null,
+    "durationInFrames": 4227,
+    "audioTrimmed": false,
+    "audioPlaybackRate": 1,
+    "fullEpisode": true
+  },
+  "feedback": [
+    {
+      "date": "2026-11-18",
+      "scope": "scene 01",
+      "wording": "gue udah suka animasinya. Tapi ada beberapa timing animasi yang masih kerasa statis ... background ... masih terlalu polos ... namanya likuiditas ... revealnya serta timing juga flat",
+      "status": "revision_implemented_pending_review"
+    },
+    {
+      "date": "2026-11-18",
+      "scope": "Namanya likuiditas",
+      "wording": "ini udah bagus ... malah terlalu over efek-efek animasinya. Khususnya ... namanya likuiditas",
+      "status": "reduced_motion_pending_review"
+    },
+    {
+      "date": "2026-11-18",
+      "scope": "full episode transitions, camera, palette and explanatory diagrams",
+      "wording": "Transisi masih belum ngelihat yang wow; pelajari ref-001 awal–5, ref-002 timing natural, ref-003 pergantian background. Masih lack of camera movement; text decoration hilangkan atau turunkan opacity; posisi elemen masih salah dan kurang membantu menjelaskan.",
+      "status": "revision_implemented_pending_user_review",
+      "evidence": "analysis/revision-02-reference/findings.md"
+    }
+  ],
+  "verification": {
+    "typeScript": "pass",
+    "episodeEslint": "pass",
+    "portability": "pass",
+    "inputHashes": "unchanged",
+    "captionStructure": "261 words, transcript match, valid intervals",
+    "captionListeningVerified": false,
+    "visualEvidence": "analysis/revision-02-fix/fix-contact.jpg",
+    "renderExport": false,
+    "editorDiagnostics": "pass",
+    "revisionChecks": "analysis/revision-02-checks.json",
+    "captionData": "unchanged; prior structure check reused"
+  }
+}

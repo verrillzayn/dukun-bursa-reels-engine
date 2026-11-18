@@ -1,0 +1,93 @@
+{
+  "episodeId": "003-kasta-uang-likuiditas",
+  "sequence": 3,
+  "productionState": "revision-02-preview-review",
+  "finalApproval": null,
+  "summary": "Episode lengkap direvisi atas kritik transisi, kamera, latar light/dark dan diagram. Palet per bab, overlap/foreground/reveal, kamera dengan hold dan diagram relasi baru siap review. Audio utuh; belum ada persetujuan final/export. Verifikasi dengar caption penuh masih tertunda.",
+  "findings": [
+    {
+      "scope": "duration priority",
+      "status": "requested_change",
+      "summary": "Pengguna menegaskan audio selalu mengalahkan batas durasi dokumen; AGENTS diperjelas.",
+      "evidence": "evidence.md#duration"
+    },
+    {
+      "scope": "water-flow and balance-sheet visual direction",
+      "status": "documented_approval",
+      "summary": "Arah visual diterima; tidak mencakup implementasi atau final episode.",
+      "evidence": "evidence.md#visual-direction"
+    },
+    {
+      "scope": "scene 01 base animation",
+      "status": "explicit_like",
+      "summary": "Pengguna: gue udah suka animasinya; tetap meminta revisi timing dan dekor. Bukan persetujuan final scene.",
+      "evidence": "evidence.md#scene-01-revision"
+    },
+    {
+      "scope": "scene 01 timing, background and liquidity",
+      "status": "requested_change",
+      "summary": "Timing terasa statis/flat, background kurang dekor, reveal Likuiditas terlalu polos.",
+      "evidence": "evidence.md#scene-01-revision"
+    },
+    {
+      "scope": "native decor and liquidity orb revision",
+      "status": "reported_fixed",
+      "summary": "Dekor berlapis, aksen kamera, orb cair dan overshoot diimplementasikan; menunggu user review.",
+      "evidence": "../../../episodes/003-kasta-uang-likuiditas/production.md"
+    },
+    {
+      "scope": "Namanya likuiditas revised animation",
+      "status": "requested_change",
+      "summary": "Revisi dinilai bagus tetapi efek berlebihan khususnya Likuiditas; kurangi gerak lokal, bukan menghapus dekor seluruh scene.",
+      "evidence": "evidence.md#liquidity-restraint"
+    },
+    {
+      "scope": "scene 02?16 conditional continuation",
+      "status": "documented_approval",
+      "summary": "Pengguna mengizinkan implementasi setelah audit aset, meminta berhenti jika perlu aset tambahan. Foto rupiah kertas dan koin manual_required.",
+      "evidence": "../../../episodes/003-kasta-uang-likuiditas/assets/scene-02-16-audit.md"
+    },
+    {
+      "scope": "full implementation with user currency illustrations",
+      "status": "reported_fixed",
+      "summary": "Scene 02–16 diselesaikan setelah pengguna mengganti kebutuhan foto dengan ilustrasi dan mengizinkan langsung implementasi. Pemeriksaan terarah dan kode lulus; hasil belum dinilai pengguna.",
+      "evidence": "../../../episodes/003-kasta-uang-likuiditas/production.md"
+    },
+    {
+      "scope": "full episode transition and explanation feedback",
+      "status": "requested_change",
+      "summary": "Pengguna meminta studi ref-001 0–5, ref-002 timing dan ref-003 pergantian background. Mengkritik pergantian palet yang mengganggu, kurang kamera, dekor teks dan diagram yang kurang menjelaskan.",
+      "evidence": "evidence.md#revision-02-transitions-and-explanations"
+    },
+    {
+      "scope": "revision 02 implementation",
+      "status": "reported_fixed",
+      "summary": "Palet per bab, reveal/overlap dan foreground, kamera membaca, ghost lettering dihapus, diagram dibangun ulang. Cek terarah lulus setelah satu siklus koreksi; belum dinilai pengguna.",
+      "evidence": "../../../episodes/003-kasta-uang-likuiditas/production.md"
+    },
+    {
+      "scope": "music level and tactile SFX",
+      "status": "requested_change",
+      "summary": "User asked to lower the background music and keep the existing transition whooshes, while adding only a few tactile, mechanical or clicky cues to important elements.",
+      "evidence": "evidence.md#audio-revision"
+    },
+    {
+      "scope": "music level and tactile SFX revision",
+      "status": "reported_fixed",
+      "summary": "Music gain lowered to 0.05. Selected tactile cues added for major diagram and money movements. User review is pending; no final approval or export.",
+      "evidence": "../../../episodes/003-kasta-uang-likuiditas/analysis/audio-map.md"
+    },
+    {
+      "scope": "closing ambiguity and exit",
+      "status": "requested_change",
+      "summary": "User questioned the unlabeled green branch in the closing frame, asked to remove it if unnecessary, and requested an exit animation.",
+      "evidence": "evidence.md#closing-ambiguity-and-exit"
+    },
+    {
+      "scope": "closing ambiguity and exit revision",
+      "status": "reported_fixed",
+      "summary": "Unlabeled branch removed. Closing fades after narration and the logo travels from upper-left to center while scaling up. Frames captured for review; no final approval or export.",
+      "evidence": "../../../episodes/003-kasta-uang-likuiditas/analysis/closing-exit"
+    }
+  ]
+}

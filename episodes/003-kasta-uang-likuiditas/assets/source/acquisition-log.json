@@ -1,0 +1,79 @@
+[
+  {
+    "file": "bi-m2-september-2026.pdf",
+    "url": "https://www.bi.go.id/id/publikasi/laporan/Documents/M2-September-2026.pdf",
+    "retrievedAt": "2026-11-18T09:33:06.949840+00:00",
+    "status": "manual_required",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "file": "boe-money-creation.html",
+    "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+    "retrievedAt": "2026-11-18T09:33:07.243350+00:00",
+    "finalUrl": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 77209,
+    "status": "acquired"
+  },
+  {
+    "file": "ecb-monetary-aggregates.html",
+    "url": "https://data.ecb.europa.eu/methodology/what-are-monetary-aggregates",
+    "retrievedAt": "2026-11-18T09:33:07.718361+00:00",
+    "status": "manual_required",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>"
+  },
+  {
+    "file": "bis-bulletin-67.html",
+    "url": "https://www.bis.org/publ/bisbull67.pdf",
+    "retrievedAt": "2026-11-18T09:33:08.496357+00:00",
+    "finalUrl": "https://www.bis.org/publications/bulletin-67-does-money-growth-help-explain-recent-inflation-surge",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 128073,
+    "status": "acquired"
+  },
+  {
+    "file": "boe-money-creation.pdf",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf",
+    "finalUrl": "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf",
+    "status": "acquired",
+    "bytes": 229146,
+    "sha256": "cfc4a6262631e7b5582a427aec1215c1568f240c45d54696bb9a2093992b62b2"
+  },
+  {
+    "file": "bis-bulletin-67.pdf",
+    "url": "https://www.bis.org/publications/bulletin-67-does-money-growth-help-explain-recent-inflation-surge.pdf",
+    "finalUrl": "https://www.bis.org/publications/bulletin-67-does-money-growth-help-explain-recent-inflation-surge.pdf",
+    "status": "acquired",
+    "bytes": 928065,
+    "sha256": "10d90e52958fb670393e18393572e5e6e7c5ba11e8739c9e85becc452e02e692"
+  },
+  {
+    "file": "ecb-monetary-aggregates.html",
+    "url": "https://data.ecb.europa.eu/methodology/what-are-monetary-aggregates",
+    "retrievedAt": "2026-11-18T09:51:30.466310+00:00",
+    "method": "agent-browser rendered DOM body capture, not original HTTP response",
+    "status": "acquired",
+    "sha256": "16a9b7b7bf547d808e30209b9ef842bf4b295392a2a48ac388292d19006b6634",
+    "verified": "Euro-area M3 includes M2, repos, MMF shares/units and MFI debt securities up to two years."
+  },
+  {
+    "file": "bi-m2-september-2026.pdf",
+    "url": "https://www.bi.go.id/id/publikasi/laporan/Documents/M2-September-2026.pdf",
+    "retrievedAt": "2026-11-18T09:51:30.466310+00:00",
+    "method": "agent-browser",
+    "status": "manual_required",
+    "error": "ERR_CONNECTION_RESET for PDF and https://www.bi.go.id homepage"
+  },
+  {
+    "file": "M2-September-2026.pdf",
+    "status": "acquired",
+    "method": "user supplied local PDF; text inspected",
+    "retrievedAt": "2026-11-18T09:54:19.227406+00:00",
+    "claimedSourceUrl": "https://www.bi.go.id/id/publikasi/laporan/Documents/M2-September-2026.pdf",
+    "bytes": 4838624,
+    "sha256": "ee4fb5ffae2cc9b60ab5ed80d1b2d0824d85c7ebb073e736c1fdfcf4ef3a9bd1",
+    "pages": 10,
+    "verifiedContent": "September 2026 title and page 1 Table 1 match outline: M2 10587.9 trillion rupiah, 8.3% yoy; M1 6029.3; currency outside banks 1233.7. September figures provisional. M0 adjusted is distinct from unadjusted M0.",
+    "originNote": "Official URL could not be independently retrieved; PDF supplied by user."
+  }
+]

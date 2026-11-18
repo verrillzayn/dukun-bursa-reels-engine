@@ -1,0 +1,107 @@
+{
+  "stage": "revision-02-preview-review",
+  "sequences": [
+    {
+      "name": "02 Money as water",
+      "from": 540,
+      "duration": 83
+    },
+    {
+      "name": "03 M0 cash and bank reserves",
+      "from": 606,
+      "duration": 229
+    },
+    {
+      "name": "04 M1 public spendable money",
+      "from": 819,
+      "duration": 317
+    },
+    {
+      "name": "05 M2 Indonesia",
+      "from": 1119,
+      "duration": 260
+    },
+    {
+      "name": "06 Authentic BI evidence",
+      "from": 1362,
+      "duration": 143
+    },
+    {
+      "name": "07 M3 euro area",
+      "from": 1488,
+      "duration": 269
+    },
+    {
+      "name": "08 Jurisdictions and reserves",
+      "from": 1740,
+      "duration": 239
+    },
+    {
+      "name": "09 Origin of new money",
+      "from": 1962,
+      "duration": 206
+    },
+    {
+      "name": "10 Credit creates a deposit and liability",
+      "from": 2151,
+      "duration": 368
+    },
+    {
+      "name": "11 Capital liquidity and risk",
+      "from": 2502,
+      "duration": 212
+    },
+    {
+      "name": "12 Cash withdrawals",
+      "from": 2697,
+      "duration": 194
+    },
+    {
+      "name": "13 Rates business and investment",
+      "from": 2874,
+      "duration": 425
+    },
+    {
+      "name": "14 M2 is no stock market guarantee",
+      "from": 3282,
+      "duration": 299
+    },
+    {
+      "name": "15 Circulation and production",
+      "from": 3564,
+      "duration": 269
+    },
+    {
+      "name": "16 Wangsit closing and final hold",
+      "from": 3816,
+      "duration": 411
+    }
+  ],
+  "coverage": "Continuous through frame 4226; outgoing scenes overlap incoming by about 0.55 s",
+  "audio": {
+    "durationSeconds": 140.88,
+    "rate": 1,
+    "trimmed": false,
+    "inputHashes": "all unchanged"
+  },
+  "captionData": "Unchanged in this revision; reuse prior structure validation, full listening still pending",
+  "codeChecks": "TypeScript, targeted ESLint and editor diagnostics passed",
+  "visualEvidence": [
+    "revision-02-preview/diagrams-contact.jpg",
+    "revision-02-preview/transitions-contact.jpg",
+    "revision-02-fix/fix-contact.jpg"
+  ],
+  "playback": [
+    {
+      "fromSeconds": 26.5,
+      "observedAtSeconds": 50.2
+    },
+    {
+      "fromSeconds": 64.2,
+      "observedAtSeconds": 101.733333
+    }
+  ],
+  "runtimeErrors": [],
+  "fixCycles": 1,
+  "renderExport": false
+}

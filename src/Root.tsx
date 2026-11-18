@@ -1,4 +1,5 @@
 import {AbsoluteFill, Composition, Img, staticFile} from 'remotion';
+import {KastaUangReview} from '../episodes/003-kasta-uang-likuiditas/implementation/Opening';
 
 // A setup check, not an episode or reusable scene template.
 const SetupCheck = () => (
@@ -8,5 +9,8 @@ const SetupCheck = () => (
 );
 
 export const RemotionRoot = () => (
+  <>
   <Composition id="SetupCheck" component={SetupCheck} durationInFrames={30} fps={30} width={1080} height={1920} />
+  <Composition id="KastaUangReview" component={KastaUangReview} durationInFrames={4227} fps={30} width={1080} height={1920} />
+  </>
 );

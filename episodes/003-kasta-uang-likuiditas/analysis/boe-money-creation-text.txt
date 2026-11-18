@@ -1,0 +1,305 @@
+Money creation in the modern economy | Bank of England – the UK's central bank
+var CheckCookies = {
+		getCookie: function (cname) {
+			var name = cname + "=";
+			var decodedCookie = decodeURIComponent(document.cookie);
+			var ca = decodedCookie.split(';');
+			for (var i = 0; i < ca.length; i++) {
+				var c = ca[i];
+				while (c.charAt(0) === ' ') {
+					c = c.substring(1);
+				}
+				if (c.indexOf(name) === 0) {
+					return c.substring(name.length, c.length);
+				}
+			}
+			return "";
+		}
+	};
+	var SetAnalytics = {
+		setTagManager: function () {
+			var hasConsentAnalytics = CheckCookies.getCookie('boeconsent');
+			if (hasConsentAnalytics === "analytics") {
+				(function (w, d, s, l, i) {
+					w[l] = w[l] || []; w[l].push({
+						'gtm.start':
+							new Date().getTime(), event: 'gtm.js'
+					}); var f = d.getElementsByTagName(s)[0],
+						j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+							'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+				})(window, document, 'script', 'dataLayer', 'GTM-5H35J9');
+			}
+		},
+	}
+	SetAnalytics.setTagManager();
+var el = document.getElementsByTagName('html')[0];
+		if (el.classList) {
+			el.classList.remove('no-js');
+		} else {
+			el.className = el.className.replace('no-js', '');
+		}
+(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"rua.upush":"false","rua.cpush":"false","rua.upre":"false","rua.cpre":"false","rua.uprl":"false","rua.cprl":"false","rua.cprf":"false","rua.trans":"","rua.cook":"false","rua.ims":"false","rua.ufprl":"false","rua.cfprl":"false","rua.isuxp":"false","rua.texp":"norulematch","rua.ceh":"false","rua.ueh":"false","rua.ieh.st":"0"}]);
+!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="9R3WH-S6EDC-8JGQW-55286-CGTTF",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"9R3WH-S6EDC-8JGQW-55286-CGTTF",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=""=="true"?1:0,t="",n="tvk5i3tiiq2wy2x5odka-f-87b7eab0d-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"41","ak.cp":"445139","ak.ai":parseInt("286733",10),"ak.ol":"0","ak.cr":36,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"fb029e5","ak.r":51062,"ak.a2":e,"ak.m":"a","ak.n":"essl","ak.cport":13148,"ak.gh":"23.53.15.117","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1794994388","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==/alUQOMfcBymtSRKBrlT3fYzPEvvS0rIBinEduxogDEVYrwy6i6652XQ6+Bnmvn2wtjYuqEZQlta3O+qouTQZ6fMpxEFCF/T765mBAJkK1gU0Gudx0Uq5En9DVCyHX1VzRY+ti30LOF4N8+fXKdozfwo0kpDNUSRu5iWWEeqsKgYy7rNYYUeumexAMmxOupIGX0B5jP8k/BNRcwaK0Ut5Q614XpNnsiO+EyGITmjzBFlS/QJMHHfOBmeJRCWzMAawhdK5O1SmrADEWyXbO09n/bHkijb/bP2CqcwfsaInbkyQnl6y2/Id52SssRL67DbieRq7MM+8pJq7ERl1v0qWO0vJ5eXX7ZZA5IpnkKnBDZj/fikYyAtIuxTI843boM8lB2PgowY1Qq9wkAP1mGNLS5fcifo20ygfwfiswnjf24=","ak.pv":"360","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);
+Our use of cookies
+We use necessary cookies to make our site work. We’d also like to use some non-essential cookies (including third-party cookies) to help us improve the site. By clicking ‘Accept recommended settings’ on this banner, you accept our use of analytics cookies.   For more information on how these cookies work please see our
+Cookie policy
+.
+Accept recommended cookies
+Proceed with necessary cookies only
+Skip to main content
+Main menu
+Close main menu
+Topics
+Open Topics sub menu
+Back
+to main menu
+Banknotes
+Open Banknotes sub menu
+Back
+to main menu
+Counterfeit banknotes
+Current banknotes
+Damaged and contaminated banknotes
+Exchanging old banknotes
+Note Circulation Scheme
+Advice for retailers and businesses
+Scottish and Northern Ireland banknotes
+Using images of banknotes
+Wholesale cash supervision
+Withdrawn banknotes
+Careers
+Open Careers sub menu
+Back
+to main menu
+Application tips
+Career Returner Programme
+Future talent
+Our locations
+Research careers
+We value diversity and inclusion
+What we offer you
+Why you should join us
+Climate change
+Digital pound
+Education
+Open Education sub menu
+Back
+to main menu
+Competitions
+Education resources
+Research support programme
+Request a speaker for your school
+Financial stability
+Open Financial stability sub menu
+Back
+to main menu
+Digital Securities Sandbox (DSS)
+Financial market infrastructure supervision
+Operational resilience of the financial sector
+Resolution
+Trade Repository (TR) Data Collections
+Gold
+Markets
+Open Markets sub menu
+Back
+to main menu
+Bank of England Market Operations Guide
+Eligible collateral
+Fair and Effective Markets
+Foreign currency reserves
+Greening our Corporate Bond Purchase Scheme (CBPS)
+Market intelligence
+Money Markets Committee and UK Money Markets Code
+Settlement and collateral management
+SONIA interest rate benchmark
+The Sterling Bond Portfolio
+Transition from LIBOR to risk-free rates
+Monetary policy
+Open Monetary policy sub menu
+Back
+to main menu
+Inflation and the 2% target
+Quantitative easing
+Interest rates and Bank Rate
+Payments
+Open Payments sub menu
+Back
+to main menu
+Banking services
+CHAPS
+Payment and settlement
+Payments innovation
+Prudential regulation
+Open Prudential regulation sub menu
+Back
+to main menu
+Authorisations
+New Bank Start-up Unit
+New Insurer Start-up Unit
+Policy
+Prudential and Resolution Policy Index
+Regulatory reporting
+Our secondary objectives
+Supervision
+The Bank of England’s approach to enforcement
+Research
+Open Research sub menu
+Back
+to main menu
+Bank of England Agenda for Research, 2025-2028
+Fintech
+The Future of Finance - our response
+Research Visitor Programme
+Research funding and fellowships
+Researchers
+Statistics
+Open Statistics sub menu
+Back
+to main menu
+Banknote statistics
+Bankstats tables
+Data collection
+Exchange rates
+Gold statistics
+Research datasets
+Statistics requested by users
+Yield curves
+About
+Open About sub menu
+Back
+to main menu
+Get involved
+Open Get involved sub menu
+Back
+to main menu
+Citizens’ Forum
+Community Forum
+Partners
+Youth Voice
+Governance and funding
+Open Governance and funding sub menu
+Back
+to main menu
+Staff codes and policies
+History
+Our people
+Open Our people sub menu
+Back
+to main menu
+Agents
+Chief Cashiers
+Court of Directors
+Executive Directors
+Financial Policy Committee
+Financial Market Infrastructure Committee
+Governors
+Monetary Policy Committee
+Prudential Regulation Committee
+News and publications
+Open News and publications sub menu
+Back
+to main menu
+Events
+News and minutes
+Prudential regulation publications
+Publications
+Speeches
+Statistical releases
+Upcoming
+Museum
+Contact
+var cludo_engineId = 9479; 
+	var cludo_language = 'en'; 
+	var cludo_searchUrl = 'https://www.bankofengland.co.uk/search';
+Search
+Nothing searched for. Please enter a search term.
+Home
+Money creation in the modern economy
+Money creation in the modern economy
+Quarterly Bulletin 2014 Q1
+Published on  
+        14 March 2014
+By Michael McLeay, Amar Radia and Ryland Thomas of the Bank’s Monetary Analysis Directorate.
+This article explains how the majority of money in the modern economy is created by commercial banks making loans. Money creation in practice differs from some popular misconceptions — banks do not act simply as intermediaries, lending out deposits that savers place with them, and nor do they ‘multiply up’ central bank money to create new loans and deposits. The amount of money created in the economy ultimately depends on the monetary policy of the central bank. In normal times, this is carried out by setting interest rates. The central bank can also affect the amount of money directly through purchasing assets or ‘quantitative easing’.
+Money creation in the modern economy
+Money creation in the modern economy: Long-run data annex
+Play This short video, filmed in the Bank of England’s gold vaults, explains how money is created in the modern economy video
+Convert this page to PDF
+Other Quarterly Bulletin 2014 Q1 articles
+Publication // Quarterly Bulletin
+14 March 2014
+The Court of the Bank of England
+The Court of the Bank of England
+Publication // Quarterly Bulletin
+14 March 2014
+Dealing with a banking crisis: what lessons...
+Dealing with a banking crisis: what lessons can be learned from Japan’s experience?
+Publication // Quarterly Bulletin
+14 March 2014
+Markets and operations: December 2013 - March...
+Markets and operations: December 2013 - March 2014
+Publication // Quarterly Bulletin
+14 March 2014
+Money in the modern economy: an introduction
+Money in the modern economy: an introduction
+Publication // Quarterly Bulletin
+14 March 2014
+The role of business model analysis in the...
+The role of business model analysis in the supervision of insurers
+Publication // Quarterly Bulletin
+14 March 2014
+Monetary Policy Roundtable: December 2013
+Monetary Policy Roundtable: December 2013
+Publication // Quarterly Bulletin
+14 March 2014
+Curiosities from the vaults: a Bank miscellany
+Curiosities from the vaults: a Bank miscellany
+Publication // Quarterly Bulletin
+14 March 2014
+Nowcasting UK GDP growth
+Nowcasting UK GDP growth
+View more
+Other Quarterly Bulletin 2014 Q1 articles
+Back to top
+Follow us
+Follow us
+Connect with us on LinkedIn
+Follow us on Twitter
+Add us on Facebook
+Follow us on Instagram
+Follow us on Threads
+Follow us on TikTok
+Watch us on Youtube
+Find us on Flickr
+Museum
+Like the Bank of England museum on Facebook
+Follow the Bank of England museum on Instagram
+Follow the Bank of England museum on Threads
+Follow the Bank of England museum on TikTok
+Useful links
+Useful links
+About us
+Archive
+Careers
+Contact us
+Explainers
+FAQs
+Freedom of Information
+Glossary
+Museum
+Subscribe to emails
+Bank of England
+Threadneedle Street, London, EC2R 8AH
+Switchboard:
++44(0)20 3461 4444
+Enquiries:
++44(0)20 3461 4878
+Bank of England Museum
+Bartholomew Lane, London, EC2R 8AH
+Accessibility statement
+Cookies
+Cymraeg
+Legal
+Privacy
+Sitemap
+©2026 Bank of England

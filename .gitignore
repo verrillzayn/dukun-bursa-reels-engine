@@ -7,3 +7,4 @@ out/
 .env
 public/episodes/
 .DS_Store
+public/audio

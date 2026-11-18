@@ -1,0 +1,66 @@
+{
+  "id": "KastaUangReview",
+  "results": [
+    {
+      "frame": 565,
+      "missingImages": []
+    },
+    {
+      "frame": 795,
+      "missingImages": []
+    },
+    {
+      "frame": 1065,
+      "missingImages": []
+    },
+    {
+      "frame": 1335,
+      "missingImages": []
+    },
+    {
+      "frame": 1362,
+      "missingImages": []
+    },
+    {
+      "frame": 1380,
+      "missingImages": []
+    },
+    {
+      "frame": 2139,
+      "missingImages": []
+    },
+    {
+      "frame": 2157,
+      "missingImages": []
+    },
+    {
+      "frame": 2180,
+      "missingImages": []
+    },
+    {
+      "frame": 2625,
+      "missingImages": []
+    },
+    {
+      "frame": 3564,
+      "missingImages": []
+    },
+    {
+      "frame": 3570,
+      "missingImages": []
+    },
+    {
+      "frame": 3590,
+      "missingImages": []
+    },
+    {
+      "frame": 3840,
+      "missingImages": []
+    },
+    {
+      "frame": 4226,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

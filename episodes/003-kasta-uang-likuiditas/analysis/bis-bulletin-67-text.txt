@@ -1,0 +1,443 @@
+var _paq = _paq || [];(function(){var u=(("https:" == document.location.protocol) ? "https://bis.matomo.cloud/" : "http://bis.matomo.cloud/");_paq.push(["setSiteId", "11"]);_paq.push(["setTrackerUrl", u+"matomo.php"]);_paq.push(["setDoNotTrack", 1]);_paq.push(["setCookieDomain", ".www.bis.org"]);if (!window.matomo_search_results_active) {_paq.push(["trackPageView"]);}_paq.push(["setIgnoreClasses", ["no-tracking","colorbox"]]);_paq.push(["enableLinkTracking"]);var d=document,g=d.createElement("script"),s=d.getElementsByTagName("script")[0];g.type="text/javascript";g.defer=true;g.async=true;g.src=u+"matomo.js";s.parentNode.insertBefore(g,s);})();
+Does money growth help explain the recent inflation surge?
+Skip to main content
+Search
+Close search
+About
+Research & publications
+Committees
+Speeches
+Statistics
+Media & events
+About the BIS
+The BIS supports central banks' pursuit of monetary and financial stability through international cooperation.
+Careers at the BIS
+Governance & organisation
+Banking services
+Annual Report
+Annual General Meeting
+The Basel Process
+History
+Campus development project
+Legal information
+Financial Stability Institute
+Innovation Hub
+Cyber Resilience Coordination Centre
+Representative offices
+Office for the Americas
+Office for Asia and the Pacific
+Research & publications
+BIS research focuses on policy issues of core interest to the central bank and financial supervisory community.
+BIS authors
+Our authors publish economic analysis and research on monetary and financial stability issues.
+All publications
+Key reports
+Annual Economic Report
+Quarterly Review
+FSI publications
+BIS Bulletins
+BIS Papers
+BIS Working Papers
+BIS Open Tech
+Central Bank research hub
+About the Committees
+The BIS hosts committees engaged in standard setting & the pursuit of financial stability through the Basel Process.
+Basel Committee on Banking Supervision
+Committee on the Global Financial System
+Committee on Payments and Market Infrastructures
+Markets Committee
+Central Bank Governance Group
+Irving Fisher Committee
+Speeches
+The BIS publishes select speeches delivered by its senior management, focusing on topics that align with the organisation's mission.
+All speeches
+Management speeches
+Central bankers' speeches
+Speeches by speaker
+Pablo Hernández de Cos
+Andréa M Maechler
+Fernando Restoy
+Tao Zhang
+Alexandre Tombini
+Data Portal
+Access our statistics in the BIS Data Portal
+Overview
+Effects of financial regulations
+Media centre
+Contact the Media team
+Media releases
+All media releases
+Videos
+Media centre
+Photo gallery
+Podcasts
+Events
+All events
+Search
+Submit search
+Search
+Close search
+About
+Research & publications
+Committees
+Speeches
+Statistics
+Media & events
+Back
+About the BIS
+The BIS supports central banks' pursuit of monetary and financial stability through international cooperation.
+Governance & organisation
+Banking services
+Annual Report
+Annual General Meeting
+The Basel Process
+History
+Campus development project
+Legal information
+Financial Stability Institute
+Innovation Hub
+Cyber Resilience Coordination Centre
+Representative offices
+Office for the Americas
+Office for Asia and the Pacific
+Careers at the BIS
+Back
+Research & publications
+BIS research focuses on policy issues of core interest to the central bank and financial supervisory community.
+All publications
+Key reports
+Annual Economic Report
+Quarterly Review
+BIS Bulletins
+BIS Papers
+BIS Working Papers
+FSI publications
+BIS Open Tech
+Central Bank research hub
+BIS authors
+Our authors publish economic analysis and research on monetary and financial stability issues.
+Back
+About the Committees
+The BIS hosts committees engaged in standard setting & the pursuit of financial stability through the Basel Process.
+Basel Committee on Banking Supervision
+Committee on the Global Financial System
+Committee on Payments and Market Infrastructures
+Markets Committee
+Central Bank Governance Group
+Irving Fisher Committee
+Back
+Speeches
+The BIS publishes select speeches delivered by its senior management, focusing on topics that align with the organisation's mission.
+All speeches
+Speeches by speaker
+Pablo Hernández de Cos
+Andréa M Maechler
+Fernando Restoy
+Tao Zhang
+Alexandre Tombini
+Management speeches
+Central bankers' speeches
+Back
+Data Portal
+Access our statistics in the BIS Data Portal
+Overview
+Effects of financial regulations
+Back
+Media centre
+Contact the Media team
+Media releases
+All media releases
+Videos
+Media centre
+Photo gallery
+Podcasts
+Events
+All events
+Back
+Governance & organisation
+Overview
+Members
+Governance & oversight
+Values & culture
+Ethics & conduct, risk management & internal audit
+Financial information
+Back
+Banking services
+Overview
+Our customers
+Banking products & services
+Key reports
+Back
+History
+Overview
+Timelines
+BIS 90 Years exhibition
+BIS Historical Archive
+Back
+Campus development project
+Overview
+Architectural competition
+Exhibition
+Back
+Legal information
+Overview
+Administrative Tribunal
+Fraudulent schemes
+Hague Arbitral Tribunal
+Information for suppliers
+Shares withdrawal
+Back
+Financial Stability Institute
+About the FSI
+Policy work
+Capacity development
+Outreach programme
+Publications
+Speeches
+Events
+Back
+Innovation Hub
+About the Innovation Hub
+Projects
+Collaboration
+Innovation Network
+Publications
+News
+Back
+Office for the Americas
+About the Americas Office
+Consultative Council for the Americas
+Activities
+Visiting economists
+Publications
+News
+Back
+Office for Asia and the Pacific
+About the Asia Office
+Asian Consultative Council
+Activities
+Secondment programme
+Publications
+News
+Back
+Basel Committee on Banking Supervision
+About the BCBS
+Standards & guidelines
+Implementation
+Data & analysis
+Publications
+News
+Back
+Committee on the Global Financial System
+About the CGFS
+Publications
+Events
+Media releases
+Back
+Committee on Payments and Market Infrastructures
+About the CPMI
+Principles for FMIs
+Cross-border payments
+Digital innovation
+Statistics & glossary
+Publications
+News
+Back
+Markets Committee
+About the MC
+FX global code
+Compendium
+Publications
+Back
+Central Bank Governance Group
+About the CBGG
+Publications
+Back
+Irving Fisher Committee
+About the IFC
+Historical monetary & financial statistics
+Knowledge centre
+Publications
+Events
+Back
+Central bankers' speeches
+Overview
+Download speeches
+Back
+Effects of financial regulations
+Overview
+Capital and liquidity regulations
+Too-big-to-fail reforms
+Back
+Governance & oversight
+Board of directors
+Management
+Back
+Values & culture
+Our values
+Transparency
+Back
+News
+Speeches
+Media releases
+Events
+Videos
+Podcasts
+Back
+Activities
+Banking in the Americas
+Research for the Americas
+Back
+News
+Events
+Speeches
+Back
+Activities
+Outreach & engagement
+Banking services & risk management
+Asia office research
+Back
+News
+Speeches
+Media releases
+Events
+Back
+About the BCBS
+Overview
+Organisation & governance
+Work programme
+Policy development
+Charter
+History
+Back
+Standards & guidelines
+Background
+Basel Framework
+Consolidated Guidelines
+Back
+Implementation
+Regulatory Consistency Assessment Programme (RCAP)
+RCAP dashboard
+Evaluation
+Back
+Data & analysis
+Dashboards
+Basel III monitoring & QIS
+Countercyclical capital buffer (CCyB)
+Global systemically important banks (G-SIB)
+Back
+News
+Media releases
+Speeches
+Comments
+Events
+Back
+About the CGFS
+Overview
+Organisation & governance
+Mandate
+History
+Back
+About the CPMI
+Overview
+Organisation & governance
+Work programme
+Charter
+History
+Back
+Principles for FMIs
+Overview
+Monitoring PFMI implementation
+L1 assessments: online tracker
+L2 assessments: PFMI database
+Back
+Cross-border payments
+Overview
+Monitoring cross-border payments
+CPMI stakeholder engagement
+Back
+Statistics & glossary
+Statistics
+Glossary
+Back
+News
+Speeches
+Media releases
+Back
+About the MC
+Overview
+Organisation & governance
+History
+Back
+FX global code
+Overview
+Central Bank Register
+Back
+Compendium
+Overview
+Currency areas
+Elements
+Comparison
+Back
+About the CBGG
+Overview
+Organisation & governance
+Charter
+History
+Back
+About the IFC
+Overview
+Organisation & governance
+Terms of Reference
+History
+Search
+Submit search
+Home
+Research & publications
+Does money growth help explain the recent inflation surge?
+By
+Claudio Borio
+,
+Boris Hofmann
+and
+Egon Zakrajsek
+PDF (9 Pages)
+Type
+Publication
+Series
+BIS Bulletin 67
+Date Published
+26 January 2023
+Sources
+Bank for International Settlements
+Key takeaways
+The strength of the link between money growth and inflation depends on the inflation regime: it is one-to-one when inflation is high and virtually non-existent when it is low.
+A link can also be seen in the recent possible transition from a low- to a high-inflation regime. An upsurge in money growth preceded the inflation flare-up, and countries with stronger money growth saw markedly higher inflation.
+Looking at money growth would have helped to improve post-pandemic inflation forecasts, suggesting that its information value may have been neglected.
+The views expressed in this publication are those of the authors and do not necessarily reflect the views of the BIS or its member central banks.
+PDF (9 Pages)
+Additional files
+PDF
+Annex
+Authors
+Claudio Borio
+Former Head of the Monetary and Economic Department
+Boris Hofmann
+Head of Monetary Policy
+Monetary and Economic Department
+Egon Zakrajsek
+Former Senior Adviser
+About
+Careers
+Contact
+FAQ
+Legal information
+Cookies notice
+Copyright and permissions
+Privacy notice
+Terms and conditions
+Warning on fraudulent schemes
+Stay connected
+Sign up to receive email alerts
+BIS alerts
+{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/42671","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en","themeUrl":"themes\/custom\/bis"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"data":{"extlink":{"extTarget":false,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":false,"extTitleNoOverride":false,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"ext","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"www\\.bis\\.org","extInclude":"","extCssExclude":".nav a, .card-wrapper a","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"mailto","telClass":"tel","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":true,"extIconPlacement":"append","extPreventOrphan":true,"extFaLinkClasses":"icon-bx-link-external","extFaMailtoClasses":"icon-bx-envelope","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"icon-bx-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"user":{"uid":0,"permissionsHash":"4bb0ab6b14023982340e46deaa002226834b3b03c4d64a01a12147ff89351a1e"}}

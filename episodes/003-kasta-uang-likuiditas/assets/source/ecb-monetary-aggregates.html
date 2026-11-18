@@ -1,0 +1,948 @@
+﻿
+<a href="#main-content" class="visually-hidden focusable">
+  Skip to main content
+</a>
+
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+<style>
+	#advance-fake-overlay {
+		position: fixed;
+		display: none;
+		top: 0;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		height: 100vh;
+
+		border: 1px solid #979797;
+		opacity: 0.58;
+		background-color: #0B0A0A;
+
+		z-index: 10;
+	}
+
+	#advance-fake-modal {
+		position: fixed;
+		display: none;
+		top: 50%;
+		left: 49.5% !important;
+		transform: translate(-50%, -50%) !important;
+		opacity: 1;
+		background-color: #ffffff;
+		z-index: 100;
+		width: 90% !important;
+		height: 646px !important;
+		padding-top: 21px !important;
+		overflow-y: hidden;
+	}
+	.search-results-page {
+		overflow-x: hidden !important;
+	}
+	#advance-fake-overlay.show,
+	#advance-fake-modal.show {
+		display: block;
+	}
+</style>
+<div id="advance-fake-overlay"></div>
+<div id="advance-fake-modal">
+	<div class="ajax-progress ajax-progress-throbber ajax-progress-parent-selector">
+		<div class="throbber">&nbsp;</div>
+	</div>
+</div>
+ <script>
+  const currentUrlParams = new URLSearchParams(window.location.search);
+  let showModalExists = currentUrlParams.get('showDatasetModal');
+  if (showModalExists == 'true') {
+    let fakeOverlay = document.getElementById("advance-fake-overlay");
+    fakeOverlay.classList.add("show");
+    let fakeModal = document.getElementById("advance-fake-modal");
+    fakeModal.classList.add("show");
+  }
+</script>
+
+<div class="layout-container ">
+	<header role="banner" class="edp-page-header" data-once="headerSticky mainMenu">
+		
+		<div class="container">
+			<div class="header-top-wrapper">    <div class="logos-wrapper">
+  <div class="header-logo">
+          <a href="https://www.ecb.europa.eu" target="_blank" rel="home">
+        <img class="headerImg-mobile" src="/themes/custom/edp/assets/svg/logo.svg" alt="Home">
+      </a>
+      </div>
+  <div class="headerline-mobile d-block d-sm-block d-md-none"></div>
+  <div class="tag-line"><a href="/" rel="home">ECB Data Portal</a></div>
+</div>
+
+
+				<div class="user-account-wrapper">  
+<div class="language-switcher-language-url settings-tray-editable block block--languageswitcher" role="navigation" data-drupal-settingstray="editable">
+  
+  
+
+    <div class="language-switcher-wrapper">
+  <div class="header-icon-list">
+    
+<div class="cart-block">
+  <a href="/data-cart" class="empty-cart">Data Cart</a>
+  </div>
+  <div class="login-block login-image">
+    <a href="/user/login" class="user-login" data-once="edpLoginModal">Login</a>
+  </div>
+
+<div class="contacts-block">
+<a class="icon-text" href="https://data.ecb.europa.eu/help/contact-us" target="_blank" rel="noopener noreferrer">Contact us</a>
+
+</div>
+
+
+
+  </div>
+  </div>
+</div>
+
+</div>
+			</div>
+			<div class="header-wrapper">
+				<div class="header-menu">
+					<div class="hamburger">
+						<button id="hamburger-button" class="navbar-toggler" type="button" data-toggle="collapse" data-target="#openSecondaryMenu" aria-expanded="false" aria-label="Toggle navigation">
+							<div class="hamburger-button-content">
+								<span></span>
+								<span></span>
+								<span></span>
+								<span></span>
+							</div>
+						</button>
+						  
+
+
+      
+
+
+
+
+<div class="secondary-menu" data-once="secondaryMenu">
+																		<ul class="nav">
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/node/1" class="nav-link" data-drupal-link-system-path="node/1">Homepage</a>
+											</li>
+														<li class="nav-item secondary-menu-items  dropdown">
+																			              <div class="menu-link">
+                <a href="/key-figures" id="dropdown-menu-0" class="nav-link" data-drupal-link-system-path="node/964912">Key figures</a>
+                <span class="show-hide anchor-plus"></span>
+              </div>
+															<div class="dropdown-menu" aria-labelledby="dropdown-menu-0">
+									                  																			<ul class="nav">
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/key-figures/ecb-interest-rates-and-exchange-rates" class="nav-link" data-drupal-link-system-path="node/964913">ECB interest rates and exchange rates</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/key-figures/money-credit-and-banking" class="nav-link" data-drupal-link-system-path="node/4813945">Money, credit and banking</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/key-figures/non-bank-financial-corporations" class="nav-link" data-drupal-link-system-path="node/4813938">Non-bank financial corporations</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/key-figures/inflation-and-other-prices" class="nav-link" data-drupal-link-system-path="node/4896892">Inflation and other prices</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/main-figures/macroeconomic-and-sectoral-indicators" class="nav-link">Macroeconomic and sectoral indicators</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/key-figures/external-sector" class="nav-link" data-drupal-link-system-path="node/964919">External sector</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/key-figures/financial-markets-and-securities" class="nav-link" data-drupal-link-system-path="node/4813942">Financial Markets and Securities</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/key-figures/payments-statistics-indicators" class="nav-link" data-drupal-link-system-path="node/4813934">Payments statistics indicators</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/key-figures/supervisory-banking-data" class="nav-link" data-drupal-link-system-path="node/2783208">Supervisory banking data</a>
+											</li>
+							</ul>
+			
+								</div>
+																		</li>
+														<li class="nav-item secondary-menu-items  dropdown">
+																			              <div class="menu-link">
+                <a href="/data" id="dropdown-menu-0" class="nav-link" data-drupal-link-system-path="node/1026927">Browse data</a>
+                <span class="show-hide anchor-plus"></span>
+              </div>
+															<div class="dropdown-menu" aria-labelledby="dropdown-menu-0">
+									                  																			<ul class="nav">
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/data/data-categories" class="nav-link" data-drupal-link-system-path="node/1026945">Data categories</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/data/concepts" class="nav-link" data-drupal-link-system-path="node/1026946">Concepts</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/data/geographical-areas" class="nav-link" data-drupal-link-system-path="node/1026947">Geographical areas</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/data/datasets" class="nav-link" data-drupal-link-system-path="node/1026948">Datasets</a>
+											</li>
+							</ul>
+			
+								</div>
+																		</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/publications" class="nav-link" data-drupal-link-system-path="node/2046478">Publications</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/ecb-data-blog" class="nav-link" data-drupal-link-system-path="node/1026928">Blog</a>
+											</li>
+														<li class="nav-item secondary-menu-items active ">
+																			<a href="/methodology" class="nav-link" data-drupal-link-system-path="node/2045261">Methodology</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/currency-converter" class="nav-link" data-drupal-link-system-path="node/964911">Currency converter</a>
+											</li>
+														<li class="nav-item secondary-menu-items  ">
+																			<a href="/help/api/overview" class="nav-link" data-drupal-link-system-path="node/2045260">Help</a>
+											</li>
+							</ul>
+			
+		<div class="menu-buttons">
+    
+<div class="cart-block">
+  <a href="/data-cart" class="empty-cart">Data Cart</a>
+  </div>
+  <div class="login-block login-image">
+    <a href="/user/login" class="user-login" data-once="edpLoginModal">Login</a>
+  </div>
+
+<div class="contacts-block">
+<a class="icon-text" href="https://data.ecb.europa.eu/help/contact-us" target="_blank" rel="noopener noreferrer">Contact us</a>
+
+</div>
+
+
+
+	</div>
+</div>
+
+  
+
+
+					</div>
+					<a href="/" class="logo"></a>
+					  
+
+
+      
+
+
+
+
+<div class="main-menu-wrapper">
+      <ul class="nav-bar">
+                                  <li class="nav-item ">
+            <a href="/key-figures" data-drupal-link-system-path="node/964912">Key figures</a>
+          </li>
+                            <li class="nav-item ">
+            <a href="/data" data-drupal-link-system-path="node/1026927">Browse data</a>
+          </li>
+                            <li class="nav-item ">
+            <a href="/publications" data-drupal-link-system-path="node/2046478">Publications</a>
+          </li>
+                            <li class="nav-item ">
+            <a href="/ecb-data-blog" data-drupal-link-system-path="node/1026928">Blog</a>
+          </li>
+                            <li class="nav-item is-active">
+            <a href="/methodology" data-drupal-link-system-path="node/2045261">Methodology</a>
+          </li>
+                            <li class="nav-item ">
+            <a href="/currency-converter" data-drupal-link-system-path="node/964911">Currency converter</a>
+          </li>
+                            <li class="nav-item ">
+            <a href="/help/data/overview" data-drupal-link-system-path="node/2940109">Help</a>
+          </li>
+                  </ul>
+  </div>
+
+
+  
+
+
+																															
+<div id="homepage-search" data-props="eyJiZXR0ZXJfcmVzdWx0c19saW5rX3VybCI6Imh0dHBzOlwvXC9kYXRhLmVjYi5ldXJvcGEuZXVcL2hlbHBcL3NlYXJjaFwvaG93LWNhbi1pLXJlZmluZS1teS1zZWFyY2gtcmVzdWx0cyIsImJldHRlcl9yZXN1bHRzX2xpbmtfdGV4dCI6IkhvdyB0byBnZXQgYmV0dGVyIHJlc3VsdHMiLCJwb3B1bGFyX3dvcmRzIjpbIkluZmxhdGlvbiIsIkdEUCIsIk0zIiwiRXhjaGFuZ2UgcmF0ZXMiLCJOb24tcGVyZm9ybWluZyBsb2FucyJdLCJzZWFyY2hfcmVkaXJlY3RfcGFnZSI6Imh0dHBzOlwvXC9kYXRhLmVjYi5ldXJvcGEuZXVcL3NlYXJjaC1yZXN1bHRzIiwic2VhcmNoX3F1ZXJ5Ijoic2VhcmNoVGVybSIsInNlYXJjaF9xdWVyeV9sYXllciI6ImxheWVyVHlwZSIsImRlZmF1bHRfbGF5ZXIiOiJLTCIsImJyb3dzZV9ieSI6W3sibGFiZWwiOiJDYXRlZ29yaWVzIiwidXJsIjoiXC9kYXRhXC9kYXRhLWNhdGVnb3JpZXMifSx7ImxhYmVsIjoiQ29uY2VwdHMiLCJ1cmwiOiJcL2RhdGFcL2NvbmNlcHRzIn0seyJsYWJlbCI6Ikdlb2dyYXBoaWNhbCBhcmVhcyIsInVybCI6IlwvZGF0YVwvZ2VvZ3JhcGhpY2FsLWFyZWFzIn0seyJsYWJlbCI6IkRhdGFzZXRzIiwidXJsIjoiXC9kYXRhXC9kYXRhc2V0cyJ9XX0=" data-context="header_navigation"><div class=""><div><div class="searchComponentHeadWrapper"><div id="ecb-search" class="ecb-search-wrapper"><div class="searchbox"><input type="text" name="searchhead" class="searchbox-input"></div><button class="search-button"><i class="fa fa-search" aria-hidden="true"></i></button></div></div></div></div></div>
+
+																											</div>
+			</div>
+		</div>
+	</header>
+
+
+	
+
+	  
+  <div class="settings-tray-editable block block--breadcrumbs" data-drupal-settingstray="editable">
+
+  
+    
+
+      
+
+<div class="container">
+<div class="edp-breadcum d-sm-none d-md-block d-lg-block">
+  <nav aria-label="breadcrumb" class="">
+    <ol class="breadcrumb">
+              <li class="breadcrumb-item ">
+                      <a href="/">Home</a>
+                  </li>
+              <li class="breadcrumb-item ">
+                      <a href="/methodology">Methodology</a>
+                  </li>
+              <li class="breadcrumb-item ">
+                      <a href="/methodology/what-are-monetary-aggregates">What Are Monetary Aggregates?</a>
+                  </li>
+          </ol>
+  </nav>
+</div>
+</div>
+
+  
+  </div>
+
+
+
+	
+
+	
+
+	<main role="main">
+		<a id="main-content" tabindex="-1"></a>
+		
+		<div class="container">
+			  <div data-drupal-messages-fallback="" class="hidden"></div>
+
+
+		</div>
+					<div class="layout-content">
+				  
+<div>
+  <article about="/methodology/what-are-monetary-aggregates" class="node methodology-topic methodology-topic--full">
+    
+    
+
+          <div>
+        
+
+
+<div class="methodology-topic-page-wrapper">
+  
+
+
+ <div class="layout layout--edp_page_headline_layout">
+ <div class="containers-wrapper">
+    <div class="container social-block-removed">
+      <div class="layout layout--edp_page_headline_layout title-social-wrapper">
+        <div class="row">
+
+                    <div class="layout__region layout__region--header_left col-md-8 col-sm-10 col-10">
+                            
+<h1>What are monetary aggregates?</h1>
+
+                        </div>
+                             <div class="layout__region layout__region--header_right col-md-4 col-sm-2 col-2">
+             
+
+<div class="social-media-sharing" data-once="edpSocialPageShare">
+  <div class="icon-btn"></div>
+  <ul class="showData">
+                    <li class="show-li">
+        <a class="twitter share" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href),'twitter_share','width=600,height=400'); return false;" title="X">
+                      <img alt="X" src="https://data.ecb.europa.eu/themes/custom/edp/assets/svg/twitter-x.svg">
+                  </a>
+      </li>
+                <li class="show-li">
+        <a class="facebook-share share" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href),'facebook_share','width=600,height=400'); return false;" title="Facebook">
+                      <img alt="Facebook" src="https://data.ecb.europa.eu/themes/custom/edp/assets/svg/facebook.svg">
+                  </a>
+      </li>
+                <li class="show-li">
+        <a class="linkedin share" href="#" onclick="window.open('https://www.linkedin.com/shareArticle?url='+encodeURIComponent(window.location.href),'linkedin_share','width=600,height=400'); return false;" title="Linkedin">
+                      <img alt="Linkedin" src="https://data.ecb.europa.eu/themes/custom/edp/assets/svg/linkedin.svg">
+                  </a>
+      </li>
+                <li class="show-li">
+        <a class="email share" href="#" onclick="window.open('mailto:?subject= Check out this page in the ECB Data Portal&amp;body=’’' + encodeURIComponent(&quot;What are monetary aggregates?&quot;) +'’’ in the ECB Data Portal can be accessed via the following link: '+encodeURIComponent(window.location.href)); return false;" title="Email">
+                      <img alt="Email" src="https://data.ecb.europa.eu/themes/custom/edp/assets/svg/mail.svg">
+                  </a>
+      </li>
+      </ul>
+</div>
+
+
+           </div>
+                </div>
+     </div>
+   </div>
+   </div>
+   <div class="content-wrapper">
+     <div class="container">
+       <div class="row">
+                         </div>
+     </div>
+   </div>
+ </div>
+  <div class="methodology-content-outer-wrapper">
+    <div class="container">
+      <div class="methodology-content-wrapper">
+        <div class="methodology-content col-lg-8 col-md-12">
+          
+
+            <div class="methodology-topic__field-topic-description"><p><span>Money is crucial for a modern economy to function. Every day, people use money in one form or another to buy and sell goods and services, to pay and get paid for work, and to enter into and fulfil contracts.</span></p><p><span>Despite its importance and widespread use, there is no single definition of what money actually is. We tend to define it by its various functions: as a store of value, a unit of account and a medium of exchange. Money can be viewed as a special financial asset that everyone in the economy trusts. For more information about money, how it is created, the various forms it takes and its functions, see the explainer&nbsp;</span><a href="https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html"><span>What is Money?</span></a></p><p><span>In the euro area, three monetary aggregates are used to measure and analyse the amount of money in the economy: <strong>M1</strong>, <strong>M2</strong> and <strong>M3</strong>. These aggregates are primarily derived from the consolidated balance sheet of the monetary financial institution (MFI) sector, which can also be regarded as the money-issuing sector.&nbsp;</span></p><p><span>The monetary aggregates include short-term MFI liabilities to the money-holding sector (i.e. euro area residents other than MFIs and the central government), as well as deposits held with post offices and the central government, such as national savings accounts and Treasury accounts.</span></p><p><span>The types of liabilities included in the monetary aggregates are defined on the basis of liquidity – that is, how quickly and easily they can be converted into cash or used for payments.</span></p><ul><li><span><strong>M1 (narrow money)</strong> is the most liquid measure of money, comprising currency (banknotes and coins) in circulation and overnight deposits.</span></li><li><span><strong>M2 (intermediate money)</strong> includes M1 plus deposits with an agreed maturity of up to two years and deposits redeemable at notice of up to three months.</span></li><li><span><strong>M3 (broad money)</strong> includes M2 plus repurchase agreements, money market fund shares/units, and debt securities with a maturity of up to two years issued by MFIs.</span></li></ul><table><thead><tr><th><span><strong>Liabilities</strong></span></th><th><span><strong>M1</strong></span></th><th><span><strong>M2</strong></span></th><th><span><strong>M3</strong></span></th></tr></thead><tbody><tr><td><span>Currency in circulation</span></td><td><span>X</span></td><td><span>X</span></td><td><span>X</span></td></tr><tr><td><span>Overnight deposits</span></td><td><span>X</span></td><td><span>X</span></td><td><span>X</span></td></tr><tr><td><span>Deposits with an agreed maturity of up to two years</span></td><td>&nbsp;</td><td><span>X</span></td><td><span>X</span></td></tr><tr><td><span>Deposits redeemable at notice of up to three months</span></td><td>&nbsp;</td><td><span>X</span></td><td><span>X</span></td></tr><tr><td><span>Repurchase agreements</span></td><td>&nbsp;</td><td>&nbsp;</td><td><span>X</span></td></tr><tr><td><span>Money market fund shares/units</span></td><td>&nbsp;</td><td>&nbsp;</td><td><span>X</span></td></tr><tr><td><span>Debt securities issued by MFIs with a maturity of up to two years</span></td><td>&nbsp;</td><td>&nbsp;</td><td><span>X</span></td></tr></tbody></table><h2><span>What else can I find out from MFI balance sheets?</span></h2><p><span>In addition to monetary aggregates, the consolidated balance sheet of the MFI sector also provides information on the counterparts of M3. These are all the balance sheet items that aren’t included in the calculation of M3. By analysing the development of these counterparts, policymakers can gain an insight into the factors driving the expansion or contraction of the money supply.</span></p><p><span>In the ECB’s monthly&nbsp;</span><a href="https://www.ecb.europa.eu/press/stats/md/html/index.en.html"><span>press releases on monetary developments</span></a><span>, the counterparts are broken down into:</span></p><ul><li><span>claims on the private sector;</span></li><li><span>claims on general government;</span></li><li><span>longer-term liabilities;</span></li><li><span>net external assets;</span></li><li><span>remaining counterparts.</span></li></ul><p><span>For more detailed information on monetary aggregates, the counterparts of M3 and the latest developments, see the web page on&nbsp;</span><a href="https://www.ecb.europa.eu/stats/money_credit_banking/monetary_aggregates/html/index.en.html"><span>monetary aggregates</span></a><span> on the ECB’s website.</span></p><p>&nbsp;</p><h2><span>Related explainers</span></h2><p><a class="internaliconlink" href="/methodology/what-monetary-financial-institution">What is a monetary financial institution?</a></p><p><a class="internaliconlink" href="/methodology/what-financial-instrument">What is a financial instrument?</a></p><p>&nbsp;</p><p>&nbsp;</p></div>
+      
+          
+          
+          
+        </div>
+        <div class="methodology-datatable">
+          <div class="views-element-container"><div class="js-view-dom-id-2902e7883b69a900aad12a9d1e058afc953b0764e44b68cf62a067cec67da0c3">
+  
+  
+  
+
+  
+  
+  
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+      </article>
+</div>
+
+
+			</div>
+					
+		
+		
+		<div class="layout-content-bottom">
+			  
+<div class="settings-tray-editable block block--loginmodal" data-drupal-settingstray="editable">
+  
+  
+
+    
+<div id="edpLoginModal" class="modal edp-login-modal" tabindex="-1" role="dialog" data-once="edpLoginModal">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close" data-edp-login-modal="true">
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <ul class="tabs">
+          <li class="active" rel="login">Login</li>
+          <li rel="registration">Register</li>
+        </ul>
+        <div class="tab_container">
+          <h3 class="d_active tab_heading" rel="login">Login</h3>
+          <div id="login" class="tab_content" style="display: block;">
+            <div id="edp-user-login-form-wrapper"><form class="user-login-form" data-drupal-selector="user-login-form" action="/methodology/what-are-monetary-aggregates?destination=/methodology/what-are-monetary-aggregates" method="post" id="user-login-form" accept-charset="UTF-8" data-once="cvJqueryValidate form-updated edpLoginModal icannValidation" novalidate="novalidate" data-drupal-form-fields="edit-name,edit-pass,edit-persistent-login,edit-button">
+    
+<input autocomplete="off" data-drupal-selector="form-6ij28n7qelaqjfnvineq-lbo24vwcopv0ffnkeh7yag" type="hidden" name="form_build_id" value="form-6iJ28N7qelAqjfNvIneQ_lbo24vwCoPV0ffNkEh7Yag" class="form-control" data-once="enterPress">
+  
+<input data-drupal-selector="edit-user-login-form" type="hidden" name="form_id" value="user_login_form" class="form-control" data-once="enterPress">
+
+
+<div class="js-form-item form-item js-form-type-email form-item-name js-form-item-name form-group" data-id="attr-input-wrapper">
+      <label for="edit-name" class="js-form-required form-required">Email</label>
+          
+<input autocorrect="none" autocapitalize="none" spellcheck="false" autocomplete="username" data-drupal-selector="edit-name" data-msg-email="Please enter a valid email address." data-msg-maxlength="Email field has a maximum length of 254." data-msg-required="Email field is required." type="email" id="edit-name" name="name" value="" size="15" maxlength="254" class="form-email required form-control" required="required" data-once="enterPress">
+
+        </div>
+
+
+<div class="js-form-item form-item js-form-type-password form-item-pass js-form-item-pass form-group" data-id="attr-input-wrapper">
+      <label for="edit-pass" class="js-form-required form-required">Password</label>
+          
+<input autocomplete="current-password" data-drupal-selector="edit-pass" data-msg-maxlength="Password field has a maximum length of 128." data-msg-required="Password field is required." type="password" id="edit-pass" name="pass" size="15" maxlength="128" class="required form-control" required="required" data-once="enterPress">
+
+        </div>
+<div class="js-form-item form-item js-form-type-checkbox form-item-persistent-login js-form-item-persistent-login form-check">
+  
+<input data-drupal-selector="edit-persistent-login" type="checkbox" id="edit-persistent-login" name="persistent_login" value="1" class="form-checkbox form-check-input" data-once="enterPress">
+
+
+  <label class="form-check-label option" for="edit-persistent-login">Remember me</label>
+
+  
+  </div>
+<a href="/user/password" title="Send password reset instructions via email." class="request-password-link use-ajax" data-dialog-type="ajax" data-ajax-wrapper="edp-user-login-form-wrapper" data-ajax-focus="#edp-user-login-form-wrapper" data-progress-parent-selector="#edpLoginModal .modal-content" data-drupal-selector="edit-request-password" id="edit-request-password" data-once="ajax">Forgot your password?</a><div class="login-container js-form-wrapper form-wrapper" data-drupal-selector="edit-submit" id="edit-submit--2">  <input class="login-button button js-form-submit form-submit btn btn-primary" data-progress-parent-selector="#edpLoginModal .modal-content" data-drupal-selector="edit-button" data-disable-refocus="true" type="submit" id="edit-button" name="op" value="Login" data-once="drupal-ajax">
+
+
+</div>
+
+</form>
+</div>
+          </div>
+          <h3 class="tab_heading" rel="registration">Register</h3>
+          <div id="registration" class="tab_content" style="display: none;">
+            <div id="edp-user-register-form-wrapper"><form class="user-register-form user-form" data-drupal-selector="user-register-form" action="/methodology/what-are-monetary-aggregates" method="post" id="user-register-form" accept-charset="UTF-8" data-once="cvJqueryValidate form-updated edpLoginModal icannValidation" novalidate="novalidate" data-drupal-form-fields="edit-mail,edit-pass-pass1,edit-pass-pass2,edit-field-usage-context,edit-field-consent-value,edit-submit--3">
+  <div class="intro-text"><p>Register to manage and store your data, data comparisons as favourites, create personalised dashboards or subscribe to email notifications on data updates.</p></div><div data-drupal-selector="edit-account" id="edit-account" class="js-form-wrapper form-wrapper">
+
+<div class="js-form-item form-item js-form-type-email form-item-mail js-form-item-mail form-group" data-id="attr-input-wrapper">
+      <label for="edit-mail" class="js-form-required form-required">Email</label>
+          
+<input data-drupal-selector="edit-mail" data-msg-email="Please enter a valid email address." data-msg-maxlength="Email field has a maximum length of 254." data-msg-required="Email field is required." type="email" id="edit-mail" name="mail" value="" size="60" maxlength="254" class="form-email required form-control" required="required" data-once="enterPress">
+
+        </div>
+
+
+<div id="edit-pass--2" class="js-form-item form-item js-form-type-password-confirm form-item-pass js-form-item-pass form-no-label form-group" data-id="attr-input-wrapper" data-once="edpPassValidation">
+        
+
+<div class="js-form-item form-item js-form-type-password form-item-pass-pass1 js-form-item-pass-pass1 form-group password-parent" data-id="attr-input-wrapper" data-once="passwordIconTooltip">
+      <label for="edit-pass-pass1" class="js-form-required form-required">Password <span class="passwordtooltip" data-toggle="tooltip" data-html="true" title="" data-original-title="Password must be longer than 10 characters, must be a mix of upper and lower case letters, digits and special characters. The allowed special characters are: !#$%&amp;()*+,-/:;&lt;=&gt;?_.)">?</span></label>
+          
+<input class="password-field js-password-field required form-control" autocomplete="new-password" data-drupal-selector="edit-pass-pass1" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!#$%&amp;()*+,-/:;&lt;=&gt;?_])[A-Za-z\d!#$%&amp;()*+,-/:;&lt;=&gt;?_]{10,}$" data-msg-maxlength="Password field has a maximum length of 128." data-msg-required="Password field is required." data-msg-pattern="Password format does not comply with the policy settings." type="password" id="edit-pass-pass1" name="pass[pass1]" size="25" maxlength="128" required="required" data-once="enterPress password">
+
+        </div>
+
+
+<div class="js-form-item form-item js-form-type-password form-item-pass-pass2 js-form-item-pass-pass2 form-group confirm-parent" data-id="attr-input-wrapper">
+      <label for="edit-pass-pass2" class="js-form-required form-required">Confirm password</label>
+          
+<input class="password-confirm js-password-confirm required form-control" autocomplete="new-password" data-drupal-selector="edit-pass-pass2" data-msg-maxlength="Confirm password field has a maximum length of 128." data-msg-required="Confirm password field is required." data-rule-equalto="[name=&quot;pass[pass1]&quot;]" data-msg-equalto="(!) Passwords do not match" type="password" id="edit-pass-pass2" name="pass[pass2]" size="25" maxlength="128" required="required" data-once="enterPress">
+
+        <div aria-live="polite" aria-atomic="true" class="password-confirm-message" data-drupal-selector="password-confirm-message">Passwords match: <span data-drupal-selector="password-match-status-text"></span></div></div>
+
+        </div>
+</div>
+  
+<input autocomplete="off" data-drupal-selector="form-axcmfrb3q2wvzbeioupwugxetglbpdcmhpo-bplxjfu" type="hidden" name="form_build_id" value="form-AxCMfrb3Q2WVZBeIoUpwuGxEtGlBpdcmhpo_bpLXjfU" class="form-control" data-once="enterPress">
+  
+<input data-drupal-selector="edit-user-register-form" type="hidden" name="form_id" value="user_register_form" class="form-control" data-once="enterPress">
+<div class="field--type-entity-reference field--name-field-usage-context field--widget-options-select js-form-wrapper form-wrapper" data-drupal-selector="edit-field-usage-context-wrapper" id="edit-field-usage-context-wrapper">
+
+<div class="js-form-item form-item js-form-type-select form-item-field-usage-context js-form-item-field-usage-context form-group" data-id="attr-input-wrapper">
+      <label for="edit-field-usage-context">In what context do you use ECB Data Portal?</label>
+        <select data-drupal-selector="edit-field-usage-context" id="edit-field-usage-context" name="field_usage_context" class="form-select custom-select"><option value="_none">Please choose one</option><option value="1">Business professional</option><option value="2">Economic enthusiast</option><option value="3">Journalist</option><option value="4">Researcher/Academic</option><option value="5">Student</option><option value="6">Teacher</option></select>
+        </div>
+</div>
+<div class="field--type-boolean field--name-field-consent field--widget-boolean-checkbox js-form-wrapper form-wrapper" data-drupal-selector="edit-field-consent-wrapper" id="edit-field-consent-wrapper"><div class="js-form-item form-item js-form-type-checkbox form-item-field-consent-value js-form-item-field-consent-value form-check">
+  
+<input data-drupal-selector="edit-field-consent-value" aria-describedby="edit-field-consent-value--description" data-msg-required="The acknowledgement checkbox must be checked for successful registration." type="checkbox" id="edit-field-consent-value" name="field_consent[value]" value="1" class="form-checkbox required form-check-input" required="required" data-once="enterPress">
+
+
+  <label class="form-check-label option js-form-required form-required" for="edit-field-consent-value">I acknowledge</label>
+
+  
+      <small id="edit-field-consent-value--description" class="description form-text text-muted">
+      I agree to the use of my personal data as described in the <a href="/privacy-statement-ecb-data-portal" target="_blank">Data Privacy Statement</a>.
+    </small>
+  </div>
+</div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions--2">  <input data-progress-parent-selector="#edpLoginModal .modal-content" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--3" name="op" value="Submit" class="button button--primary js-form-submit form-submit btn btn-primary" data-once="drupal-ajax">
+
+
+</div>
+
+</form>
+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+  <div class="settings-tray-editable block block--minimizeddatacomparison" data-drupal-settingstray="editable">
+
+  
+    
+
+      <div class="hidden"><a href="/data-comparison/refresh-minimize" class="use-ajax" rel="noopener noreferrer nofollow" id="edp-refresh-minimize" data-once="ajax">Refresh</a></div>
+<div class="edp-data-comparison-minimize-wrapper no-items toast show-all" role="alert" aria-live="assertive" aria-atomic="true" data-once="edpCookies">
+  <span class="show-all-list"></span>
+  <div class="timeseries-list">
+      </div>
+  <div class="toast-body">
+          <span>Nothing in data comparison</span>
+      </div>
+</div>
+
+<div class="discard-modal-wrapper modal fade" id="discardModal" tabindex="-1" role="dialog" aria-labelledby="discardModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="discardModalLabel">Discard data comparison?</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close" onclick="Drupal.discardModal()">
+          <span class="close-btn" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to discard the comparison?
+              As a registered user you can save data comparisons in your favourites.</p>
+        <span><a class="btn btn-cls" href="javascript:Drupal.edpComparisonDiscard('');">Discard</a></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  </div>
+
+
+		</div>
+		<div id="backtotop" class="icon-btn backtotop rectangle">
+			<div class="actions-navigation-chevron-up"></div>
+		</div>
+	</main>
+			<footer role="contentinfo" id="edp-page-footer" data-once="footer">
+			
+			<div class="edp-footer-outer">  
+  <div class="settings-tray-editable block block--edp-userfeedback" data-drupal-settingstray="editable">
+
+  
+    
+
+      <div id="feedback" class="col-12">
+
+	<div class="feedback__content-box content-box container">
+		<div class="feedback__initial initial">
+			<div class="feedback__title title">
+				<p data-question="Are you happy with this page?">Are you happy with this page?</p>
+			</div>
+			<div class="feedback__button-group button-group">
+				<a class="use-ajax  feedback__button btn button -inverted-color" href="#" id="feedback-yes" data-answer="Yes" tabindex="0" data-once="ajax feedback-yes feedback-use-ajax">Yes</a>
+				<a class="use-ajax feedback__button btn button -inverted-color" href="#" id="feedback-no" data-answer="No" tabindex="0" data-once="ajax feedback-no feedback-use-ajax">No</a>
+			</div>
+		</div>
+
+		<div class="feedback__second second hidden ">
+			<div class="feedback__title title">
+				<p data-question="What made you unhappy?">What made you unhappy?</p>
+			</div>
+			<div class="feedback__button-group button-group">
+																																	<a class="use-ajax feedback__button button -inverted-color" id="feedback-answer" href="#" tabindex="0" data-answer="Search problems" data-once="ajax feedback-use-ajax">Search problems</a>
+																																																								<a class="use-ajax feedback__button button -inverted-color" id="feedback-answer" href="#" tabindex="0" data-answer="Performance problems" data-once="ajax feedback-use-ajax">Performance problems</a>
+																																																								<a class="use-ajax feedback__button button -inverted-color" id="feedback-answer" href="#" tabindex="0" data-answer="API issues" data-once="ajax feedback-use-ajax">API issues</a>
+																																																								<a class="use-ajax feedback__button button -inverted-color" id="feedback-answer" href="#" tabindex="0" data-answer="Lack of Metadata" data-once="ajax feedback-use-ajax">Lack of Metadata</a>
+																																																								<a class="use-ajax feedback__button button -inverted-color" id="feedback-answer" href="#" tabindex="0" data-answer="Something Else" data-once="ajax feedback-use-ajax">Something Else</a>
+																																																																																																																																	</div>
+		</div>
+		<div class="feedback__third third hidden">
+			<div class="feedback__title title">
+				<p data-question="Would you like to give us any additional feedback or suggest any improvement?">Would you like to give us any additional feedback or suggest any improvement?</p>
+			</div>
+			<div class="feedback__button-group button-group">
+				<a class="use-ajax feedback__button button -inverted-color" href="#" id="feedback-add-yes" data-answer="Yes" tabindex="0" data-once="ajax feedback-add-yes feedback-use-ajax">Yes</a>
+				<a class="use-ajax feedback__button button -inverted-color" href="#" id="feedback-add-no" data-answer="No" tabindex="0" data-once="ajax feedback-add-no feedback-use-ajax">No</a>
+			</div>
+		</div>
+		<div class="feedback__final final hidden">
+			<div class="feedback__title title">
+				<p data-question="Thank you for letting us know!">Thank you for letting us know!</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+  
+  </div>
+
+</div>
+			<div class="edp-footer-inner">
+			
+				<div class="row footer-top">
+					<div class="col-lg-6 col-md-4 col-xs-12 footer-top-left">  
+<div class="settings-tray-editable block block--basic-text block--footersitedirectoryblock" data-drupal-settingstray="editable">
+  
+  
+
+      
+<div>
+  
+
+
+            <div class="basic-text__body wysiwyg"><p><a href="/services/site-directory">Site directory</a></p></div>
+      
+</div>
+</div>
+
+</div>
+					<div class="col-lg-6 col-md-8 col-xs-12 footer-top-right">  
+<div class="settings-tray-editable block block--basic-text block--footerfollowusblock" data-drupal-settingstray="editable">
+  
+  
+
+      
+<div>
+  
+
+
+            <div class="basic-text__body wysiwyg"><p><a class="footer-followus" href="https://www.ecb.europa.eu/services/socialmedia/html/index.en.html">FOLLOW US</a></p></div>
+      
+</div>
+</div>
+
+  <div class="settings-tray-editable block-social-media-links block block--socialmedialinks" data-drupal-settingstray="editable">
+
+  
+    
+
+      
+
+<ul class="social-media-links--platforms platforms inline horizontal">
+      <li>
+      <a class="social-media-link-icon--twitter" href="https://x.com/ecb">
+        <span class="fab fa-x-twitter fa-2x"></span>
+      </a>
+
+                        <br>
+        
+        <span><a class="social-media-link--twitter mediaIcons" title="X" href="https://x.com/ecb">X</a></span>
+          </li>
+      <li>
+      <a class="social-media-link-icon--linkedin" href="https://www.linkedin.com/company/european-central-bank">
+        <span class="fab fa-linkedin fa-2x"></span>
+      </a>
+
+                        <br>
+        
+        <span><a class="social-media-link--linkedin mediaIcons" title="LinkedIn" href="https://www.linkedin.com/company/european-central-bank">LinkedIn</a></span>
+          </li>
+      <li>
+      <a class="social-media-link-icon--instagram" href="https://www.instagram.com/europeancentralbank/">
+        <span class="fab fa-instagram fa-2x"></span>
+      </a>
+
+                        <br>
+        
+        <span><a class="social-media-link--instagram mediaIcons" title="Instagram" href="https://www.instagram.com/europeancentralbank/">Instagram</a></span>
+          </li>
+      <li>
+      <a class="social-media-link-icon--youtube" href="https://www.youtube.com/user/ecbeuro">
+        <span class="fab fa-youtube fa-2x"></span>
+      </a>
+
+                        <br>
+        
+        <span><a class="social-media-link--youtube mediaIcons" title="Youtube" href="https://www.youtube.com/user/ecbeuro">Youtube</a></span>
+          </li>
+      <li>
+      <a class="social-media-link-icon--flickr" href="https://www.flickr.com/photos/europeancentralbank/sets/">
+        <span class="fab fa-flickr fa-2x"></span>
+      </a>
+
+                        <br>
+        
+        <span><a class="social-media-link--flickr mediaIcons" title="Flickr" href="https://www.flickr.com/photos/europeancentralbank/sets/">Flickr</a></span>
+          </li>
+      <li>
+      <a class="social-media-link-icon--sound-cloud" href="https://soundcloud.com/europeancentralbank">
+        <span class="fab fa-sound-cloud fa-2x"></span>
+      </a>
+
+                        <br>
+        
+        <span><a class="social-media-link--sound-cloud mediaIcons" title="Sound Cloud" href="https://soundcloud.com/europeancentralbank">Sound Cloud</a></span>
+          </li>
+      <li>
+      <a class="social-media-link-icon--rss" href="https://www.ecb.europa.eu/home/html/rss.en.html">
+        <span class="fa fa-rss fa-2x"></span>
+      </a>
+
+                        <br>
+        
+        <span><a class="social-media-link--rss mediaIcons" title="RSS" href="https://www.ecb.europa.eu/home/html/rss.en.html">RSS</a></span>
+          </li>
+  </ul>
+
+  
+  </div>
+
+</div>
+				<div class="footerBorder" style="max-width: 1084px;"></div></div>
+				<div class="row footer-bottom">
+					<div class="col-lg-6 col-md-4 col-xs-12 footer-bottom-left">  
+<div class="settings-tray-editable block block--basic-text block--footercopyrightblock" data-drupal-settingstray="editable">
+  
+  
+
+      
+<div>
+  
+
+
+            <div class="basic-text__body wysiwyg"><p>Copyright 2026,&nbsp;European Central Bank</p></div>
+      
+</div>
+</div>
+
+</div>
+					<div class="col-lg-6 col-md-8 footer-bottom-right">  <div class="footer-links">
+
+
+  
+            <div class="footer-links-title">Useful links</div>
+        
+
+      
+
+
+
+
+  
+  
+
+
+  <ul class="nav footer-link">
+                                          <li class="nav-item dropdown">
+                      <a href="https://www.ecb.europa.eu/services/glossary/html/glossa.en.html" class="nav-link">Glossary</a>
+                              </li>
+                                      <li class="nav-item dropdown">
+                      <a href="https://www.ecb.europa.eu/services/links/html/index.en.html" class="nav-link">National Central Banks</a>
+                              </li>
+                                      <li class="nav-item dropdown">
+                      <a href="https://www.ecb.europa.eu/home/html/index.en.html" class="nav-link">ECB website</a>
+                              </li>
+            </ul>
+
+  
+</div>
+<div class="footer-links">
+
+
+  
+            <div class="footer-links-title">Using our site</div>
+        
+
+      
+
+
+
+
+  
+  
+
+
+  <ul class="nav footer-link">
+                                          <li class="nav-item dropdown">
+                      <a href="/help" class="nav-link">Help</a>
+                              </li>
+                                      <li class="nav-item dropdown">
+                      <a href="https://www.ecb.europa.eu/services/disclaimer/html/index.en.html" class="nav-link">Disclaimer &amp; Copyright</a>
+                              </li>
+                                      <li class="nav-item dropdown">
+                      <a href="/privacy-statement-ecb-data-portal" class="nav-link" data-drupal-link-system-path="node/2182033">Privacy statement</a>
+                              </li>
+                                      <li class="nav-item dropdown">
+                      <a href="https://www.ecb.europa.eu/services/data-protection/html/index.en.html" class="nav-link">Data Protection</a>
+                              </li>
+            </ul>
+
+  
+</div>
+<div class="footer-links">
+
+
+  
+            <div class="footer-links-title">Tools</div>
+        
+
+      
+
+
+
+
+  
+  
+
+
+  <ul class="nav footer-link">
+                                          <li class="nav-item dropdown">
+                      <a href="/help/api/overview" class="nav-link" data-drupal-link-system-path="node/2045260">Web Services API</a>
+                              </li>
+            </ul>
+
+  
+</div>
+<div class="footer-links">
+
+
+  
+            <div class="footer-links-title">Contact</div>
+        
+
+      
+
+
+
+
+  
+  
+
+
+  <ul class="nav footer-link">
+                                          <li class="nav-item dropdown">
+                      <a href="/help/contact-us" class="nav-link" data-drupal-link-system-path="node/3702198">Contacts</a>
+                              </li>
+                                      <li class="nav-item dropdown">
+                      <a href="https://www.ecb.europa.eu/services/contacts/address/html/index.en.html" class="nav-link">Address</a>
+                              </li>
+                                      <li class="nav-item dropdown">
+                      <a href="https://www.ecb.europa.eu/services/contacts/working-hours/html/index.en.html" class="nav-link">Working hours</a>
+                              </li>
+            </ul>
+
+  
+</div>
+
+</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+<div id="toastWrapper" class="toast-wrapper" aria-live="polite" aria-atomic="true">
+	<div id="toastContainer" class="toast-container"></div>
+</div>
+
+  </div>
+
+
+<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/4813925","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJyNU1tywyAMvJBjfnofRgbZVgPI5ZHGOX1loGnaZqb9MCOtVkJa5Ik5pxxhe9GeLTg1pW6NlsDxMsIrXAfjCENOZFFfwJGFTBz061vBuCtzGZs10oz_pfbY3_wNcsYYRo95ZTsYjqhsLJt0OHP0DaBwcATq1WsE7aYmSGR0xmtu7ue4Wge4PIEmiA2NCNbE4qfqyqelM9CG_QaRkrToKZCnG9o7Q-Si0NS7Y61tltCuM29k7pENFtSrXOMooHawc2lNzoSuFZ05ZHjHxB67zzJnN6M_oUMv4lXgqNRjq_Br9YQQzVoxDxROQi7VS2g4WIj7A8RGHlynFWK9TM-IdgJzlrG4dfwN0Y6qNvrHbcpBWIr4p8zL4lqtB2UUmunR12ZFc_7FIgMhPGzEgEXE5zNhfQNHEAyqZ6C2OENx-WmG9pDZ8_PEFhsc3HZ1HEMndzyCpevXvnQ_5V2G7Op5lL-mLd03SMQK56R-Q2Ne5QmHtKeM_kjEoSSMnxt-2MOF8D2peo4iTnH4ASxdctI","theme":"edp","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true,"\/methodology\/what-are-monetary-aggregates?ajax_form=1":true},"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"clientside_validation_jquery":{"validate_all_ajax_forms":1,"force_validate_on_blur":false,"force_html5_validation":false,"messages":{"required":"This field is required.","remote":"Please fix this field.","email":"Please enter a valid email address.","url":"Please enter a valid URL.","date":"Please enter a valid date.","dateISO":"Please enter a valid date (ISO).","number":"Please enter a valid number.","digits":"Please enter only digits.","equalTo":"Please enter the same value again.","maxlength":"Please enter no more than {0} characters.","minlength":"Please enter at least {0} characters.","rangelength":"Please enter a value between {0} and {1} characters long.","range":"Please enter a value between {0} and {1}.","max":"Please enter a value less than or equal to {0}.","min":"Please enter a value greater than or equal to {0}.","step":"Please enter a multiple of {0}."}},"edp_feedback_loop":[{"xs":"5"},{"sm":"5"},{"md":"3"},{"lg":"3"},{"xs_prio":["feedback-answer_6"]},{"sm_prio":["feedback-answer_6"]},{"md_prio":["feedback-answer_6"]},{"lg_prio":[]}],"lazy":{"lazysizes":{"lazyClass":"lazyload","loadedClass":"lazyloaded","loadingClass":"lazyloading","preloadClass":"lazypreload","errorClass":"lazyerror","autosizesClass":"lazyautosizes","srcAttr":"data-src","srcsetAttr":"data-srcset","sizesAttr":"data-sizes","minSize":40,"customMedia":[],"init":true,"expFactor":1.5,"hFac":0.8,"loadMode":2,"loadHidden":true,"ricTimeout":0,"throttleDelay":125,"plugins":[]},"placeholderSrc":"","preferNative":true,"minified":true,"libraryPath":"\/libraries\/lazysizes"},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":true,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv role=\u0022alertdialog\u0022 aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message col-12\u0022\u003E\n      \u003Ch2\u003EOur website uses cookies\u003C\/h2\u003E\u003Cp\u003EWe are always working to improve this website for our users. To do this, we use the anonymous data provided by cookies.\u003C\/p\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003ELearn more about how we use cookies\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons col-12\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EI understand and I accept the use of cookies\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003EI do not accept the use of cookies\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv role=\u0022alertdialog\u0022 aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message col-12\u0022\u003E\n      \n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003ELearn more about how we use cookies\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons col-12\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EI understand and I accept the use of cookies\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003EI do not accept the use of cookies\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":"\u003Cdiv role=\u0022alertdialog\u0022 aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-thank-you\u0022\u003E\n  \u003Cdiv class=\u0022popup-content agreed eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022\u003E\n      \u003Ch2\u003EThank you!\u003C\/h2\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","popup_use_bare_css":false,"popup_height":270,"popup_width":"100%","popup_delay":100,"popup_link":"\/privacy-statement-ecb-data-portal","popup_link_new_window":false,"popup_position":false,"fixed_top_position":true,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":180,"cookie_session":0,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":false,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true,"unverified_scripts":[]},"edp_wide_ref_filters":{"euCountries":[{"countryIsoCode":"AT","countryName":"Austria"},{"countryIsoCode":"BE","countryName":"Belgium"},{"countryIsoCode":"BG","countryName":"Bulgaria"},{"countryIsoCode":"CY","countryName":"Cyprus"},{"countryIsoCode":"CZ","countryName":"Czech Republic"},{"countryIsoCode":"DK","countryName":"Denmark"},{"countryIsoCode":"EE","countryName":"Estonia"},{"countryIsoCode":"ES","countryName":"Spain"},{"countryIsoCode":"FI","countryName":"Finland"},{"countryIsoCode":"FR","countryName":"France"},{"countryIsoCode":"HR","countryName":"Croatia"},{"countryIsoCode":"HU","countryName":"Hungary"},{"countryIsoCode":"IE","countryName":"Ireland"},{"countryIsoCode":"IT","countryName":"Italy"},{"countryIsoCode":"LT","countryName":"Lithuania"},{"countryIsoCode":"LU","countryName":"Luxembourg"},{"countryIsoCode":"LV","countryName":"Latvia"},{"countryIsoCode":"MT","countryName":"Malta"},{"countryIsoCode":"NL","countryName":"Netherlands"},{"countryIsoCode":"PL","countryName":"Poland"},{"countryIsoCode":"PT","countryName":"Portugal"},{"countryIsoCode":"DE","countryName":"Germany"},{"countryIsoCode":"RO","countryName":"Romania"},{"countryIsoCode":"SE","countryName":"Sweden"},{"countryIsoCode":"SI","countryName":"Slovenia"},{"countryIsoCode":"SK","countryName":"Slovakia"},{"countryIsoCode":"D0","countryName":"EU"},{"countryIsoCode":"GR","countryName":"Greece"},{"countryIsoCode":"V5","countryName":"EU27"},{"countryIsoCode":"B6","countryName":"EU27 "},{"countryIsoCode":"B01","countryName":"SSM countries"}],"muCountries":[{"countryIsoCode":"AT","countryName":"Austria"},{"countryIsoCode":"BE","countryName":"Belgium"},{"countryIsoCode":"BG","countryName":"Bulgaria"},{"countryIsoCode":"CY","countryName":"Cyprus"},{"countryIsoCode":"EE","countryName":"Estonia"},{"countryIsoCode":"ES","countryName":"Spain"},{"countryIsoCode":"FI","countryName":"Finland"},{"countryIsoCode":"FR","countryName":"France"},{"countryIsoCode":"HR","countryName":"Croatia"},{"countryIsoCode":"IE","countryName":"Ireland"},{"countryIsoCode":"IT","countryName":"Italy"},{"countryIsoCode":"LT","countryName":"Lithuania"},{"countryIsoCode":"LU","countryName":"Luxembourg"},{"countryIsoCode":"LV","countryName":"Latvia"},{"countryIsoCode":"MT","countryName":"Malta"},{"countryIsoCode":"NL","countryName":"Netherlands"},{"countryIsoCode":"PT","countryName":"Portugal"},{"countryIsoCode":"DE","countryName":"Germany"},{"countryIsoCode":"SI","countryName":"Slovenia"},{"countryIsoCode":"SK","countryName":"Slovakia"},{"countryIsoCode":"GR","countryName":"Greece"}],"omCountries":[{"countryIsoCode":"CZ","countryName":"Czech Republic"},{"countryIsoCode":"DK","countryName":"Denmark"},{"countryIsoCode":"HU","countryName":"Hungary"},{"countryIsoCode":"PL","countryName":"Poland"},{"countryIsoCode":"RO","countryName":"Romania"},{"countryIsoCode":"SE","countryName":"Sweden"},{"countryIsoCode":"D0","countryName":"EU"},{"countryIsoCode":"V5","countryName":"EU27"},{"countryIsoCode":"B6","countryName":"EU27 "},{"countryIsoCode":"B01","countryName":"SSM countries"}]},"home_path":"https:\/\/data.ecb.europa.eu\/","edp_homepage_search":{"languageIds":["de","en"],"currentPath":"\/methodology\/what-are-monetary-aggregates","frontPage":false,"languagePrefixes":{"en":"","":null,"de":"de"}},"ajax":{"edit-submit--3":{"callback":"edp_login_modal_user_register_ajax_callback","wrapper":"edp-user-register-form-wrapper","disable-refocus":true,"event":"mousedown","keypress":true,"prevent":"click","url":"\/methodology\/what-are-monetary-aggregates?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Submit"}},"edit-button":{"callback":"edp_login_modal_user_login_ajax_callback","wrapper":"edp-user-login-form-wrapper","disable-refocus":true,"event":"mousedown","keypress":true,"prevent":"click","url":"\/methodology\/what-are-monetary-aggregates?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Login"}}},"password":{"confirmTitle":"Passwords match:","confirmSuccess":"yes","confirmFailure":"no","showStrengthIndicator":false},"user":{"uid":0,"permissionsHash":"6fa97f3afb757addaf3b136d3bedafa348fbd9cbb818c312c73a1796be09695d"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script src="/sites/default/files/js/js_nS0hf_QgkJ7niJVbgKIMdCqahIKPmfr8qWcpcb1dCn4.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=edp&amp;include=eJyNkdtuwyAMhl8oDTd7H-QYJ3EDdgakWvv0I4RO2VZpuwDZn398YlDNKUdY32xQB94MqVm9Y_A69XCFjw49k-TEjuwNPDvIrGKv7xvFu8Fbf1g9j_RfaYv9rV8hZ4rSB8qzug41knFxW0uHo8ZwAJZdU1DLXiPkVjM857NW4FZRObZUAYsaVoicSrnAwoEf5L4UZXSWYxOVjSURxWbGcCFPofRdwUzgWmzWQCtMZBNBxLmyACyXIt6qlwhVHMT7CSmWXds0Q6Qd2JHIDYBL6UKPdr4R63mouh_VjAeZtuJfsk6TP3KdBjGEw9m3OBMuv1SMIHL6jI62sitdmOrKPIMgmVfwpdIGyBr05YMW6zw87ma_uiZufEsUn7-9258MVgx1"></script>
+<script src="/modules/contrib/matomo/js/matomo.js?tojszn" defer=""></script>
+<script src="/sites/default/files/js/js_QGw_sGADE_FToYl_4hFzcc50pNgNEUoAlABqz39WAT4.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=edp&amp;include=eJyNkdtuwyAMhl8oDTd7H-QYJ3EDdgakWvv0I4RO2VZpuwDZn398YlDNKUdY32xQB94MqVm9Y_A69XCFjw49k-TEjuwNPDvIrGKv7xvFu8Fbf1g9j_RfaYv9rV8hZ4rSB8qzug41knFxW0uHo8ZwAJZdU1DLXiPkVjM857NW4FZRObZUAYsaVoicSrnAwoEf5L4UZXSWYxOVjSURxWbGcCFPofRdwUzgWmzWQCtMZBNBxLmyACyXIt6qlwhVHMT7CSmWXds0Q6Qd2JHIDYBL6UKPdr4R63mouh_VjAeZtuJfsk6TP3KdBjGEw9m3OBMuv1SMIHL6jI62sitdmOrKPIMgmVfwpdIGyBr05YMW6zw87ma_uiZufEsUn7-9258MVgx1"></script>
+
+
+
+<div id="drupal-live-announce" class="visually-hidden" aria-live="polite" aria-busy="false"></div><div id="drupal-bootstrap4-modal" class="bs4-modal modal fade" tabindex="-1" role="dialog" style="display: none;"><div class="modal-dialog" role="document"><div class="modal-content"></div></div></div><div id="sliding-popup" role="alertdialog" aria-describedby="popup-text" aria-label="Cookie compliance banner" class="sliding-popup-bottom" style="height: 270px; width: 100%; bottom: 0px;"><div role="alertdialog" aria-labelledby="popup-text" class="eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in" aria-hidden="false">
+  <div class="popup-content info eu-cookie-compliance-content">
+    <div id="popup-text" class="eu-cookie-compliance-message col-12">
+      <h2>Our website uses cookies</h2><p>We are always working to improve this website for our users. To do this, we use the anonymous data provided by cookies.</p>
+              <button type="button" class="find-more-button eu-cookie-compliance-more-button find-more-button-processed" tabindex="0">Learn more about how we use cookies</button>
+          </div>
+
+    <div id="popup-buttons" class="eu-cookie-compliance-buttons col-12">
+      <button type="button" class="agree-button eu-cookie-compliance-secondary-button" tabindex="0" data-once="matomo-accept">I understand and I accept the use of cookies</button>
+              <button type="button" class="decline-button eu-cookie-compliance-default-button" tabindex="0">I do not accept the use of cookies</button>
+          </div>
+  </div>
+</div></div>

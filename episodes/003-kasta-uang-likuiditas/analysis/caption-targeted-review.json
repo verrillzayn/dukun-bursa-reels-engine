@@ -1,0 +1,279 @@
+{
+  "method": "Original raw ASR compared with targeted contextual base ASR on original audio. Combined M0/M1/M2/M3 and 100 mapped to spoken transcript. Corrected visibly interpolated intervals.",
+  "changes": [
+    {
+      "text": " M",
+      "before": [
+        21080,
+        21210
+      ],
+      "after": [
+        21080,
+        21220
+      ]
+    },
+    {
+      "text": " nol!",
+      "before": [
+        21210,
+        21600
+      ],
+      "after": [
+        21220,
+        21600
+      ]
+    },
+    {
+      "text": " Kedua,",
+      "before": [
+        26760,
+        28040
+      ],
+      "after": [
+        27540,
+        28020
+      ]
+    },
+    {
+      "text": " M",
+      "before": [
+        28540,
+        28664
+      ],
+      "after": [
+        28560,
+        28720
+      ]
+    },
+    {
+      "text": " satu!",
+      "before": [
+        28664,
+        29160
+      ],
+      "after": [
+        28720,
+        29140
+      ]
+    },
+    {
+      "text": " M",
+      "before": [
+        38220,
+        38361
+      ],
+      "after": [
+        38220,
+        38400
+      ]
+    },
+    {
+      "text": " dua!",
+      "before": [
+        38361,
+        38785
+      ],
+      "after": [
+        38400,
+        38740
+      ]
+    },
+    {
+      "text": " M",
+      "before": [
+        38785,
+        38926
+      ],
+      "after": [
+        39400,
+        39640
+      ]
+    },
+    {
+      "text": " satu",
+      "before": [
+        38926,
+        39491
+      ],
+      "after": [
+        39640,
+        40060
+      ]
+    },
+    {
+      "text": " ditambah",
+      "before": [
+        39491,
+        40620
+      ],
+      "after": [
+        40060,
+        40620
+      ]
+    },
+    {
+      "text": " M",
+      "before": [
+        50500,
+        50604
+      ],
+      "after": [
+        50520,
+        50660
+      ]
+    },
+    {
+      "text": " tiga!",
+      "before": [
+        50604,
+        51020
+      ],
+      "after": [
+        50660,
+        51120
+      ]
+    },
+    {
+      "text": " M",
+      "before": [
+        61860,
+        62010
+      ],
+      "after": [
+        61820,
+        62100
+      ]
+    },
+    {
+      "text": " nol",
+      "before": [
+        62010,
+        62460
+      ],
+      "after": [
+        62100,
+        62560
+      ]
+    },
+    {
+      "text": " M",
+      "before": [
+        63860,
+        63980
+      ],
+      "after": [
+        63840,
+        64080
+      ]
+    },
+    {
+      "text": " satu!",
+      "before": [
+        63980,
+        64460
+      ],
+      "after": [
+        64080,
+        64480
+      ]
+    },
+    {
+      "text": " M",
+      "before": [
+        109880,
+        109982
+      ],
+      "after": [
+        109880,
+        110120
+      ]
+    },
+    {
+      "text": " dua",
+      "before": [
+        109982,
+        110290
+      ],
+      "after": [
+        110120,
+        110360
+      ]
+    },
+    {
+      "text": " naik",
+      "before": [
+        110290,
+        110700
+      ],
+      "after": [
+        110360,
+        110700
+      ]
+    },
+    {
+      "text": " diproduksi.",
+      "before": [
+        125880,
+        127151
+      ],
+      "after": [
+        125880,
+        126520
+      ]
+    },
+    {
+      "text": " Wangsit",
+      "before": [
+        127151,
+        128040
+      ],
+      "after": [
+        127380,
+        128040
+      ]
+    }
+  ],
+  "reviewedRanges": [
+    [
+      20,
+      29.4
+    ],
+    [
+      37,
+      41.4
+    ],
+    [
+      49.4,
+      51.5
+    ],
+    [
+      61.2,
+      65
+    ],
+    [
+      71.4,
+      79.5
+    ],
+    [
+      109.2,
+      114.2
+    ],
+    [
+      125.3,
+      129.2
+    ]
+  ],
+  "verifiedByHumanListening": false,
+  "limitation": "ASR comparison is not a listening check. Residual word timing requires Studio review, especially contracted ke rekening and low-confidence words.",
+  "numbers": "Both seratus juta occurrences match raw ASR 100 juta. IHSG spelling retained from authoritative transcript.",
+  "adjacentCorrections": [
+    {
+      "text": "Dan",
+      "endMs": 61820
+    },
+    {
+      "text": "masuk",
+      "endMs": 63840
+    }
+  ]
+}

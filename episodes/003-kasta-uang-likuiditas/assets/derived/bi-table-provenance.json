@@ -1,0 +1,13 @@
+{
+  "source": "../source/M2-September-2026.pdf",
+  "page": 1,
+  "clipPdfPoints": [
+    45,
+    400,
+    302,
+    608.4
+  ],
+  "scale": 3.5,
+  "output": "bi-m2-table-1.png",
+  "processing": "PDF raster crop only; highlights are authored separately in scene code"
+}

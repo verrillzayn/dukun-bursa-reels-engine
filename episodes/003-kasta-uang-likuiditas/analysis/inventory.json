@@ -1,0 +1,28 @@
+{
+  "audio": {
+    "durationSeconds": 140.88,
+    "durationInFrames": 4227,
+    "fps": 30.0,
+    "sampleRate": 44100,
+    "channels": 1,
+    "sampleWidth": 2,
+    "samples": 6212808
+  },
+  "files": [
+    {
+      "path": "input/01a1ed42-2a64-7000-88d9-8a0657f9103e-1794982045322-8df72afd-59d2-4cfb-8c22-eb83c2a81df8-mono.wav",
+      "bytes": 12425660,
+      "sha256": "5306a48a5f5014277e338598ea22ee137f01e9e024bd0471d788654ec71417b4"
+    },
+    {
+      "path": "input/dukun_bursa_4_kasta_uang_likuiditas_alur_materi_dan_sumber.md",
+      "bytes": 7064,
+      "sha256": "a45ccff2956edd4de0ebc19a2330ce01362fbb5321a3d091ba4eb11568f42557"
+    },
+    {
+      "path": "input/dukun_bursa_4_kasta_uang_likuiditas_transkrip_tanpa_timestamp.txt",
+      "bytes": 1799,
+      "sha256": "09cc08b862763453bc5681d45e5a00fcaeee6da683940e1e92d585652d1707b4"
+    }
+  ]
+}
