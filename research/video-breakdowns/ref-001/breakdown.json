@@ -1,0 +1,232 @@
+{
+  "origin": "Independent local analysis inspired by public reverse-engineer-video SKILL.md; NOT execution of original GitHub scripts",
+  "source": {
+    "file": "a3c88584df0f8c20a22c767c768c2b49_720w.mp4",
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration_s": 34.633,
+    "codec": "h264",
+    "audio_codec": "aac"
+  },
+  "method": {
+    "boundary_detector": "manual confirmation of peaks in adjacent-frame luma + global 512-bin colour histogram differences; candidate boundaries, not a full native simcraft classifier",
+    "audio": "FFmpeg PCM decode, scipy spectrogram spectral-flux onset estimator; speech/music distinction not validated",
+    "motion": "visual interpretation from sampled frames; no original 3D camera path inferred",
+    "onscreen_text": "read from selected sample frames, no bulk OCR performed",
+    "transcription": "not performed (Whisper not available)"
+  },
+  "pacing": {
+    "visual_sections": 8,
+    "major_boundary_candidates": 7,
+    "boundary_times_s": [
+      4.367,
+      6.433,
+      8.333,
+      11.433,
+      13.467,
+      15.367,
+      18.3
+    ],
+    "mean_section_duration_s": 4.329,
+    "median_section_duration_s": 2.499
+  },
+  "audio": {
+    "present": true,
+    "starts_s": 0.04,
+    "estimated_onsets": 150,
+    "onset_tolerance_ms": 50,
+    "boundary_on_onset": [
+      {
+        "at_s": 4.367,
+        "within_50ms": false
+      },
+      {
+        "at_s": 6.433,
+        "within_50ms": false
+      },
+      {
+        "at_s": 8.333,
+        "within_50ms": false
+      },
+      {
+        "at_s": 11.433,
+        "within_50ms": false
+      },
+      {
+        "at_s": 13.467,
+        "within_50ms": false
+      },
+      {
+        "at_s": 15.367,
+        "within_50ms": false
+      },
+      {
+        "at_s": 18.3,
+        "within_50ms": true
+      }
+    ],
+    "onset_alignment_pct": 14.3,
+    "chance_baseline_pct_approx": 35.2,
+    "bpm": null,
+    "speech_transcription": null
+  },
+  "hook": {
+    "first_2s": "Dark opening then luminous green “Difficulty” zoom/blur reveal into editorial headline lockup",
+    "first_major_boundary_s": 4.367,
+    "first_2s_major_boundaries": 0,
+    "attention_mechanism": "rapid focus/reveal and high contrast word hierarchy, not a cut-heavy opening"
+  },
+  "design_system": {
+    "palette": "near-black / charcoal with glowing saturated emerald and white",
+    "typography": "oversized contrasting high-contrast serif display, fine supporting serif/sans text; condensed white captions for speaker",
+    "layout": "portrait composition, central text hierarchy, oversized cropped words and plus signs at corners, fine circular/line decorative strokes",
+    "effects": "keyframed blur-to-sharp, text scaling, neon glow, sliding plus signs, chart line draw-on, layered composites",
+    "assets": "vector-like text/shapes; photoreal or 3D-like chains and paper; portrait talking head. Exact source assets cannot be established from output video."
+  },
+  "shots": [
+    {
+      "index": 1,
+      "start_s": 0,
+      "end_s": 4.367,
+      "duration_s": 4.367,
+      "transition_in": "start",
+      "classification": "Text & graphic animation",
+      "what_happens": "Headline “Difficulty”, blurred-to-sharp reveal, large serif display, emerald glow, oversized translucent background words, floating green crosses.",
+      "asset_types": "Vector-like typography and geometric shapes; raster glow/texture possible.",
+      "sampled_mean_rgb": [
+        25,
+        44,
+        37
+      ],
+      "audio_onset_count": 19,
+      "screenshot_time_s": 2.18
+    },
+    {
+      "index": 2,
+      "start_s": 4.367,
+      "end_s": 6.433,
+      "duration_s": 2.066,
+      "transition_in": "candidate visual boundary; verify manually",
+      "classification": "Text animation & UI composition",
+      "what_happens": "Text switches to “and I’ve looked / to see it”, green emphasized words, small UI outline and cursor triangle; large green plus sweeps edge.",
+      "asset_types": "Text/vector-like graphics; precise authoring format unknown.",
+      "sampled_mean_rgb": [
+        27,
+        44,
+        38
+      ],
+      "audio_onset_count": 9,
+      "screenshot_time_s": 5.4
+    },
+    {
+      "index": 3,
+      "start_s": 6.433,
+      "end_s": 8.333,
+      "duration_s": 1.9,
+      "transition_in": "candidate visual boundary; verify manually",
+      "classification": "Live-action footage + caption overlay",
+      "what_happens": "Full-height central speaker, dark curtains, vertical practical lights, plaid shirt; centered white condensed word captions.",
+      "asset_types": "Real footage (apparent) and text overlay.",
+      "sampled_mean_rgb": [
+        47,
+        43,
+        42
+      ],
+      "audio_onset_count": 5,
+      "screenshot_time_s": 7.38
+    },
+    {
+      "index": 4,
+      "start_s": 8.333,
+      "end_s": 11.433,
+      "duration_s": 3.1,
+      "transition_in": "candidate visual boundary; verify manually",
+      "classification": "Compositing & typography",
+      "what_happens": "Angled metallic chains crossing over a paper document, green crosses, title “Don’t Change your Business”; subtle animation.",
+      "asset_types": "Mixed: photoreal/3D-like chains and paper assets, vector-like type/shapes; source uncertain.",
+      "sampled_mean_rgb": [
+        53,
+        65,
+        61
+      ],
+      "audio_onset_count": 15,
+      "screenshot_time_s": 9.88
+    },
+    {
+      "index": 5,
+      "start_s": 11.433,
+      "end_s": 13.467,
+      "duration_s": 2.034,
+      "transition_in": "candidate visual boundary; verify manually",
+      "classification": "Live-action footage + caption overlay",
+      "what_happens": "Return to speaker; centered white word-by-word captions, small subject gestures.",
+      "asset_types": "Real footage (apparent) and text overlay.",
+      "sampled_mean_rgb": [
+        48,
+        45,
+        45
+      ],
+      "audio_onset_count": 9,
+      "screenshot_time_s": 12.45
+    },
+    {
+      "index": 6,
+      "start_s": 13.467,
+      "end_s": 15.367,
+      "duration_s": 1.9,
+      "transition_in": "candidate visual boundary; verify manually",
+      "classification": "Infographic animation",
+      "what_happens": "Dark pause/sweep transitions to “All businesses are SCALABLE”; glowing green upward line graph and floating plus.",
+      "asset_types": "Vector-like plot, typography and geometric assets.",
+      "sampled_mean_rgb": [
+        24,
+        39,
+        36
+      ],
+      "audio_onset_count": 6,
+      "screenshot_time_s": 14.42
+    },
+    {
+      "index": 7,
+      "start_s": 15.367,
+      "end_s": 18.3,
+      "duration_s": 2.933,
+      "transition_in": "candidate visual boundary; verify manually",
+      "classification": "Kinetic type & graphic animation",
+      "what_happens": "Large luminous “SCALE” display title with green sparkles and translucent question marks; oversized green crosses.",
+      "asset_types": "Vector-like shapes/text; glow/raster effects possible.",
+      "sampled_mean_rgb": [
+        24,
+        43,
+        37
+      ],
+      "audio_onset_count": 10,
+      "screenshot_time_s": 16.83
+    },
+    {
+      "index": 8,
+      "start_s": 18.3,
+      "end_s": 34.633,
+      "duration_s": 16.333,
+      "transition_in": "candidate visual boundary; verify manually",
+      "classification": "Live-action footage + timed captions",
+      "what_happens": "Speaker remains in same portrait setup with changing individual-word captions; visible gestures; no verified whole-frame scene change.",
+      "asset_types": "Real footage (apparent) and text overlay; any hidden micro-jump cuts need manual frame inspection.",
+      "sampled_mean_rgb": [
+        48,
+        44,
+        45
+      ],
+      "audio_onset_count": 77,
+      "screenshot_time_s": 26.47
+    }
+  ],
+  "artifacts": [
+    "contact_sheet.jpg",
+    "shots_detail.jpg",
+    "timeline.png",
+    "breakdown.md",
+    "breakdown.json"
+  ]
+}

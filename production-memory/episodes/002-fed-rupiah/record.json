@@ -1,0 +1,33 @@
+{
+  "episodeId": "002-fed-rupiah",
+  "sequence": 2,
+  "productionState": "full-preview-revised",
+  "finalApproval": null,
+  "summary": "Fed/rupiah episode: opening motion developed through review; later allocation, contrast, focus and caption layout corrections.",
+  "findings": [
+    {
+      "scope": "opening motion and CPI focus",
+      "status": "requested_change",
+      "summary": "User requested more camera/transition activity, separate layer responses and zoom/highlight on authentic CPI value.",
+      "evidence": "evidence.md#opening-motion"
+    },
+    {
+      "scope": "revised opening only",
+      "status": "reported_like",
+      "summary": "Production notes describe the opening as liked/preserved. Direct endorsement is not bundled, so this is not blanket approval.",
+      "evidence": "evidence.md#opening-motion"
+    },
+    {
+      "scope": "allocation/import/BI/caption shots",
+      "status": "reported_fixed",
+      "summary": "Production notes report correcting contrast, fund-dot destinations, text overlap, import-cost placement, BI focus and caption position. Do not turn exact coordinates or 92% dimming into global rules.",
+      "evidence": "evidence.md#layout-and-focus-corrections"
+    },
+    {
+      "scope": "verification workload",
+      "status": "requested_change",
+      "summary": "User requested light targeted checks and manual full review. Do meaningful checks without repeated exhaustive inspection.",
+      "evidence": "evidence.md#verification-scope"
+    }
+  ]
+}

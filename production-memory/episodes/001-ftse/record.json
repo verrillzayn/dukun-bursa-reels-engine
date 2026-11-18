@@ -1,0 +1,33 @@
+{
+  "episodeId": "001-ftse",
+  "sequence": 1,
+  "productionState": "full-preview-revised",
+  "finalApproval": null,
+  "summary": "FTSE episode: initial frame/motion rejection, scoped hook approval, rejected paper effect and diagram revisions.",
+  "findings": [
+    {
+      "scope": "initial full episode",
+      "status": "requested_change",
+      "summary": "Avoid repeated left-aligned headline stacks, excess text, weak explanatory illustrations and slide-like motion.",
+      "evidence": "evidence.md#initial-rejection"
+    },
+    {
+      "scope": "scene 01 prototype only",
+      "status": "documented_approval",
+      "summary": "Production notes document user approval before the full remake. Later hook revisions supersede parts of that state; not full-episode approval.",
+      "evidence": "evidence.md#scoped-hook-approval"
+    },
+    {
+      "scope": "Crumple Toss screenshot reveal",
+      "status": "requested_change",
+      "summary": "User rejected visible facet/grid seams; do not infer a ban on all paper effects.",
+      "evidence": "evidence.md#rejected-effect"
+    },
+    {
+      "scope": "six explanatory diagrams and related shots",
+      "status": "reported_fixed",
+      "summary": "QA reports diagram rebuilds after human feedback. Conceptual mechanics must communicate ownership, listing domains and connected physical relationships. Final satisfaction not recorded.",
+      "evidence": "evidence.md#diagram-revision"
+    }
+  ]
+}

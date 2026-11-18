@@ -1,0 +1,1110 @@
+{
+  "note": "Origins are provenance labels only; all files are bundled locally. No origin path is used at runtime.",
+  "files": [
+    {
+      "file": ".agents/skills/remotion-best-practices/SKILL.md",
+      "sha256": "c491302acdc7b659c11f23c7898f519c4cf6c2bb8b186ade2aeab1bcaca25be0",
+      "origin": ".agents/skills/remotion-best-practices/SKILL.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/agents/openai.yaml",
+      "sha256": "752b402c013ba6f02bd827a7cc56d19e8facb159b52e2e3cecaf2d0229fdefb3",
+      "origin": ".agents/skills/remotion-best-practices/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-captions/display-captions.md",
+      "sha256": "6acb392ab757ec620602a8f520a737e312d52093decfcdcf98228cbb321c6df0",
+      "origin": ".agents/skills/remotion-best-practices/remotion-captions/display-captions.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-captions/import-srt-captions.md",
+      "sha256": "e328b6845babd08ed2a747f82c59796fd1d7b85140c8eb4d36e41639779473ad",
+      "origin": ".agents/skills/remotion-best-practices/remotion-captions/import-srt-captions.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-captions/REFERENCE.md",
+      "sha256": "cbb63e2818149f4981600327b700ae6511bc1d61db7247e95ae18bb5b420702b",
+      "origin": ".agents/skills/remotion-best-practices/remotion-captions/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-captions/transcribe-captions.md",
+      "sha256": "0830184ed1f634a6912536768a3aabc0092313db22796c4455e8b46dad874803",
+      "origin": ".agents/skills/remotion-best-practices/remotion-captions/transcribe-captions.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-captions/agents/openai.yaml",
+      "sha256": "3b39a48bd00251cf124e80090fe1b792b73020bee858c5d48b5629256cc5f045",
+      "origin": ".agents/skills/remotion-best-practices/remotion-captions/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-captions/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-captions/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-create/REFERENCE.md",
+      "sha256": "1aacea4817c8fe645538fdc2c63668d5e269bfb3e1fd1ff5ee15c5e5430afbcc",
+      "origin": ".agents/skills/remotion-best-practices/remotion-create/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-create/tailwind.md",
+      "sha256": "3ef07d3225d212af6a5076e62797a04d22d394434dcdbe2c050dab0d92806f36",
+      "origin": ".agents/skills/remotion-best-practices/remotion-create/tailwind.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-create/video-layout.md",
+      "sha256": "7ad94c22e3ad87671292ebb9b22f234c544d6c7fed13f8cb112b84b0f7077d4c",
+      "origin": ".agents/skills/remotion-best-practices/remotion-create/video-layout.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-create/agents/openai.yaml",
+      "sha256": "ff3b357b492da1791c672e18ae401a23c31bd1e6f1fa6f98c5efabbb3124bd9c",
+      "origin": ".agents/skills/remotion-best-practices/remotion-create/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-create/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-create/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-docs/REFERENCE.md",
+      "sha256": "9331d50a7d2aaf45d3eb4cf724d55266e150e52679167fe3dcf9b19a836fe4dd",
+      "origin": ".agents/skills/remotion-best-practices/remotion-docs/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-docs/agents/openai.yaml",
+      "sha256": "ab02cb3008e6fc0702d7a601bfdd2f332e1224fda3c37de0265c24311c00d456",
+      "origin": ".agents/skills/remotion-best-practices/remotion-docs/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-docs/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-docs/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-interactivity/inline-effects.md",
+      "sha256": "e2204691164855f195ffefc88706785089153a1e97dae06781841575892a30a6",
+      "origin": ".agents/skills/remotion-best-practices/remotion-interactivity/inline-effects.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md",
+      "sha256": "76a9f9cbe4e0c093adf6bcfb4d0e5eb6d4066a3e10755970e09a36d80ff23171",
+      "origin": ".agents/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-interactivity/timeline-structure.md",
+      "sha256": "e75a122d41f51f2f049a3c4c69653f3fd4bbd3e5540ffc117e16291ed1d30dfa",
+      "origin": ".agents/skills/remotion-best-practices/remotion-interactivity/timeline-structure.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-interactivity/agents/openai.yaml",
+      "sha256": "84cd86b0b10e1f8b5be97bbd46677d5f618304303d922f1016ce0ea6a015d4b9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-interactivity/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-interactivity/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-interactivity/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-license/REFERENCE.md",
+      "sha256": "79e71584bd09d81a044acf11c04cb34998e091ca19ba164333310d4cf074cd2d",
+      "origin": ".agents/skills/remotion-best-practices/remotion-license/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-license/agents/openai.yaml",
+      "sha256": "4dee64ca8039a03b64a64ec3430c2520990976391390be2779659489c5aec499",
+      "origin": ".agents/skills/remotion-best-practices/remotion-license/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-license/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-license/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/REFERENCE.md",
+      "sha256": "f623f9ae66d44400846dc35124d32d4501ae0349d041d64ad0daa70a5f8dc920",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/agents/openai.yaml",
+      "sha256": "9c6c75daec6eabd78cf6fbc7169be3f7dde934df1316e41df6658052056b29ee",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md",
+      "sha256": "09057e77b67dcda23eed8ddbf1b5bd44541a952f380913a00b3bfddaa39ab675",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/cesium-path.json",
+      "sha256": "329621928df19d115f93c472a0b7ddbd2463cad502a10722d3c23579a7441d44",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/cesium-path.json"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+      "sha256": "4d4a90e373176e840ae76ae91533fcd9dc445407693b17091c376bb597dbcb10",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/city-path.json",
+      "sha256": "3bb420736d196f726b856420b319e21a8d7fc24bca7e626d67e8b00b0544e630",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/city-path.json"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/example-Root.tsx",
+      "sha256": "51c2df109015adc992b66b62f1ffc9801ad13f3dc47e4290de40cbe1b8e7809e",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/example-Root.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/flight-path.ts",
+      "sha256": "fab65d2d9cc0c4ca56f8a1422494d178c0e57f92a048a4720358d236ced980f0",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/flight-path.ts"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/sample-river.geojson",
+      "sha256": "2c9f6dd35ac4aed56580078046941235ed7e1a5d432a6549dbf7fea4e8d1e9be",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/sample-river.geojson"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md",
+      "sha256": "23ac1acc576d49d599b33c812dc697b264ebe28849088c04e9827cb47b95275f",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+      "sha256": "09e1891cec991a246eec60dbcf76c4ea84c52e0bee14321471197703395d0a91",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
+      "sha256": "c803fe443f5bab1a50408f1f6aa6aded7913577eaefcb586b320c5a96c391bf2",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
+      "sha256": "6dbb4d1ae3f5fef9f3f6eb23e2a6d58622750714bb847b088ff58a3533839463",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+      "sha256": "8c434f680988a7212a9443ef9be0f62ef734f3d92af4dc47c11dad184677eec9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md",
+      "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md",
+      "sha256": "8a13debcd2abfce415b5c8b7f323420ec77092d81ceb935853171ca9697b902c",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maplibre/references/render-stability.md",
+      "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maplibre/references/render-stability.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/TECHNIQUE.md",
+      "sha256": "72896873e63d675caaab765941dbb8d668f2790090a63b94e165f254b77ef887",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx",
+      "sha256": "6be8c7d5b3435c8d933f05394ce5e807da5fc9fe0565db94ccaee6ac049df137",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/example-Root.tsx",
+      "sha256": "e53677a7a207e37cbc04693eca8ccbab5f5f040efdc67a8b5c030c3913895e83",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/example-Root.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+      "sha256": "c8137792824323b9db997a88c3b923e8072cf2886cd90c38d84fdbbaad8258ed",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx",
+      "sha256": "c3091e23dfd80178788d05c0bc43b17aee12aa4236d658f1a97c5acfb29a0f92",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/tokens.ts",
+      "sha256": "29ae05eedb4988b5b8f2eb44d241b9c472533fb6ed05d4b33df3e71e0eabc71c",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/tokens.ts"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+      "sha256": "470a76cc5a45e58e7e1702cd80f74fcacf9d6e8b1ef7b05011f69853a999ba7b",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json",
+      "sha256": "73a99e77a2ce31cb3ac39be8fe4775d53ecf127a56137b587fca090067dfbb96",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-data-sources.md",
+      "sha256": "b99680cbda8e7d70dc2cb1a8823f66247a21fc59d10c6dae0dd9ba24d2f15b80",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-data-sources.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md",
+      "sha256": "e09de8a4d00ea9a82b992918ec4d0302ee18979b73e6c777d584a9743092344f",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-geo-prep.md",
+      "sha256": "a97b1913f06195601889d4e090ad056db2fffb7b83918924c8cd92847b3829ef",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-geo-prep.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/render-stability.md",
+      "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/render-stability.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs",
+      "sha256": "8265f56bd7c27a7d1a5fa528a77bbe1b29c6acc0e6730233583ca53e2632d490",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-maps/techniques/static-map/TECHNIQUE.md",
+      "sha256": "1d2b15f2e09cbb2b2ba0d5a6ec54ecf619b6696acced0b7bec7e010fbe1f1f03",
+      "origin": ".agents/skills/remotion-best-practices/remotion-maps/techniques/static-map/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/3d.md",
+      "sha256": "42cef6d68fb4a266ab495d35df0c60e03672b0d85c043f9b567f6aa7ff00dd0d",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/3d.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/arabic-text.md",
+      "sha256": "e062dc1e589275d98dd21d32ab08211cd85c2111b36a6fb522203a2ad1347922",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/arabic-text.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/audio-visualization.md",
+      "sha256": "0f4043de86639b6390e5ab888eaa66a24a10a8bd540f1443327cb88107eae1e9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/audio-visualization.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/audio.md",
+      "sha256": "857bf47188c6de8936f51e862f670da7e1cafa38aea8e1ae4a4920789f224077",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/audio.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/calculate-metadata.md",
+      "sha256": "711743642a475970dcadddb71805939dd6ee8f348825818cc8897b6a01e1eef0",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/calculate-metadata.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/color-correction.md",
+      "sha256": "d3cf205d54a75b8f484746b5049dd13461c1a6bad5afb15aaa0464402ba24b9d",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/color-correction.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/compositions.md",
+      "sha256": "2b09427165c8708510153c83add50c0f03992bf968962bfd5e3c373860d3853c",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/compositions.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/connected-compositions.md",
+      "sha256": "b3319698a63a9ecadb266d29820cdca51a35c090214bd9c25c72e9ce4d6d3a8e",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/connected-compositions.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/cropping.md",
+      "sha256": "e775c020c44261ceb11e8aec83233b8d0dcc00517e512d30eb88fe955d6b64cd",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/cropping.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/effects.md",
+      "sha256": "02ba183684b9acecc6e48cae47c2e69c28ba132b3e2a1d0bc8716970f3f7fea7",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/effects.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/embedding-videos.md",
+      "sha256": "3b0484bc92cd1d54fd6c9a54bc75c4f837054c90bb35e5e8959701d320c6a551",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/embedding-videos.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/ffmpeg.md",
+      "sha256": "1d83085dfb63724f374acc5f01967f6c18f3aa7df62146438262a4061a839770",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/ffmpeg.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/gifs.md",
+      "sha256": "91e17126f7f0d57efdbdbaf34e0c234f874bd6aa66ec7854b80f17b0e32c3b22",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/gifs.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/google-fonts.md",
+      "sha256": "fff29cf692ccab0cda263cd85255cf634dbb4d1d2d99e8372b01d9fedbd6cbfd",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/google-fonts.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/html-in-canvas.md",
+      "sha256": "9b896dab368f8d9aec41114f8d0b96c1fbee981419b7077d6fd61621a0a54be4",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/html-in-canvas.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/images.md",
+      "sha256": "0e6c2af8ad73483ebbc761237f230c8c0db1bd9db6b60d01d48a24b8a4059284",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/images.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/light-leaks.md",
+      "sha256": "531514d4740c5a1a3798782300db69ebfe8f61191fc7852960bc5bdf5b82200b",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/light-leaks.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/local-fonts.md",
+      "sha256": "fcad2a2e3a05419d4555c59a75454c4891455dbea91ad596c1095e2887d26a11",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/local-fonts.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/lottie.md",
+      "sha256": "666268c8151d91042162f9efe3f02fe8c62b4c45053614eb1a9325c169428826",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/lottie.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/measuring-dom-nodes.md",
+      "sha256": "a677b976eaf1cbc3cdd29cf29a3fd546c557b9a31e6b1fd70e473fde7e828733",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/measuring-dom-nodes.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/measuring-text.md",
+      "sha256": "4bed81d1ea818db3975f878152dc24ecbc17e163117dcab10761dc8690c33f0c",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/measuring-text.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/motion-blur.md",
+      "sha256": "bc7559c9d0e56dffef72dcc4fb2d89d42c587ec2204ac21d33ae0c583d59632d",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/motion-blur.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/multi-scene-video.md",
+      "sha256": "9d4abe6b0c22e86f378871b34539ed15f4f16d3d8814fafefbc672bd8d3ce3cf",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/multi-scene-video.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/parameters.md",
+      "sha256": "f7d1bba578217f896b1cce96b7de96f4843bc5a5328c8ba20fc10e9ac3976a3f",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/parameters.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/REFERENCE.md",
+      "sha256": "3bb255c5d363db46a2cd612d8dcefb7022e1061c2a22098dddfab508ba08d158",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/sequencing.md",
+      "sha256": "59f2349b125314188506cca8ea8d1386db0fa5031594569577bf1b4a555696c8",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/sequencing.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/sfx.md",
+      "sha256": "1f72e2d8858505ae2d31fa89231432714f8bc34c36164d3c0cc43a290b3f826a",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/sfx.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/silence-detection.md",
+      "sha256": "7e777b141e339ade03bbdc1d002390e849781ebd3059183f60e1b24a91210f14",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/silence-detection.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/text-highlights.md",
+      "sha256": "70773952286e1aec2ba02f2f54d2d776dad7799d87744df03b0c75637ebfb21f",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/text-highlights.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/timing-props.md",
+      "sha256": "9401cb2bb5754af3c4868cb4e5c02a98f19bfcf7d8e74802377be8c9686894ba",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/timing-props.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/timing.md",
+      "sha256": "48047e758b96aea519916479ede62b832bf51f982924978e091c37f569ab4bac",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/timing.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/transitions.md",
+      "sha256": "ab1f33f5ecbca6c12c5dbb3c2845189a036fdf782e13a820d28780bd18dd0707",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/transitions.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/video-editing.md",
+      "sha256": "57cc4c3e4e7198848243fb619b60c54e65caf002f63cf32e16ae8afc68cae4eb",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/video-editing.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/video-matting.md",
+      "sha256": "2e335e10f623642296cb94f47abcd0831279bc3bdcf7f9347381d1ae66ecb84e",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/video-matting.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/voiceover.md",
+      "sha256": "c310b9425559fac09c4ac660ae18243621565a00fb2aa052fd6e73ef34c57c7f",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/voiceover.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/agents/openai.yaml",
+      "sha256": "79e440561b613adf930f61b9f2ececc3284dfd92d06c4c282b73b461ffd16cb6",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/REFERENCE.md",
+      "sha256": "f623f9ae66d44400846dc35124d32d4501ae0349d041d64ad0daa70a5f8dc920",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/agents/openai.yaml",
+      "sha256": "9c6c75daec6eabd78cf6fbc7169be3f7dde934df1316e41df6658052056b29ee",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
+      "sha256": "09057e77b67dcda23eed8ddbf1b5bd44541a952f380913a00b3bfddaa39ab675",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/cesium-path.json",
+      "sha256": "329621928df19d115f93c472a0b7ddbd2463cad502a10722d3c23579a7441d44",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/cesium-path.json"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+      "sha256": "4d4a90e373176e840ae76ae91533fcd9dc445407693b17091c376bb597dbcb10",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/city-path.json",
+      "sha256": "3bb420736d196f726b856420b319e21a8d7fc24bca7e626d67e8b00b0544e630",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/city-path.json"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/example-Root.tsx",
+      "sha256": "51c2df109015adc992b66b62f1ffc9801ad13f3dc47e4290de40cbe1b8e7809e",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/example-Root.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts",
+      "sha256": "fab65d2d9cc0c4ca56f8a1422494d178c0e57f92a048a4720358d236ced980f0",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/sample-river.geojson",
+      "sha256": "2c9f6dd35ac4aed56580078046941235ed7e1a5d432a6549dbf7fea4e8d1e9be",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/sample-river.geojson"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md",
+      "sha256": "23ac1acc576d49d599b33c812dc697b264ebe28849088c04e9827cb47b95275f",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+      "sha256": "09e1891cec991a246eec60dbcf76c4ea84c52e0bee14321471197703395d0a91",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
+      "sha256": "c803fe443f5bab1a50408f1f6aa6aded7913577eaefcb586b320c5a96c391bf2",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-troubleshooting.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
+      "sha256": "6dbb4d1ae3f5fef9f3f6eb23e2a6d58622750714bb847b088ff58a3533839463",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+      "sha256": "8c434f680988a7212a9443ef9be0f62ef734f3d92af4dc47c11dad184677eec9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/references/render-stability.md",
+      "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/references/render-stability.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md",
+      "sha256": "8a13debcd2abfce415b5c8b7f323420ec77092d81ceb935853171ca9697b902c",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/references/render-stability.md",
+      "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/references/render-stability.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md",
+      "sha256": "72896873e63d675caaab765941dbb8d668f2790090a63b94e165f254b77ef887",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx",
+      "sha256": "6be8c7d5b3435c8d933f05394ce5e807da5fc9fe0565db94ccaee6ac049df137",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/CountryLabel.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/example-Root.tsx",
+      "sha256": "e53677a7a207e37cbc04693eca8ccbab5f5f040efdc67a8b5c030c3913895e83",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/example-Root.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+      "sha256": "c8137792824323b9db997a88c3b923e8072cf2886cd90c38d84fdbbaad8258ed",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx",
+      "sha256": "c3091e23dfd80178788d05c0bc43b17aee12aa4236d658f1a97c5acfb29a0f92",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/RiverReveal.tsx"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/tokens.ts",
+      "sha256": "29ae05eedb4988b5b8f2eb44d241b9c472533fb6ed05d4b33df3e71e0eabc71c",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/tokens.ts"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+      "sha256": "470a76cc5a45e58e7e1702cd80f74fcacf9d6e8b1ef7b05011f69853a999ba7b",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json",
+      "sha256": "73a99e77a2ce31cb3ac39be8fe4775d53ecf127a56137b587fca090067dfbb96",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/yarlung-flow.json"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md",
+      "sha256": "b99680cbda8e7d70dc2cb1a8823f66247a21fc59d10c6dae0dd9ba24d2f15b80",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md",
+      "sha256": "e09de8a4d00ea9a82b992918ec4d0302ee18979b73e6c777d584a9743092344f",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-explainer-architecture.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-geo-prep.md",
+      "sha256": "a97b1913f06195601889d4e090ad056db2fffb7b83918924c8cd92847b3829ef",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-geo-prep.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/render-stability.md",
+      "sha256": "96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/render-stability.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs",
+      "sha256": "8265f56bd7c27a7d1a5fa528a77bbe1b29c6acc0e6730233583ca53e2632d490",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/scripts/prep-geo.mjs"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md",
+      "sha256": "6fcb61a66084f4037a2fa0deb988500dd18e4ae7fa3c6923fb1142c1e521e9be",
+      "origin": ".agents/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-multimedia/get-audio-duration.md",
+      "sha256": "53b2e2ff232cae14ff9c0f7bb3ddf95c6137f7f1804cdaf50f7fe742befe0fd0",
+      "origin": ".agents/skills/remotion-best-practices/remotion-multimedia/get-audio-duration.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-multimedia/get-video-dimensions.md",
+      "sha256": "9d4cd07f11ce8fabda258b4d826e7c9b3d6827e87ee036a2c4c8a7a5aca7db76",
+      "origin": ".agents/skills/remotion-best-practices/remotion-multimedia/get-video-dimensions.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-multimedia/get-video-duration.md",
+      "sha256": "6df955602cf7fb591ecb3f529fa9740d26ec1a4893a816aa08ea9b780379a8a0",
+      "origin": ".agents/skills/remotion-best-practices/remotion-multimedia/get-video-duration.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md",
+      "sha256": "29164a346d0ba9549de08f1e5051d5ba4fc608e58334a908f63759e5e62a7da5",
+      "origin": ".agents/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-multimedia/agents/openai.yaml",
+      "sha256": "74e07a383bbf02808320ede199873d00a5fc976cb99d407056456b9abdfb0cb7",
+      "origin": ".agents/skills/remotion-best-practices/remotion-multimedia/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-multimedia/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-multimedia/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-render/REFERENCE.md",
+      "sha256": "e887bb292759ef2f87ae25be04c298a2ea37305f24b2a392dddec7209cba65db",
+      "origin": ".agents/skills/remotion-best-practices/remotion-render/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-render/transparent-videos.md",
+      "sha256": "394ccda476e084522d544471fee92d7c65672e2cbaf2201a785c3dd5c74f31a4",
+      "origin": ".agents/skills/remotion-best-practices/remotion-render/transparent-videos.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-render/agents/openai.yaml",
+      "sha256": "386699c32fdc63840ce7ff7412953831095dc4cdf60368648378c32895281290",
+      "origin": ".agents/skills/remotion-best-practices/remotion-render/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-render/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-render/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-saas/framework.md",
+      "sha256": "5e35ca3306ac15ad1df189789642cefbc62c59f4929372ffc10a67165d7b04b5",
+      "origin": ".agents/skills/remotion-best-practices/remotion-saas/framework.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-saas/player.md",
+      "sha256": "cc2f2944f1158d6ff1ddfc421a6a790f99ae86f54bbe0f0b18ef8bc7485e1b05",
+      "origin": ".agents/skills/remotion-best-practices/remotion-saas/player.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-saas/REFERENCE.md",
+      "sha256": "9dad5026098719d03b0baf2bc5d32055b64357e125186433586603ff202cc407",
+      "origin": ".agents/skills/remotion-best-practices/remotion-saas/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-saas/rendering.md",
+      "sha256": "fcf3b1df2409490ce72147dd478bd24ab405eba302ceaffb11c2fd1c883ebe05",
+      "origin": ".agents/skills/remotion-best-practices/remotion-saas/rendering.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-saas/agents/openai.yaml",
+      "sha256": "66be5403b3d10194c99e886372bbc1f4bdb2994fe560278bc7a39b4fbe7753a2",
+      "origin": ".agents/skills/remotion-best-practices/remotion-saas/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-saas/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-saas/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-studio/REFERENCE.md",
+      "sha256": "0b0592686d2be506d22311b463972f1ae3b8b2650dabb30c6bbb2f4b9658909a",
+      "origin": ".agents/skills/remotion-best-practices/remotion-studio/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-studio/agents/openai.yaml",
+      "sha256": "43afba3c8088614ece62949e33a7c8350092e76436bad87ad41e1a1ccaebea5d",
+      "origin": ".agents/skills/remotion-best-practices/remotion-studio/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-studio/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-studio/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md",
+      "sha256": "7fcc89867dd57219e6c89fa77da6efd51d57970b60cad2b6f7dd1cfb1e4d3666",
+      "origin": ".agents/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-upgrade/agents/openai.yaml",
+      "sha256": "3f3bc995d3531cfb5a714fd8f951954e118909b749217cc8418a235326d003cb",
+      "origin": ".agents/skills/remotion-best-practices/remotion-upgrade/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/remotion-best-practices/remotion-upgrade/assets/remotion-icon.svg",
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
+      "origin": ".agents/skills/remotion-best-practices/remotion-upgrade/assets/remotion-icon.svg"
+    },
+    {
+      "file": ".agents/skills/grilling/SKILL.md",
+      "sha256": "ec91c3f684a0a6323eaf30faa26d3aac5b95f28811eca6d4f108138934063c5c",
+      "origin": ".agents/skills/grilling/SKILL.md"
+    },
+    {
+      "file": ".agents/skills/grilling/agents/openai.yaml",
+      "sha256": "ad75163922ff8263acdd25ebc37420e8fcf1fccb93483fd5742e9bd26f5c45f6",
+      "origin": ".agents/skills/grilling/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/domain-modeling/ADR-FORMAT.md",
+      "sha256": "b7021c31a1c2485b07356a8110fd1fd1ae4facbab3e210983789f425f867d95b",
+      "origin": ".agents/skills/domain-modeling/ADR-FORMAT.md"
+    },
+    {
+      "file": ".agents/skills/domain-modeling/GLOSSARY-FORMAT.md",
+      "sha256": "61fa9f6f9231070461dd4f7d4cfad377c33013c1e5668e1e6c0a8e4500944b3b",
+      "origin": ".agents/skills/domain-modeling/GLOSSARY-FORMAT.md"
+    },
+    {
+      "file": ".agents/skills/domain-modeling/SKILL.md",
+      "sha256": "b62d997256cc073e123d4303da8e9db00db0e28de9739660ca3e55ab76e09cdb",
+      "origin": ".agents/skills/domain-modeling/SKILL.md"
+    },
+    {
+      "file": ".agents/skills/domain-modeling/agents/openai.yaml",
+      "sha256": "ce496c77c77a090877bff10f198c9770fb52e23088351350ea0826380f948ff8",
+      "origin": ".agents/skills/domain-modeling/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/writing-for-agents/SKILL-MECHANICS.md",
+      "sha256": "86f112c08d785cc224c13dcda75c0724b74bd62622cc61d4b7ab3dbbaf37f6fc",
+      "origin": ".agents/skills/writing-for-agents/SKILL-MECHANICS.md"
+    },
+    {
+      "file": ".agents/skills/writing-for-agents/SKILL.md",
+      "sha256": "1c0c4ebf2d221917591144f0ced4fe46dae13301cb3d6d93fc88ecf0dda6aed2",
+      "origin": ".agents/skills/writing-for-agents/SKILL.md"
+    },
+    {
+      "file": ".agents/skills/writing-for-agents/agents/openai.yaml",
+      "sha256": "486c388ed1babac6ea25001147b41d3ff6c8892b0128ae1b0bef8feea6363428",
+      "origin": ".agents/skills/writing-for-agents/agents/openai.yaml"
+    },
+    {
+      "file": ".agents/skills/ponytail/SKILL.md",
+      "sha256": "f18008471528f0adde90a560d053f85935eed5cee26c447b7177ad24472bcf32",
+      "origin": ".agents/skills/ponytail/SKILL.md"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/scripts/analyze.py",
+      "sha256": "5b0aa76ca4af8538b3a7fe86d47a68546ad4b84cbcfc0efee2ff3b2c8425f7cf",
+      "origin": ".agents/skills/reverse-engineer-video/scripts/analyze.py"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/scripts/audio.py",
+      "sha256": "fca7e31c34a5183674691b4c892688f17bfb02564a9a97b7413eee134d658f34",
+      "origin": ".agents/skills/reverse-engineer-video/scripts/audio.py"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/scripts/common.py",
+      "sha256": "0542d708d5b4130ef2b32eaf9622751c3e97c2e4d2cbbc14813454d1945dab56",
+      "origin": ".agents/skills/reverse-engineer-video/scripts/common.py"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/scripts/compare.py",
+      "sha256": "c280ca2fcf955a02ba5740f226e6a23109fb3018867d69719ad92f98599c5249",
+      "origin": ".agents/skills/reverse-engineer-video/scripts/compare.py"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/scripts/cuts.py",
+      "sha256": "ae1c598541e39675a9fe54c4aac05166cde2e0383deda7796e13bfdafdd21d35",
+      "origin": ".agents/skills/reverse-engineer-video/scripts/cuts.py"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/scripts/motion.py",
+      "sha256": "f33b21d41bb4b8aaf34a31969a420bef07219038a3ec7bb5e69416d38bd2570c",
+      "origin": ".agents/skills/reverse-engineer-video/scripts/motion.py"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/scripts/ocr.py",
+      "sha256": "eebde5ddcbad912a5bf90c0dbdb56f15e5d45042ea0cd7352011b6c3dc4a7ccb",
+      "origin": ".agents/skills/reverse-engineer-video/scripts/ocr.py"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/scripts/sheets.py",
+      "sha256": "a58beaae66b088a3d1cccdd6315a2eeae04f4e20b4042040f76e19a6413ef140",
+      "origin": ".agents/skills/reverse-engineer-video/scripts/sheets.py"
+    },
+    {
+      "file": ".agents/skills/reverse-engineer-video/reference.md",
+      "sha256": "a671a897d18af49cf2623296f8a43cd2873ba285310e49b4de1930cf51089696",
+      "origin": ".agents/skills/reverse-engineer-video/reference.md"
+    },
+    {
+      "file": "public/brand/dark-grain.png",
+      "sha256": "6914b0fb5295f3c9ab32802dce14d609db76f9ca010147a20815950835ea638d",
+      "origin": "public/dark-grain.png"
+    },
+    {
+      "file": "public/brand/logo-dukun-bursa-white.png",
+      "sha256": "fc9e72d1ddf68295be80aa676d3c511365322a5c91f82be2dd4cfbf9c995060b",
+      "origin": "public/logo-dukun-bursa-white.png"
+    },
+    {
+      "file": "public/brand/logo-dukun-bursa.png",
+      "sha256": "a77fff37ae6a88e8c5da82889648f7c12decf5b525b534123b1e73d319058654",
+      "origin": "public/logo-dukun-bursa.png"
+    },
+    {
+      "file": "public/brand/mascot-character-sheet.png",
+      "sha256": "eb33d7e4daa99bdb5426bf59c36df0760332dcb2ab8388b99b6dbac0736b9523",
+      "origin": "public/mascot-character-sheet.png"
+    },
+    {
+      "file": "public/brand/mascot-expressions.png",
+      "sha256": "a2eadc637d37b5f731e7e97dc630b6c3812187a534c2923ba8161238bdadf0bb",
+      "origin": "public/mascot-expressions.png"
+    },
+    {
+      "file": "public/brand/mascot-open.png",
+      "sha256": "e21938f10a09b9627b43142af6623f512edb70211e3041500e25e4f5cfb4f36f",
+      "origin": "public/mascot-open.png"
+    },
+    {
+      "file": "public/brand/mascot-pointing.png",
+      "sha256": "837472c5bcec8768bb088e422e7bdd3712ce3f65dd285faf76975fc39d273cf7",
+      "origin": "public/mascot-pointing.png"
+    },
+    {
+      "file": "public/brand/mascot-poses.png",
+      "sha256": "05fbdac5fb09169bc2de19753ff7b686205e212af23ebd6342c240de256f67a9",
+      "origin": "public/mascot-poses.png"
+    },
+    {
+      "file": "research/video-breakdowns/ref-001/breakdown.json",
+      "sha256": "b156bfab9b8bbd2bf7b5f7bc161180577588858d1fd408b1e97718469c078d36",
+      "origin": "research/video-breakdowns/ref-001/breakdown.json"
+    },
+    {
+      "file": "research/video-breakdowns/ref-001/breakdown.md",
+      "sha256": "58006c9d736d5cec4da6a310a75afea060f1c88ad0afee1d748f5787f9cbd197",
+      "origin": "research/video-breakdowns/ref-001/breakdown.md"
+    },
+    {
+      "file": "research/video-breakdowns/ref-001/contact_sheet.jpg",
+      "sha256": "17efb88cc2724deb975dad1dd3d85bc34c0812650ba9c73a15387e58c85cbc88",
+      "origin": "research/video-breakdowns/ref-001/contact_sheet.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-001/shots_detail.jpg",
+      "sha256": "e9d1f9e62a8eaa15a28ba6fdb407d79bdaa20dcdfaa908018f7c7cab61d19f61",
+      "origin": "research/video-breakdowns/ref-001/shots_detail.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-001/source.mp4",
+      "sha256": "3cb247c00e06bb254832f05cefd6d9e1f681837324afa34d12cc5e849eb7df66",
+      "origin": "research/video-breakdowns/ref-001/source.mp4"
+    },
+    {
+      "file": "research/video-breakdowns/ref-001/timeline.png",
+      "sha256": "d8badac2ce3db4092d57ac9731f21685a18caaf3e2fb04f3ae39678b5da2f30f",
+      "origin": "research/video-breakdowns/ref-001/timeline.png"
+    },
+    {
+      "file": "research/video-breakdowns/ref-002/breakdown.json",
+      "sha256": "c5babcb9a48a87f4decd63e64ce0988a2c61cd1fb753b44137f7cd14f1df0745",
+      "origin": "research/video-breakdowns/ref-002/breakdown.json"
+    },
+    {
+      "file": "research/video-breakdowns/ref-002/breakdown.md",
+      "sha256": "9ce573d1d7a8de39b6d815a192aba968833e4fc193d5a86dfe03f7e74cfe5c3a",
+      "origin": "research/video-breakdowns/ref-002/breakdown.md"
+    },
+    {
+      "file": "research/video-breakdowns/ref-002/contact_sheet.jpg",
+      "sha256": "2350c43f203ed02ba92c5d74654baeefcf52c8f10c713f364999accb3594ccf5",
+      "origin": "research/video-breakdowns/ref-002/contact_sheet.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-002/shots_detail_01.jpg",
+      "sha256": "14d329ea1baac2657569e2aa5c54e566aea706d3b24d7a5d3733c55a576945ec",
+      "origin": "research/video-breakdowns/ref-002/shots_detail_01.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-002/shots_detail_02.jpg",
+      "sha256": "d8839b70ac9020a9466b90e575cd680b64910abe83a5dc60658ddf30513c64a3",
+      "origin": "research/video-breakdowns/ref-002/shots_detail_02.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-002/source.mp4",
+      "sha256": "5cb86336bd293d537085599a41ab066ab5d2e8f0f2ef8f8f1f612b624fe71bea",
+      "origin": "research/video-breakdowns/ref-002/source.mp4"
+    },
+    {
+      "file": "research/video-breakdowns/ref-002/timeline.png",
+      "sha256": "9c5707e0f58a97a6d9c7eb0bfc4899952181a46f1572c2616637b479b7bc965e",
+      "origin": "research/video-breakdowns/ref-002/timeline.png"
+    },
+    {
+      "file": "research/video-breakdowns/ref-003/breakdown.json",
+      "sha256": "053fc633f53da5d615fc134c1afcde0c26439e235aa93ad8485375eb77f1f6d3",
+      "origin": "research/video-breakdowns/ref-003/breakdown.json"
+    },
+    {
+      "file": "research/video-breakdowns/ref-003/breakdown.md",
+      "sha256": "57038f93aeaac7d26fccb9b24eba1089e879c26884548281586ae7d659103386",
+      "origin": "research/video-breakdowns/ref-003/breakdown.md"
+    },
+    {
+      "file": "research/video-breakdowns/ref-003/contact_sheet.jpg",
+      "sha256": "691a7e1352ac187d5c74fade3030db8aa87b02eaf7ea1d6dbd6df169108e8bed",
+      "origin": "research/video-breakdowns/ref-003/contact_sheet.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-003/shots_detail_01.jpg",
+      "sha256": "b5f19e58ec5c0c2d87f3daa66fbd6faaf4d832d65d143da63ea62f3717e0404c",
+      "origin": "research/video-breakdowns/ref-003/shots_detail_01.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-003/shots_detail_02.jpg",
+      "sha256": "571466fd75a1d94b49d89d69d035188575516fb9c27c7a9cee4004935ae66007",
+      "origin": "research/video-breakdowns/ref-003/shots_detail_02.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-003/source.mp4",
+      "sha256": "15063762d3bcd78b99843e3f3a06e2f7e7ce98172bac219deea4854d434e6ef2",
+      "origin": "research/video-breakdowns/ref-003/source.mp4"
+    },
+    {
+      "file": "research/video-breakdowns/ref-003/timeline.png",
+      "sha256": "f646737d47e3104ca87083686cd12c78c4b49929bec3b218d76fa064dcc6d415",
+      "origin": "research/video-breakdowns/ref-003/timeline.png"
+    },
+    {
+      "file": "research/video-breakdowns/ref-004/breakdown.json",
+      "sha256": "1166306f057690ef1e9887b0f240a58938e0ecdb6f5a44b558f582f01f7aede0",
+      "origin": "research/video-breakdowns/ref-004/breakdown.json"
+    },
+    {
+      "file": "research/video-breakdowns/ref-004/breakdown.md",
+      "sha256": "9f0cf85fa062393505f533df7e0249fff138389187c485eb8ce446d290d4d551",
+      "origin": "research/video-breakdowns/ref-004/breakdown.md"
+    },
+    {
+      "file": "research/video-breakdowns/ref-004/contact_sheet.jpg",
+      "sha256": "1a024163e9e158585ebd91e3df7aeb356e6fad141e7050562a764f31c456037f",
+      "origin": "research/video-breakdowns/ref-004/contact_sheet.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-004/shots_detail.jpg",
+      "sha256": "c179b5892019b3fe2f16999ad5c1cf74785d323f43b80bf51e9dc220b0b07268",
+      "origin": "research/video-breakdowns/ref-004/shots_detail.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-004/source.mp4",
+      "sha256": "75ef193c4df9be3f573657cc15fa313c01e92341ed298af58897304b6b8214c7",
+      "origin": "research/video-breakdowns/ref-004/source.mp4"
+    },
+    {
+      "file": "research/video-breakdowns/ref-004/timeline.png",
+      "sha256": "994c6f2250346701171820619033700b9a1eadf997c2d5ad2867a89fe874e472",
+      "origin": "research/video-breakdowns/ref-004/timeline.png"
+    },
+    {
+      "file": "research/video-breakdowns/ref-005/breakdown.json",
+      "sha256": "fae7e0133bcaa6485146f03cbbcde85c66181aebbd1436682e96c456073c196e",
+      "origin": "research/video-breakdowns/ref-005/breakdown.json"
+    },
+    {
+      "file": "research/video-breakdowns/ref-005/breakdown.md",
+      "sha256": "81d7d77b5892f7c1f00b9776316ad64dee928835d7fc4a2ef8ba82a3fc2dd79c",
+      "origin": "research/video-breakdowns/ref-005/breakdown.md"
+    },
+    {
+      "file": "research/video-breakdowns/ref-005/contact_sheet.jpg",
+      "sha256": "d8d6c3d8f7a4c668977b25759ff6f08ba756f824a0ceb2d1434ca5c5f293c2ea",
+      "origin": "research/video-breakdowns/ref-005/contact_sheet.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-005/principles_notes.json",
+      "sha256": "3c23cfa6f7c30b5cf8863623b73332d50fb9cff206400efe017f08f8d70ce6b9",
+      "origin": "research/video-breakdowns/ref-005/principles_notes.json"
+    },
+    {
+      "file": "research/video-breakdowns/ref-005/shots_detail.jpg",
+      "sha256": "688f98599638f93d6745b90d4d47c2c45e3b20179880802b1088e24247dc30ae",
+      "origin": "research/video-breakdowns/ref-005/shots_detail.jpg"
+    },
+    {
+      "file": "research/video-breakdowns/ref-005/source.mp4",
+      "sha256": "f378deafc2b3dbbff48e401c4231d5410be278efb1cbb14187b77c498cdd0698",
+      "origin": "research/video-breakdowns/ref-005/source.mp4"
+    },
+    {
+      "file": "research/video-breakdowns/ref-005/timeline.png",
+      "sha256": "6b4cba85ec4b34ea629759a67aec1ef8dada9b349e599c7f19c9945427b5cbed",
+      "origin": "research/video-breakdowns/ref-005/timeline.png"
+    },
+    {
+      "file": "research/visual-references/dukun-bursa-reels/notes.json",
+      "sha256": "6bc48f304f1266dfa29cd591d9f0026cfe31136d4f42c9bd3eb17893d302fe5e",
+      "origin": "research/visual-references/dukun-bursa-reels/notes.json"
+    },
+    {
+      "file": "research/visual-references/dukun-bursa-reels/frames/ref-001.jpg",
+      "sha256": "751e60c96d1625a0bed7334c7b73b1c3d99f1ee1f64b6d76f3743a13289248c8",
+      "origin": "research/visual-references/dukun-bursa-reels/frames/ref-001.jpg"
+    },
+    {
+      "file": "research/visual-references/dukun-bursa-reels/frames/ref-002.jpg",
+      "sha256": "18e547739e9e28b0ab40dae1f742af3c9a72f4e6682ea513354d7b2796aef0d5",
+      "origin": "research/visual-references/dukun-bursa-reels/frames/ref-002.jpg"
+    },
+    {
+      "file": "research/visual-references/dukun-bursa-reels/frames/ref-003.jpg",
+      "sha256": "ddf2215a6126012b3b24c183e177f5d0131ae6396e6e9f2286a721c2454f2800",
+      "origin": "research/visual-references/dukun-bursa-reels/frames/ref-003.jpg"
+    },
+    {
+      "file": "research/visual-references/dukun-bursa-reels/frames/ref-004.jpg",
+      "sha256": "45dd3a4753ea342b08f452a77aa2c1e6f3b82e0d3d5813c9fa42b4043790b5cf",
+      "origin": "research/visual-references/dukun-bursa-reels/frames/ref-004.jpg"
+    },
+    {
+      "file": "research/visual-references/dukun-bursa-reels/frames/ref-005.jpg",
+      "sha256": "2bc1bb9292c7a4af8d9d6da9f82f5ba6139351e83c59bcfa2eeac85f339bd408",
+      "origin": "research/visual-references/dukun-bursa-reels/frames/ref-005.jpg"
+    },
+    {
+      "file": "research/visual-references/dukun-bursa-reels/frames/ref-006.jpg",
+      "sha256": "78d6d6b96bd2ed91f71f64918182a0be02143b7b8460314928deec5dba4f0c1d",
+      "origin": "research/visual-references/dukun-bursa-reels/frames/ref-006.jpg"
+    },
+    {
+      "file": "production-memory/episodes/001-ftse/images/initial-hook-f210.png",
+      "sha256": "07d36f01bb37d7a33b9013a3e6ba3b9403306a0d3244b337e6cf8d3d9ce14713",
+      "origin": "episodes/001_FTSE_14_saham_keluar/analysis/scene-01-before-f0210.png"
+    },
+    {
+      "file": "production-memory/episodes/001-ftse/images/hook-review-f318.png",
+      "sha256": "08c86d3b95db149c279450fee3213b40b76283d368cc0ad2162d8f9f7d62d37c",
+      "origin": "episodes/001_FTSE_14_saham_keluar/analysis/review-frame-318.png"
+    },
+    {
+      "file": "production-memory/episodes/001-ftse/images/diagram-review-f1830.png",
+      "sha256": "7d8560d0821abe27fc003fcb342357b6c81a2e8d7f95e65b2880daa9adc7ec5e",
+      "origin": "episodes/001_FTSE_14_saham_keluar/analysis/review-frame-1830.png"
+    },
+    {
+      "file": "production-memory/episodes/002-fed-rupiah/images/opening-contact.png",
+      "sha256": "4ef4bc3862845e98e19ab807dae5d0271babe05ad476accc936c9ae2a2f28b08",
+      "origin": "episodes/002_THE_FED_RUPIAH/analysis/opening-contact-sheet.png"
+    },
+    {
+      "file": "production-memory/episodes/002-fed-rupiah/images/full-preview-pass.png",
+      "sha256": "800c41f5cdb47a12fdcf2eef2a9ab940a1652e3a1f78a581b92896df0059c868",
+      "origin": "episodes/002_THE_FED_RUPIAH/analysis/full-preview/contact.png"
+    },
+    {
+      "file": "production-memory/episodes/002-fed-rupiah/images/revision-contact.png",
+      "sha256": "6a3bdf078385c7eadd35d305cb2416284e8c4b790af5baf09fd1e9edfa507a39",
+      "origin": "episodes/002_THE_FED_RUPIAH/analysis/revision-preview/contact.png"
+    }
+  ]
+}

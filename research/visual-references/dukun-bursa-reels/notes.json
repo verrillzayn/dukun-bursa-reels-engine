@@ -1,0 +1,1239 @@
+﻿[
+	{
+		"clasification_name": "Text-Centric Scenes",
+		"breakdown": [
+			{
+				"Point_To": "image overall scene",
+				"note": "Scene sepenuhnya dibangun menggunakan tipografi sebagai subjek utama. Tidak terdapat ilustrasi, footage, atau objek visual dominan. Seluruh pesan disampaikan melalui kombinasi teks, ukuran, warna, dan komposisi.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background",
+				"note": "Background hampir hitam, sekitar #0D0E12, dengan sedikit variasi tonal dan kesan matte. Warna gelap meningkatkan kontras terhadap teks hijau neon dan abu-abu terang.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative lines: vertical",
+				"note": "Garis vertikal sangat tipis berwarna abu-abu gelap dengan opacity rendah. Terletak di sisi kiri dan kanan komposisi, membentuk kesan panel atau editorial frame.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative lines: horizontal",
+				"note": "Garis horizontal tipis yang sedikit melengkung, ditempatkan di bagian atas dan bawah. Menciptakan kesan perspektif, kedalaman, dan cinematic framing.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: main headline",
+				"note": "Menggunakan vertical editorial composition. Kata VALUE menjadi pusat perhatian di area tengah-atas layar, dengan supporting headline di atas dan microcopy di bawah.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: negative space",
+				"note": "Ruang kosong gelap yang luas memisahkan setiap kelompok teks. Memberikan breathing room, mengurangi visual clutter, dan mengarahkan perhatian penonton ke elemen terpenting.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: visual repetition",
+				"note": "Frasa Bring + Value + Bring diulang pada bagian atas dan bawah layar. Repetisi ini membangun keseimbangan visual dan membuat scene terasa seperti satu kesatuan desain editorial.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image color palette",
+				"note": "Palet minimalis yang didominasi near-black #0D0E12, neon green #49F984, light gray #C7C8CC, dan muted charcoal #24252B. Kode warna merupakan estimasi visual.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image visual depth",
+				"note": "Kedalaman visual dibangun melalui layering tipografi. Tulisan win berwarna gelap ditempatkan sebagai background element, sementara headline VALUE memiliki kontras tinggi di foreground.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image scene text dominance",
+				"note": "Walaupun terdapat beberapa objek realistis, identitas scene tetap sangat dipengaruhi oleh tipografi besar di tengah, background script typography, dan microcopy pendukung. Teks bukan satu-satunya elemen, tetapi memainkan peran sentral dalam membentuk makna dan atmosfer.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image central message structure",
+				"note": "Pesan utama scene dibangun dari satu headline besar di tengah yang didukung oleh statement kecil di atas dan bawah. Struktur ini mendekati pola text-centric scene, walaupun tidak sepenuhnya murni karena adanya objek-objek uang yang cukup dominan.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background typography",
+				"note": "Kata script besar semi-transparan di belakang elemen utama memperkuat nuansa text-led composition. Background typography ini membantu scene terasa lebih tipografis dan bukan sekadar product collage.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image classification nuance",
+				"note": "Klasifikasi ini bersifat pendukung, bukan utama. Scene ini tidak semurni text-centric scene karena objek fisik masih sangat dominan. Namun, proporsi penggunaan tipografi dan cara teks membentuk narasi cukup kuat untuk dicatat sebagai secondary stylistic influence.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "Object and Text Scenes",
+		"breakdown": [
+			{
+				"Point_To": "image overall scene",
+				"note": "Scene menggabungkan beberapa objek konkret bertema uang dengan tipografi editorial. Fokus naratif dibangun dari hubungan antara objek fisik (koin, botol berisi koin, uang kertas) dan teks utama \u0027Fighting For Scraps economy\u0027. Komposisinya menyerupai mixed-media editorial collage.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object group - visual asset type",
+				"note": "Jenis aset: Mixed Photorealistic Object Cutouts / Photographic Collage. Objek-objek utama terlihat seperti gambar realistis yang dipotong dari background lalu disusun ke dalam layout. Bukan flat SVG illustration. Indikatornya adalah tekstur realistis logam, kaca, bayangan lembut, lipatan uang, refleksi kaca, dan perspektif natural. Sumber asli belum terverifikasi, sehingga kemungkinan render realistis tetap tidak bisa sepenuhnya dikesampingkan.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: glass jar with coins - visual asset type",
+				"note": "Jenis aset: Photorealistic Image / Realistic Cutout. Botol kaca transparan berisi beberapa koin tembaga terlihat realistis, dengan highlight, refleksi, refraction ringan, dan bayangan lembut. Tampak seperti foto produk yang dipotong dari background, bukan ilustrasi vektor.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: glass jar with coins",
+				"note": "Botol kaca diletakkan miring diagonal dari kiri-bawah ke kanan-atas, tutup logam berada di kiri-atas botol. Di dalamnya terdapat sejumlah koin tembaga yang terkumpul di dasar botol. Objek ini menjadi salah satu focal point utama karena ukuran besar, posisi dekat pusat, dan detail visual tinggi.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: one dollar bill - visual asset type",
+				"note": "Jenis aset: Photorealistic Image / Realistic Cutout. Uang kertas satu dolar terlihat seperti foto atau render realistis dengan detail cetakan, lipatan, shading, dan tekstur permukaan. Tidak terlihat seperti ilustrasi datar atau SVG.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: one dollar bill",
+				"note": "Uang kertas satu dolar ditempatkan horizontal di area bawah-tengah. Kondisinya tampak kusut, sedikit sobek atau terlipat di sudut kiri atas, dan ditempel menggunakan potongan tape krem di sisi kanan dan kiri. Objek ini memperkuat tema \u0027scraps\u0027 atau keterbatasan ekonomi melalui visual uang pecahan kecil yang tampak usang.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object: upper-left coin - visual asset type",
+				"note": "Jenis aset: Photorealistic Image / Realistic Cutout. Koin di kiri-atas tampak seperti foto atau render realistis dengan tekstur logam, pencahayaan lembut, dan blur. Bukan ilustrasi vektor.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object: upper-left coin",
+				"note": "Sebuah koin tembaga besar muncul terpotong di pojok kiri-atas. Koin ini mengalami blur cukup kuat, sehingga berfungsi sebagai foreground framing element sekaligus memberi kedalaman komposisi.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object: left-middle coin - visual asset type",
+				"note": "Jenis aset: Photorealistic Image / Realistic Cutout. Koin kecil di sisi kiri tengah memiliki detail realistis pada relief wajah, tekstur metal, serta pantulan cahaya. Bukan SVG atau ilustrasi datar.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object: left-middle coin",
+				"note": "Sebuah koin kecil ditempatkan di kiri-tengah dekat area teks utama. Koin ini lebih tajam dibanding koin kiri-atas. Posisi dan skalanya membantu menyeimbangkan botol kaca yang lebih besar di sisi kanan.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object: bottom-right coin - visual asset type",
+				"note": "Jenis aset: Photorealistic Image / Realistic Cutout. Koin besar yang terpotong di kanan-bawah memiliki kualitas realistis dengan blur dan gradasi metalik. Bukan ilustrasi vector.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object: bottom-right coin",
+				"note": "Koin besar terpotong di pojok kanan-bawah, sebagian besar berada di luar frame. Objek ini berperan sebagai framing foreground dan menciptakan rasa kedalaman visual.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object composition",
+				"note": "Objek disusun sebagai collage editorial: koin blur di kiri-atas, koin kecil di kiri-tengah, botol kaca besar di kanan-tengah, uang satu dolar di bawah-tengah, dan koin blur besar di kanan-bawah. Pola ini menciptakan ritme visual diagonal dan distribusi berat yang seimbang.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background",
+				"note": "Background menggunakan warna abu-abu muda mendekati off-white, sekitar #E9E9E9 hingga #F1F1F1, dengan nuansa matte dan sedikit gradasi tonal. Background netral ini memberi ruang bagi objek dan teks hitam untuk tampil dominan.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background shape: large pale circular form",
+				"note": "Terdapat bentuk lingkaran atau busur besar berwarna abu-abu sangat muda di area kiri-tengah hingga bawah-tengah. Bentuk ini menjadi elemen grafis lembut yang membantu memberi struktur pada area headline.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background script word",
+				"note": "Terdapat kata script besar berwarna abu-abu transparan di belakang elemen utama, terbaca sebagai \u0027Create\u0027 atau bagian dari kata serupa. Hurufnya besar, melengkung, dan memiliki opacity rendah. Elemen ini berfungsi sebagai background typography dan menambah kedalaman visual.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object and text relationship",
+				"note": "Objek-objek uang bukan sekadar dekorasi, tetapi mengilustrasikan narasi tentang kelangkaan, uang receh, dan penciptaan nilai. Botol berisi koin, penny, dan one-dollar bill semuanya mendukung makna frasa \u0027Fighting For Scraps economy\u0027.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image visual hierarchy",
+				"note": "Hierarki dibangun melalui beberapa lapisan: headline di pusat sebagai pesan utama, botol kaca dan uang satu dolar sebagai hero objects, quote kecil di atas dan bawah sebagai supporting narrative, lalu elemen samping dan background script sebagai dekoratif.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image negative space",
+				"note": "Walaupun terdapat banyak elemen, masih ada cukup ruang kosong di area atas-tengah, kiri-bawah, dan beberapa area pinggir sehingga scene tidak terasa penuh. Negative space menjaga keterbacaan teks utama.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image color palette",
+				"note": "Palet warna didominasi abu-abu muda, hitam, abu-abu gelap, tembaga/copper dari koin, hijau kusam pada uang dolar, serta krem muda pada tape. Kombinasi ini menghasilkan editorial palette yang netral dan sedikit vintage. Kode warna merupakan estimasi visual.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image overall visual style",
+				"note": "Gaya visual merupakan mixed-media editorial collage: photorealistic money objects + layered typography + abstract shapes + framing text on the edges. Style ini terasa modern, concept-driven, dan cocok untuk narasi ekonomi atau self-improvement bertema value creation."
+			},
+			{
+				"Point_To": "image main object: stack of $100 bills",
+				"note": "Objek utama berupa tumpukan uang kertas pecahan 100 dolar AS yang diikat pita kertas putih. Menggunakan tampilan photorealistic dengan detail tekstur uang, perspektif tiga dimensi, dan pencahayaan lembut. Ditempatkan secara diagonal di area tengah-atas sebagai hero object sekaligus focal point visual.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: positioning",
+				"note": "Tumpukan uang diposisikan secara diagonal dari kiri-bawah menuju kanan-atas, menciptakan dynamic composition. Objek berada di atas headline dan sedikit bergeser ke kanan dari pusat layar. Orientasi diagonal memberikan kontras terhadap teks yang tersusun horizontal.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: shadow and depth",
+				"note": "Terdapat bayangan lembut di bawah tumpukan uang yang membuat objek terlihat mengambang di atas background. Kedalaman dibangun melalui perspektif objek, lapisan uang yang bertumpuk, dan pemisahan visual antara foreground dengan grid di belakangnya.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background",
+				"note": "Background putih bersih mendekati #FFFFFF dengan pendekatan minimalist editorial design. Tidak terlihat tekstur kertas yang kuat. Warna netral membuat objek uang dan headline hitam menjadi elemen paling dominan.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background: technical grid",
+				"note": "Grid geometris menggunakan garis putus-putus sangat tipis berwarna abu-abu muda dengan opacity rendah. Terletak di belakang tumpukan uang, membentuk pola horizontal dan vertikal. Memberikan kesan technical, structured, dan precision-oriented tanpa mengganggu objek utama.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative elements: curved black lines",
+				"note": "Dua garis lengkung hitam sangat tipis dengan ketebalan mendekati 1 px. Satu kurva turun dari area kiri-atas menuju tengah, sedangkan kurva lainnya melintang dari sisi kiri menuju kanan-bawah. Keduanya membangun framing abstrak, visual flow, dan kesan pergerakan dalam komposisi statis.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative element: barcode",
+				"note": "Elemen barcode hitam berukuran kecil ditempatkan di area kiri-bawah, tepat di bawah supporting paragraph. Memiliki garis vertikal dengan variasi ketebalan dan jarak. Berfungsi sebagai decorative editorial detail yang memberikan kesan label produk atau katalog. Fungsionalitas barcode tidak dapat dipastikan dari gambar.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: object and text relationship",
+				"note": "Menggunakan vertical stacked composition dengan urutan hero object di tengah-atas, headline besar di bawahnya, supporting paragraph, kemudian barcode. Objek uang mengilustrasikan klaim finansial yang disampaikan melalui teks sehingga visual dan narasi saling mendukung.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: negative space",
+				"note": "Area putih yang luas di bagian atas, sisi kanan, dan bawah menghasilkan negative space yang kuat. Pemisahan antarelemen membuat objek uang terlihat menonjol dan memberikan ruang bagi headline untuk tampil dominan tanpa visual clutter.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image visual hierarchy",
+				"note": "Hierarki visual dibangun melalui tiga level utama: tumpukan uang sebagai visual anchor, headline hitam berukuran besar sebagai pesan utama, dan supporting paragraph berukuran kecil sebagai informasi sekunder. Grid, kurva, dan barcode berada pada hierarki dekoratif.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image color palette",
+				"note": "Palet didominasi putih sekitar #FFFFFF, hitam sekitar #050505, abu-abu muda untuk grid, dan warna hijau-keabuan alami dari uang dolar. Kombinasi ini menghasilkan high-contrast monochromatic editorial style dengan objek uang sebagai sumber warna utama. Kode warna merupakan estimasi visual.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image overall visual style",
+				"note": "Menggunakan minimalist commercial editorial aesthetic dengan kombinasi photorealistic object, bold typography, technical grid, abstract curved lines, dan negative space. Desain berfokus pada satu objek konkret yang memperkuat pesan finansial.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "On-Screen Captions Design",
+		"breakdown": [
+			{
+				"Point_To": "image text: wealth is rarely created by fighting over what already exists.",
+				"note": "Sans-serif ringan, warna abu-abu gelap hingga hitam lembut, ukuran kecil, diletakkan di area atas-tengah kiri. Berfungsi sebagai introductory microcopy atau philosophical statement. Keterbacaannya sebagian terganggu oleh background script dan foreground coin, namun tetap terbaca.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Fighting",
+				"note": "Sans-serif tipis atau light geometric sans, ukuran besar, warna abu-abu gelap atau hitam lembut. Ditempatkan tepat di atas kata \u0027For Scraps\u0027. Kata ini menjadi bagian pertama dari headline utama dan berfungsi sebagai opener dengan weight yang lebih ringan daripada kata di bawahnya.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: For",
+				"note": "Display serif tebal dengan kontras tinggi, warna hitam atau hampir hitam, ukuran sangat besar. Ditempatkan di kiri-bawah dari kelompok headline utama. Menjadi salah satu kata paling dominan secara visual melalui skala besar, ketebalan, dan gaya serif yang kontras.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Scraps",
+				"note": "Display serif tebal, ukuran sangat besar, warna abu-abu gelap atau hitam lembut. Diletakkan di kanan kata \u0027For\u0027. Menggunakan gaya serif serupa dengan \u0027For\u0027, namun tampak sedikit lebih lembut atau blur pada beberapa bagian, sehingga terasa lebih atmosferik.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: economy",
+				"note": "Script/cursive tipis, italic, warna gelap, ukuran lebih kecil daripada \u0027For Scraps\u0027. Ditempatkan di bawah kanan kata \u0027Scraps\u0027. Berfungsi sebagai aksen tipografi tambahan yang mengubah headline menjadi frasa lengkap: \u0027Fighting For Scraps economy\u0027.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image headline: Fighting / For Scraps / economy",
+				"note": "Headline dibangun melalui kombinasi tiga gaya font: sans-serif ringan untuk \u0027Fighting\u0027, serif tebal kontras tinggi untuk \u0027For Scraps\u0027, dan script italic untuk \u0027economy\u0027. Ini menciptakan hierarki yang kaya dan editorial, sangat selaras dengan prinsip penekanan kata penting melalui kombinasi font dan ukuran.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: It\u0027s created by building something new that didn\u0027t exist before.",
+				"note": "Sans-serif ringan, warna abu-abu gelap, ukuran kecil hingga medium, diletakkan di area bawah-tengah. Teks ini berfungsi sebagai concluding statement yang menutup makna visual scene.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography hierarchy",
+				"note": "Terdapat setidaknya tiga level hierarki: headline utama berukuran sangat besar, quote/statement pendukung berukuran kecil, dan elemen kata background beropasitas rendah. Perbedaan skala, ketebalan, dan jenis font mengarahkan urutan baca penonton.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography pattern",
+				"note": "Pola tipografi menggunakan small supporting copy + large emphasized keywords + accent script word. Kombinasi ini sangat dekat dengan logika caption premium: pilih kata penting, perbesar, lalu dukung dengan kata lain di sekitar ruang kosong yang tersedia.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image font combination",
+				"note": "Scene menggabungkan setidaknya tiga keluarga gaya tipografi: light sans-serif untuk explanatory lines, bold/high-contrast serif untuk headline utama, dan cursive/script untuk aksen emosional. Font persisnya tidak bisa dipastikan dari screenshot, tetapi karakter visualnya sangat jelas.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text color treatment",
+				"note": "Warna teks utama didominasi hitam dan abu-abu gelap. Tidak ada accent color terang seperti hijau neon. Penekanan dibangun melalui perbedaan ketebalan dan ukuran, bukan warna.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text alignment and placement",
+				"note": "Teks utama tidak tersusun dalam blok yang sangat rapi seperti poster formal, tetapi diletakkan secara editorial mengikuti ruang yang dibentuk objek. Headline berada di area tengah-kiri, quote kecil di atas-tengah, dan closing statement di bawah-tengah. Ini memberi kesan layout yang hidup namun tetap terkontrol.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text emphasis strategy",
+				"note": "Penekanan utama diberikan pada kata \u0027For\u0027 dan \u0027Scraps\u0027 melalui skala terbesar dan style serif dramatis. Kata \u0027Fighting\u0027 berperan sebagai setup, sedangkan \u0027economy\u0027 menjadi emotional or tonal embellishment. Ini menunjukkan penggunaan emphasis by scale and font contrast.",
+				"evidence": "frames/ref-005.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: think how to bring",
+				"note": "Sans-serif ringan, mirip Inter Light, warna abu-abu terang, ukuran medium, seluruhnya lowercase. Ditempatkan tepat di atas kata VALUE sebagai supporting headline.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: VALUE",
+				"note": "Display serif berkontras tinggi, mirip Playfair Display atau Didone, uppercase, ukuran sangat besar, warna hijau neon sekitar #49F984. Menjadi focal point utama melalui kontras warna, ukuran, dan ketebalan visual.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: win",
+				"note": "Font script/cursive tebal, ukuran oversized, warna charcoal sekitar #24252B dengan kontras rendah terhadap background. Sebagian huruf terpotong di sisi kiri. Berfungsi sebagai decorative background typography.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Value is what builds trust over time.",
+				"note": "Sans-serif ringan berukuran sangat kecil, warna abu-abu redup. Ditempatkan di atas tulisan win sebagai microcopy pendukung. Menggunakan hierarki visual rendah.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: If you want to win, start by delivering real value.",
+				"note": "Sans-serif ringan, ukuran kecil, warna abu-abu terang. Ditempatkan di bawah dan sedikit ke kanan dari kata VALUE. Menggunakan alignment kanan dan dua baris untuk membentuk komposisi asimetris.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: When customers",
+				"note": "Sans-serif ringan, ukuran medium. Kata When menggunakan abu-abu terang, sedangkan customers menggunakan hijau neon. Teknik selective keyword highlighting menekankan kata penting tanpa mengubah ukuran font secara drastis.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: come first internally, success follows naturally.",
+				"note": "Sans-serif ringan, ukuran kecil, warna abu-abu terang. Ditempatkan tepat di bawah When customers, menggunakan center alignment sebagai supporting statement.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Bring + Value + Bring (top)",
+				"note": "Sans-serif ringan, ukuran medium-kecil, warna abu-abu terang. Tiga kelompok kata dipisahkan tanda plus dan didistribusikan secara horizontal. Berfungsi sebagai decorative header.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Bring + Value + Bring (bottom)",
+				"note": "Mengulang tipografi dan susunan header bagian atas. Ditempatkan dekat tepi bawah layar untuk menciptakan visual repetition dan keseimbangan komposisi.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography hierarchy",
+				"note": "Menggunakan tiga tingkatan hierarki: headline utama dengan ukuran sangat besar, supporting headline berukuran medium, dan microcopy berukuran kecil. Perbedaan skala memandu urutan pembacaan.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography pattern",
+				"note": "Kombinasi light sans-serif untuk informasi pendukung, oversized high-contrast serif untuk kata utama, dan decorative script untuk background. Polanya berupa small supporting text + large emphasized keyword + secondary microcopy.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image keyword highlighting",
+				"note": "Warna hijau neon digunakan secara selektif pada kata VALUE dan customers. Teknik ini menekankan kata kunci dan menciptakan konsistensi visual tanpa harus memberikan warna mencolok pada seluruh teks.",
+				"evidence": "frames/ref-003.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: over $20,000",
+				"note": "Sans-serif bold hingga extra-bold, mirip Helvetica Neue Bold atau Inter ExtraBold, warna hitam mendekati #050505. Ukuran sangat besar dengan letter spacing rapat. Menggunakan lowercase untuk kata over dan angka numerik sebagai penekanan nominal. Ditempatkan rata kiri di bagian bawah objek uang.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: In a single month",
+				"note": "Sans-serif bold hingga extra-bold yang konsisten dengan baris pertama. Warna hitam, ukuran sangat besar, letter spacing rapat, dan line height relatif padat. Menggunakan sentence case. Diletakkan tepat di bawah over $20,000 dengan left alignment yang sama.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image headline: over $20,000 / In a single month",
+				"note": "Headline dibangun menggunakan dua baris tipografi berukuran besar dan berat visual tinggi. Polanya adalah financial claim pada baris pertama dan time-based context pada baris kedua. Penekanan dihasilkan melalui skala, bold weight, kontras hitam-putih, serta penggunaan angka $20,000 sebagai information hook.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: we run a lead-driven sales team",
+				"note": "Sans-serif regular, warna abu-abu gelap, ukuran kecil hingga medium, menggunakan lowercase. Ditempatkan di bawah headline dengan left alignment. Sebagian teks terlihat mengalami blur sehingga hanya beberapa bagian yang terbaca jelas.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: where our average rep earns well over six figures in paid commissions",
+				"note": "Supporting copy menggunakan sans-serif regular dengan ukuran jauh lebih kecil dibanding headline. Warna abu-abu gelap dan tersusun dalam beberapa baris. Beberapa kelompok kata terlihat kabur sementara bagian lainnya lebih tajam, menciptakan variasi ketajaman dan selective visual emphasis.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: by simply following our proven blueprint.",
+				"note": "Sans-serif regular berukuran kecil, warna abu-abu gelap, berada pada baris akhir supporting paragraph. Sebagian karakter terlihat blur. Berfungsi sebagai closing statement dalam kelompok teks sekunder.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image supporting paragraph: blur treatment",
+				"note": "Supporting paragraph menampilkan variasi ketajaman: sebagian kata terlihat relatif tajam dan sebagian lainnya mengalami blur horizontal. Efek ini menyerupai selective text blur atau directional blur. Namun, dari gambar statis belum dapat dipastikan apakah blur tersebut merupakan efek desain yang disengaja, motion blur, atau artefak rendering.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography hierarchy",
+				"note": "Menggunakan dua tingkatan tipografi dominan: headline extra-bold berukuran sangat besar dan supporting paragraph regular berukuran kecil. Perbedaan ukuran, font weight, dan kontras membuat headline menjadi fokus utama sementara deskripsi tetap bersifat sekunder.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography alignment",
+				"note": "Headline dan supporting paragraph menggunakan left alignment yang konsisten, dimulai dari margin kiri sekitar 12-13% lebar gambar. Penggunaan satu garis alignment menghasilkan structured editorial layout meskipun objek utama ditempatkan secara diagonal.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography spacing",
+				"note": "Jarak antarbaris headline relatif rapat untuk menciptakan kesan padat dan kuat. Jarak antara headline dan supporting paragraph lebih besar sehingga kedua kelompok informasi terlihat terpisah secara hierarkis.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography pattern",
+				"note": "Menggunakan bold oversized headline + smaller supporting copy. Tidak terlihat kombinasi serif dan sans-serif seperti referensi utama transkrip. Penekanan kata dibangun melalui font weight, skala, dan struktur dua baris, bukan melalui perubahan warna atau jenis font.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text color treatment",
+				"note": "Headline menggunakan hitam pekat dengan kontras maksimal terhadap background putih. Supporting paragraph menggunakan abu-abu gelap dengan kontras lebih rendah. Tidak terdapat accent color khusus pada teks, sehingga hierarki dibangun menggunakan luminance contrast dan ukuran.",
+				"evidence": "frames/ref-006.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "Text-Centric Scenes",
+		"breakdown": [
+			{
+				"Point_To": "image overall scene",
+				"note": "Text-driven editorial composition. Tipografi menjadi focal point tanpa B-roll atau objek realistis.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background",
+				"note": "Near-black #111316 dengan dark green vignette, subtle grain, dan soft gradient untuk kedalaman.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background text: oversized cursive words",
+				"note": "Decorative script typography berukuran oversized, charcoal gelap, opacity rendah, sebagian terpotong frame. Berfungsi sebagai background layering.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative object: green X (top-left)",
+				"note": "Flat geometric vector/SVG-style shape, warna hijau neon, oversized, terpotong frame, dengan soft blur dan glow.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative object: green X (bottom-right)",
+				"note": "Flat vector/SVG-style X berwarna hijau neon, skala besar, foreground blur dan diffuse glow untuk menciptakan depth.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative element: thin green circular arc",
+				"note": "Thin vector/SVG-style circular outline, hijau redup, stroke sekitar 1–2 px, opacity rendah. Berfungsi sebagai abstract geometric framing.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative element: rectangular frame",
+				"note": "Thin dark-green outline membentuk bingkai persegi panjang, opacity rendah, dengan sedikit distorsi perspektif.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: central text cluster",
+				"note": "Asymmetric editorial layout. Supporting sans-serif dan oversized serif disusun dalam satu kelompok visual dengan kontras skala ekstrem.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: negative space",
+				"note": "Negative space luas di atas dan bawah headline menjaga keterbacaan dan menghasilkan premium minimalist aesthetic.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image visual depth",
+				"note": "Multi-layer depth: blurred foreground X, sharp central typography, low-opacity background script, dan subtle glowing accents.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image color palette",
+				"note": "Near-black #111316, neon green sekitar #39E878, light gray #C5C8C5, dan dark charcoal #24262A. Warna merupakan estimasi visual.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image visual asset types",
+				"note": "Seluruh elemen utama berupa typography dan vector/SVG-style geometric graphics. Tidak terlihat foto asli atau 3D render. Format SVG asli tidak dapat dipastikan dari screenshot.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "On-Screen Captions Design",
+		"breakdown": [
+			{
+				"Point_To": "image text: There is no business without difficulty / If there\u0027s one, it\u0027s an exception..",
+				"note": "Light sans-serif mirip Inter Regular, warna light gray, ukuran kecil, dua baris, left-aligned. Berfungsi sebagai introductory microcopy.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: a lot of people",
+				"note": "Light geometric sans-serif, lowercase, warna abu-abu terang, ukuran medium, ditempatkan di kiri atas headline.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Want no",
+				"note": "Bold high-contrast serif mirip Playfair Display Bold, warna neon green, ukuran besar, ditempatkan di kanan frasa \u0027a lot of people\u0027.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Difficulty",
+				"note": "Oversized high-contrast serif, bold, warna neon green, ukuran paling dominan, letter spacing rapat. Menjadi primary keyword emphasis.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: If a problem-free business were real, someone would have already found it.",
+				"note": "Regular sans-serif, warna abu-abu terang, ukuran kecil, dua baris, left-aligned sebagai supporting caption.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: background script",
+				"note": "Oversized cursive/script font, warna charcoal, opacity rendah. Berfungsi sebagai decorative typography, bukan teks narasi utama.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography hierarchy",
+				"note": "Tiga level hierarki: oversized serif keyword, medium supporting sans-serif, dan small explanatory captions.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography pattern",
+				"note": "Small sans-serif setup + bold serif emphasized phrase + oversized serif keyword + small supporting copy.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image keyword highlighting",
+				"note": "Selective neon-green emphasis pada \u0027Want no\u0027 dan \u0027Difficulty\u0027. Kontras warna dan ukuran mengarahkan fokus pembacaan.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography alignment",
+				"note": "Mixed alignment dalam komposisi asimetris: headline kiri dan kanan saling melengkapi, supporting copy mengikuti ruang kosong.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography contrast",
+				"note": "Menggabungkan light sans-serif dengan bold high-contrast serif untuk menghasilkan kontras weight, style, dan scale.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography color",
+				"note": "Teks utama hijau neon, supporting text abu-abu terang, background script charcoal. Menggunakan selective color hierarchy.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text treatment",
+				"note": "Headline tajam dengan subtle green glow dari area sekitarnya; teks dekoratif belakang dibuat redup agar tidak bersaing dengan headline.",
+				"evidence": "frames/ref-001.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "Object and Text Scenes",
+		"breakdown": [
+			{
+				"Point_To": "image overall scene",
+				"note": "Mixed-media editorial composition: photorealistic objects, bold typography, geometric accents, dan layered depth.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: business plan documents - asset type",
+				"note": "Photorealistic raster image/mockup, bukan flat SVG illustration. Tekstur kertas, perspektif, bayangan, dan detail cetakan realistis.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: business plan documents",
+				"note": "Stacked paper mockup dengan rotasi diagonal ringan, overlapping sheets, soft drop shadow, dan grafik bisnis beraksen biru.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: upper metallic chain - asset type",
+				"note": "Photorealistic metallic 3D-style object. Refleksi krom, specular highlights, volume, dan perspektif realistis. Kemungkinan 3D render atau photographic cutout.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: upper metallic chain",
+				"note": "Oversized silver chain melintang diagonal, sebagian terpotong frame. Metallic reflections, soft blur, dan directional lighting menciptakan depth.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: lower metallic chain - asset type",
+				"note": "Photorealistic 3D-style metallic object, bukan flat vector. Permukaan chrome mengilap dengan refleksi dan shading realistis.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: lower metallic chain",
+				"note": "Extreme close-up chain, diagonal dari kiri-bawah ke kanan-atas, foreground layering, edge cropping, dan shallow depth-of-field effect.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative object: green X top-right",
+				"note": "Flat vector/SVG-style geometric X, neon green, oversized, rotated, dan cropped pada sudut frame.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative object: green X bottom-left",
+				"note": "Vector/SVG-style X dengan foreground blur dan diffuse green glow untuk menciptakan depth-of-field.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative element: curved green lines",
+				"note": "Thin vector-style curved strokes, dark green, low opacity. Membentuk abstract motion paths dan geometric framing.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background",
+				"note": "Near-black charcoal sekitar #111317, subtle gray gradient, vignette, dan soft atmospheric lighting.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: object and text placement",
+				"note": "Asymmetric split composition: business documents di kiri, headline di kanan, metallic chains sebagai diagonal framing.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: visual layering",
+				"note": "Multi-plane depth: blurred green X foreground, chrome chains, sharp documents dan headline, serta curved lines di background.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: diagonal movement",
+				"note": "Rantai membentuk leading lines diagonal yang mengarahkan mata menuju headline dan dokumen.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: negative space",
+				"note": "Dark negative space memisahkan objek dan teks sehingga focal points tetap jelas.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object lighting",
+				"note": "Metallic highlights pada rantai dikontraskan dengan soft diffuse lighting pada dokumen dan dark background.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image object scale contrast",
+				"note": "Extreme scale contrast antara oversized chains, medium paper stack, dan small decorative graphics.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image color palette",
+				"note": "Near-black #111317, neon green sekitar #27C76B, chrome silver #BFC2C2, off-white paper, dan muted blue pada dokumen. Warna estimasi.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image visual asset types",
+				"note": "Mixed assets: photorealistic paper mockup, realistic 3D-style chrome chains, vector/SVG-style X dan curved lines, serta typography. Format sumber asli belum terverifikasi.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "On-Screen Captions Design",
+		"breakdown": [
+			{
+				"Point_To": "image text: Most people don\u0027t actually need to switch to a new business.",
+				"note": "Light sans-serif mirip Inter Regular, abu-abu terang, ukuran kecil, dua baris, left-aligned, dengan soft blur.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Don\u0027t",
+				"note": "Bold high-contrast serif mirip Playfair Display Bold, neon green, ukuran terbesar, dengan tight letter spacing.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Change your",
+				"note": "Bold serif, neon green, ukuran lebih kecil daripada \u0027Don\u0027t\u0027, left-aligned, dan line spacing rapat.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Business",
+				"note": "Bold high-contrast serif, neon green, ukuran serupa \u0027Change your\u0027, membentuk stacked headline tiga baris.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image headline: Don\u0027t / Change your / Business",
+				"note": "Three-line typographic hierarchy: oversized opening keyword + smaller supporting phrase. Bold serif dan neon-green emphasis.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: They need to stay committed and execute better in the one they already run.",
+				"note": "Light sans-serif, dark gray, ukuran kecil, dua baris, left-aligned, low opacity dan soft blur.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography hierarchy",
+				"note": "Tiga level: oversized primary keyword, medium bold serif headline, dan small explanatory sans-serif.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography pattern",
+				"note": "Small sans-serif context + emphasized serif keyword + stacked serif statement + secondary microcopy.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography alignment",
+				"note": "Headline rata kiri di area kanan-tengah. Supporting captions ditempatkan terpisah di atas dan bawah.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography color",
+				"note": "Selective neon-green headline dengan supporting text abu-abu. Kontras luminance membangun hierarki.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography contrast",
+				"note": "Kontras antara bold display serif dan light sans-serif, diperkuat dengan perbedaan skala ekstrem.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image headline spacing",
+				"note": "Tight line height dan compact letter spacing menciptakan dense editorial typography.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text treatment",
+				"note": "Headline tajam dan high-contrast; supporting copy lebih redup dan sedikit blur untuk depth separation.",
+				"evidence": "frames/ref-004.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "Object and Text Scenes",
+		"breakdown": [
+			{
+				"Point_To": "image main object: one-dollar bill - asset type",
+				"note": "Photorealistic image/cutout, bukan flat SVG illustration. Detail cetakan, tekstur kertas, dan lipatan realistis. Foto asli atau render belum dapat dipastikan.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: one-dollar bill - shape",
+				"note": "Uang dibuat bergelombang melalui deformation atau mesh warp, dengan perspektif ringan dan soft shadow untuk efek tiga dimensi.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: one-dollar bill - placement",
+				"note": "Hero object berorientasi horizontal, memenuhi hampir seluruh lebar frame di tengah-atas. Menggunakan oversized object composition.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image main object: one-dollar bill - lighting",
+				"note": "Soft directional lighting, realistic shading pada lipatan, dan subtle drop shadow untuk memisahkan objek dari background.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background",
+				"note": "Near-black #0B0C0D dengan subtle radial gradient, vignette, dan low-contrast geometric pattern.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background pattern: rounded square grid",
+				"note": "Repeating rounded-square vector/SVG-style pattern, dark charcoal, opacity rendah. Membentuk geometric texture tanpa mengganggu objek utama.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative shape: four-point star",
+				"note": "Flat vector/SVG-style four-point sparkle, olive-green, oversized, cropped di sisi kiri-atas, dengan tepi tajam dan subtle glow.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image decorative lines: curved arcs",
+				"note": "Thin vector-style elliptical strokes, olive-green, opacity rendah, melintasi bagian bawah untuk membangun abstract geometric framing.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background typography: oversized script",
+				"note": "Decorative cursive/script typography, dark charcoal, opacity sangat rendah, oversized dan cropped. Berfungsi sebagai background depth layer.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: object-text stacking",
+				"note": "Vertical stacked composition: supporting copy atas, hero object tengah, oversized headline bawah, dan closing caption.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: depth layering",
+				"note": "Multi-layer editorial composition: geometric background, decorative script, headline, photorealistic money cutout, dan accent graphics.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image composition: negative space",
+				"note": "Dark negative space di sekitar hero object dan headline mempertahankan visual hierarchy serta keterbacaan.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image color palette",
+				"note": "Near-black #0B0C0D, olive/lime green sekitar #83AD39, dark charcoal #202123, muted gray #989A99, dan warna alami uang dolar. Kode warna estimasi.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image visual asset types",
+				"note": "Mixed media: photorealistic dollar bill, vector/SVG-style geometric grid, star dan curved lines, serta raster/vector typography. Tidak terlihat ilustrasi karakter atau flat illustration.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "On-Screen Captions Design",
+		"breakdown": [
+			{
+				"Point_To": "image text: On top of that, taxes and costs consume much of what they earn.",
+				"note": "Light sans-serif mirip Inter Regular, abu-abu redup, ukuran kecil, dua baris, left-aligned sebagai introductory microcopy.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Pay",
+				"note": "High-contrast display serif italic, mirip Playfair Display Italic, olive-green, ukuran besar, ditempatkan di atas-kanan kata Taxes.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: Taxes",
+				"note": "Oversized bold italic display serif, olive-green, tight letter spacing, menjadi focal point tipografi utama.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image headline: Pay Taxes",
+				"note": "Two-level serif typography: kata Pay lebih kecil dan digeser ke kanan, sedangkan Taxes sangat besar dan dominan. Menggunakan asymmetrical keyword hierarchy.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image text: So even when they work harder, they keep very little.",
+				"note": "Light sans-serif, muted gray, ukuran kecil, dua baris, center/right-aligned di bawah headline sebagai supporting caption.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography hierarchy",
+				"note": "Tiga tingkat: oversized serif keyword, secondary serif word, dan small explanatory sans-serif.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography pattern",
+				"note": "Small sans-serif setup + oversized italic serif keyword + smaller serif companion + small supporting caption.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography contrast",
+				"note": "Kontras antara light sans-serif dan bold high-contrast serif italic, diperkuat perbedaan ukuran ekstrem.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography color",
+				"note": "Olive-green untuk headline utama, muted gray untuk supporting copy, dan charcoal untuk decorative script.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography placement",
+				"note": "Headline menempati area tengah-bawah dengan posisi Pay sedikit menjorok ke kanan. Supporting copy terpisah di atas dan bawah.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image keyword emphasis",
+				"note": "Kata Taxes diberikan ukuran terbesar dan kontras warna paling kuat, menerapkan selective keyword emphasis.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image typography background layer",
+				"note": "Oversized cursive word berwarna charcoal dengan opacity rendah, cropped di bawah headline untuk decorative typography.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	},
+	{
+		"clasification_name": "Text-Centric Scenes",
+		"breakdown": [
+			{
+				"Point_To": "image text-led composition",
+				"note": "Headline Pay Taxes menjadi focal point naratif bersama hero object. Tipografi besar dan supporting copy membangun struktur text-driven editorial scene.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image central message",
+				"note": "Single dominant statement menggunakan oversized serif typography untuk menegaskan pesan utama.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image background decorative typography",
+				"note": "Low-opacity oversized cursive typography menciptakan lapisan teks dekoratif dan kedalaman visual.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			},
+			{
+				"Point_To": "image scene structure",
+				"note": "Minimalist text hierarchy dengan supporting statement di atas dan bawah, serta headline utama di tengah-bawah.",
+				"evidence": "frames/ref-002.jpg",
+				"confidence": "high",
+				"status": "observed"
+			}
+		]
+	}
+]

@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+__pycache__/
+.cache/
+build/
+out/
+.env
+public/episodes/
+.DS_Store
