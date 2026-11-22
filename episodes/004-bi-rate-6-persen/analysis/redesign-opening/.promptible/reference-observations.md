@@ -1,0 +1,10 @@
+## Composition
+Inspected the bundled pipeline contact sheet and its actual MP4 at four seconds. The crop moves between large readable working surfaces in a spatially continuous world. The article example was inspected at two seconds: off-white editorial page, generous margins, large serif title and a flat yellow stroke behind just the selected words. Neither reference is a license to invent financial evidence. Local opening source and storyboard were inspected; prior work lacks full final approval and is superseded aesthetically by this user request.
+## Camera
+Pipeline focal destinations are separate tasks with a persistent physical connection. Adopt close action, hold, travel, then a readable destination. For this finance opening, camera moves between conceptual currency and stock risk, then a factual comparison. Do not draw a causal connection between independent market facts. Reduce decorative zoom and avoid moving during the numerical readout.
+## Identity
+Use exact supplied white Dukun Bursa logo with original proportions. Neutral charcoal is explicitly user requested. Retain flat muted lime, warm white and a restrained loss red. Inherit reference scale and restraint while replacing the software subject with the supplied financial story.
+## Research match
+BI source text supports 6.00 percent and the Technoz text supports minus 1.07 percent. Use attributed excerpts, with no fake masthead, screenshot, trading chart or browser UI. Article layering puts a rough marker below authentic quoted text. Source descriptions clearly identify an excerpt and its origin. Original narration at 1x, existing music gain 0.025, no new narration or data.
+## Anti-pattern
+No luminous treatment, colored shadow, gradients, fake UI, arbitrary cards or staged rows on a centered panel. Terminal was considered and omitted because this is not a CLI story. Direct movement dependencies matter more than synchronized independent entrances. Final composition is an independent Studio preview, not an export; candidate and delivery MP4 gates remain pending explicit user export authorization.

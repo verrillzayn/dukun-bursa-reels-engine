@@ -1,0 +1,22 @@
+[
+  {
+    "asset": "Paper001",
+    "source": "https://ambientcg.com/view?id=Paper001",
+    "download": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+    "license": "CC0-1.0",
+    "archiveSha256": "5be094ffad8a6343ed96ec728e6eda3d84ae542cd2b16c32bc2ad67bb57a0013",
+    "selectedFiles": [
+      "Paper001_1K-JPG_Color.jpg"
+    ]
+  },
+  {
+    "asset": "Paper003",
+    "source": "https://ambientcg.com/view?id=Paper003",
+    "download": "https://ambientcg.com/get?file=Paper003_1K-JPG.zip",
+    "license": "CC0-1.0",
+    "archiveSha256": "90b44da4c960ba044b37c26713c50ef1986687a522f1bbe847aeb9b471409040",
+    "selectedFiles": [
+      "Paper003_1K-JPG_Color.jpg"
+    ]
+  }
+]

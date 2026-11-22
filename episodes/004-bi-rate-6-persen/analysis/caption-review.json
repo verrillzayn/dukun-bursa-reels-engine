@@ -1,0 +1,873 @@
+{
+  "model": "base",
+  "method": "ASR matched + interpolated from saved raw ASR",
+  "verifiedSpeechSync": false,
+  "review": [
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Rupiah",
+      "startMs": 0
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "diselamatkan..."
+      ],
+      "startMs": 1360,
+      "endMs": 2160
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "diselamatkan...",
+      "startMs": 1360
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "lo",
+      "startMs": 3940
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "Bank"
+      ],
+      "startMs": 6780,
+      "endMs": 7060
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Bank",
+      "startMs": 6780
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "enam",
+        "persen."
+      ],
+      "startMs": 8620,
+      "endMs": 9480
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "enam",
+      "startMs": 8620
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "persen.",
+      "startMs": 8964
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "IHSG?",
+      "startMs": 10040
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "merah",
+        "satu",
+        "koma",
+        "nol",
+        "tujuh",
+        "persen!",
+        "Lah,"
+      ],
+      "startMs": 11520,
+      "endMs": 14600
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "merah",
+      "startMs": 11520
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "satu",
+      "startMs": 12033
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "koma",
+      "startMs": 12444
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "nol",
+      "startMs": 12855
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "tujuh",
+      "startMs": 13163
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "persen!",
+      "startMs": 13676
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Lah,",
+      "startMs": 14292
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "racun?"
+      ],
+      "startMs": 17400,
+      "endMs": 17920
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "racun?",
+      "startMs": 17400
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "Delapan",
+        "belas"
+      ],
+      "startMs": 19640,
+      "endMs": 19860
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Delapan",
+      "startMs": 19640
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "belas",
+      "startMs": 19768
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "November,",
+      "startMs": 19860
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "BI"
+      ],
+      "startMs": 21040,
+      "endMs": 21460
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "BI",
+      "startMs": 21040
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "dua",
+        "puluh",
+        "lima"
+      ],
+      "startMs": 22220,
+      "endMs": 22820
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dua",
+      "startMs": 22220
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "puluh",
+      "startMs": 22370
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "lima",
+      "startMs": 22620
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "basis",
+      "startMs": 22820
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "lima",
+        "koma",
+        "tujuh",
+        "lima"
+      ],
+      "startMs": 24360,
+      "endMs": 25540
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "lima",
+      "startMs": 24360
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "koma",
+      "startMs": 24638
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "tujuh",
+      "startMs": 24915
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "lima",
+      "startMs": 25262
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "enam",
+        "persen."
+      ],
+      "startMs": 25960,
+      "endMs": 26940
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "enam",
+      "startMs": 25960
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "persen.",
+      "startMs": 26352
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "dua",
+        "alarm",
+        "menyala."
+      ],
+      "startMs": 28520,
+      "endMs": 30100
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dua",
+      "startMs": 28520
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "alarm",
+      "startMs": 28836
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "menyala.",
+      "startMs": 29363
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "delapan",
+        "belas",
+        "ribu",
+        "dua",
+        "ratus"
+      ],
+      "startMs": 32420,
+      "endMs": 33740
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "delapan",
+      "startMs": 32420
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "belas",
+      "startMs": 32805
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "ribu",
+      "startMs": 33080
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dua",
+      "startMs": 33300
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "ratus",
+      "startMs": 33465
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Inflasi",
+      "startMs": 35180
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "Oktober"
+      ],
+      "startMs": 35600,
+      "endMs": 36020
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Oktober",
+      "startMs": 35600
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "tiga",
+        "koma",
+        "dua",
+        "tiga",
+        "persen,"
+      ],
+      "startMs": 36540,
+      "endMs": 38760
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "tiga",
+      "startMs": 36540
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "koma",
+      "startMs": 36963
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dua",
+      "startMs": 37386
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "tiga",
+      "startMs": 37703
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "persen,",
+      "startMs": 38126
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "tiga",
+        "koma",
+        "lima",
+        "persen."
+      ],
+      "startMs": 40560,
+      "endMs": 42280
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "tiga",
+      "startMs": 40560
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "koma",
+      "startMs": 40942
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "lima",
+      "startMs": 41324
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "persen.",
+      "startMs": 41707
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "kenaikan"
+      ],
+      "startMs": 43660,
+      "endMs": 44120
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "kenaikan",
+      "startMs": 43660
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "kekhawatiran",
+      "startMs": 45380
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "pasar",
+      "startMs": 45980
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "MSCI.",
+      "startMs": 46960
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "apa",
+      "startMs": 48920
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "hubungannya"
+      ],
+      "startMs": 49300,
+      "endMs": 49960
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "hubungannya",
+      "startMs": 49300
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Bayangin",
+      "startMs": 51920
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "global",
+      "startMs": 52740
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "obligasi",
+      "startMs": 54440
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "uang",
+      "startMs": 56600
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "imbal",
+      "startMs": 58460
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "aset"
+      ],
+      "startMs": 59600,
+      "endMs": 59880
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "aset",
+      "startMs": 59600
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "rupiah",
+      "startMs": 59880
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "buat",
+      "startMs": 62660
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "obat",
+      "startMs": 64980
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "samping.",
+      "startMs": 67180
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "Bunga"
+      ],
+      "startMs": 68200,
+      "endMs": 68520
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Bunga",
+      "startMs": 68200
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "KPR",
+      "startMs": 71220
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "modal",
+      "startMs": 72300
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dan",
+      "startMs": 73020
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Saham",
+      "startMs": 76540
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "properti"
+      ],
+      "startMs": 77400,
+      "endMs": 77700
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "properti",
+      "startMs": 77400
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "emiten",
+      "startMs": 78260
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "utangnya",
+      "startMs": 78800
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "tertekan.",
+      "startMs": 80120
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "Bank"
+      ],
+      "startMs": 81320,
+      "endMs": 81600
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Bank",
+      "startMs": 81320
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "karena",
+      "startMs": 82840
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "deposito",
+      "startMs": 83640
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "BI"
+      ],
+      "startMs": 87240,
+      "endMs": 87660
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "BI",
+      "startMs": 87240
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "BI"
+      ],
+      "startMs": 89460,
+      "endMs": 90700
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "BI",
+      "startMs": 89460
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "injak"
+      ],
+      "startMs": 90880,
+      "endMs": 91220
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "injak",
+      "startMs": 90880
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "rem",
+      "startMs": 91220
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "dinaikkan"
+      ],
+      "startMs": 93820,
+      "endMs": 94320
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dinaikkan",
+      "startMs": 93820
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "rupiah.",
+      "startMs": 95140
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "bank"
+      ],
+      "startMs": 97280,
+      "endMs": 97520
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "bank",
+      "startMs": 97280
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dilonggarkan,",
+      "startMs": 97880
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "insentif",
+      "startMs": 98780
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "likuiditas"
+      ],
+      "startMs": 99680,
+      "endMs": 100260
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "likuiditas",
+      "startMs": 99680
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "kredit",
+      "startMs": 101960
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Kredit",
+      "startMs": 103440
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "tiga",
+        "belas",
+        "koma",
+        "dua",
+        "satu",
+        "persen"
+      ],
+      "startMs": 105920,
+      "endMs": 107960
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "tiga",
+      "startMs": 105920
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "belas",
+      "startMs": 106234
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "koma",
+      "startMs": 106626
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dua",
+      "startMs": 106940
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "satu",
+      "startMs": 107175
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "persen",
+      "startMs": 107489
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "dibanding",
+      "startMs": 107960
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "catat!"
+      ],
+      "startMs": 110060,
+      "endMs": 110460
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "catat!",
+      "startMs": 110060
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "IHSG",
+      "startMs": 110900
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "merah",
+      "startMs": 111460
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "bukan",
+      "startMs": 111920
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "bukti",
+      "startMs": 112380
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "BI."
+      ],
+      "startMs": 113620,
+      "endMs": 114320
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "BI.",
+      "startMs": 113620
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Sentimen",
+      "startMs": 114580
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "justru",
+      "startMs": 117240
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "menguat",
+        "tipis."
+      ],
+      "startMs": 118320,
+      "endMs": 119560
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "menguat",
+      "startMs": 118320
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "tipis.",
+      "startMs": 119043
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Wangsit",
+      "startMs": 120700
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "Dukun",
+      "startMs": 121280
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "lo",
+      "startMs": 123620
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "awasi"
+      ],
+      "startMs": 123820,
+      "endMs": 124360
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "awasi",
+      "startMs": 123820
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "enam",
+        "persen."
+      ],
+      "startMs": 125560,
+      "endMs": 126360
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "enam",
+      "startMs": 125560
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "persen.",
+      "startMs": 125880
+    },
+    {
+      "reason": "Interpolated transcript mismatch",
+      "words": [
+        "BI"
+      ],
+      "startMs": 127520,
+      "endMs": 128380
+    },
+    {
+      "reason": "Check name/number/confidence",
+      "text": "BI",
+      "startMs": 127520
+    }
+  ]
+}

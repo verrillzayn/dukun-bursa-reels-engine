@@ -1,0 +1,1512 @@
+﻿Turn on more accessible mode
+
+Turn off more accessible mode
+
+Skip Ribbon Commands
+
+Skip to main content
+
+Turn off Animations
+
+Turn on Animations
+
+To navigate through the Ribbon, use standard browser navigation keys. To skip between groups, use Ctrl+LEFT or Ctrl+RIGHT. To jump to the first Ribbon tab use Ctrl+[. To jump to the last selected command use Ctrl+]. To activate a command, use Enter.
+
+- BrowseTab 1 of 2.
+
+- PageTab 2 of 2.
+
+Not following
+
+- Bank IndonesiaCurrently selected
+
+#
+
+Moneter
+
+-
+
+Tentang BI
+
+Tentang BI
+
+Informasi seputar organisasi, transformasi dan sejarah Bank Indonesia sebagai bank sentral Republik Indonesia.
+
+Profil
+
+Sejarah Bank Indonesia
+
+Transformasi Bank Indonesia
+
+Organisasi
+
+Governance
+
+Undang-Undang BI
+
+-
+
+Fungsi Utama
+
+Fungsi Utama
+
+Informasi terkait fungsi utama yang menjadi kewenangan pengelolaan Bank Indonesia demi mencapai dan memelihara stabilitas nilai Rupiah.
+
+Moneter
+
+Stabilitas Sistem Keuangan
+
+Sistem Pembayaran dan Pengelolaan Uang Rupiah
+
+Inflasi
+
+Indikator Moneter
+
+BI-Rate
+
+Operasi Moneter
+
+INDONIA dan Harga Pasar Uang Lainnya
+
+JISDOR, Kurs Acuan Non-USD/IDR, dan Kurs Transaksi
+
+Pasar Keuangan
+
+Ekonomi dan Keuangan Syariah
+
+Ikhtisar
+
+Instrumen Kebijakan Makroprudensial
+
+Protokol Manajemen Krisis
+
+Koordinasi BI dengan Lembaga/Otoritas Lain
+
+Pengembangan UMKM
+
+Keuangan Inklusif
+
+Keuangan Berkelanjutan
+
+Sistem Pembayaran Nilai Besar
+
+Sistem Pembayaran Ritel
+
+Pengelolaan Uang Rupiah
+
+Perizinan
+
+Anti Pencucian Uang dan Pencegahan Pendanaan Terorisme
+
+Standardisasi Kompetensi
+
+Blueprint Sistem Pembayaran Indonesia
+
+-
+
+Rupiah
+
+Rupiah
+
+Informasi seputar Rupiah sebagai mata uang Republik Indonesia yang dikelola oleh Bank Indonesia sesuai dengan Undang Undang.
+
+Gambar Uang
+
+Uang Rupiah Yang Dicabut
+
+Pencegahan dan Pemberantasan Uang Rupiah Palsu
+
+Cinta, Bangga, Paham Rupiah
+
+Proyek Garuda: Digital Rupiah
+
+-
+
+Publikasi
+
+Publikasi
+
+Produk publikasi Bank Indonesia meliputi peraturan, laporan, dan kajian, serta kalender kegiatan Bank Indonesia.
+
+Ruang Media
+
+Kalender
+
+Peraturan
+
+Transaksi
+
+Laporan
+
+Kajian
+
+E-Magazine
+
+Perekonomian Daerah
+
+Suku Bunga Obligasi Pemerintah RI
+
+Berita Terkini (Siaran Pers)
+
+Cerita BI
+
+Pidato Dewan Gubernur
+
+Operasi Moneter
+
+Non Operasi Moneter
+
+-
+
+Statistik
+
+Statistik
+
+Produk statistik yang meliputi indikator historikal seluruh sektor yang menjadi kewenangan pengelolaan Bank Indonesia.
+
+Special Data Dissemination Standard (SDDS)
+
+Statistik Ekonomi Keuangan
+
+Informasi Kurs
+
+Indikator
+
+Statistik Ekonomi dan Keuangan Indonesia (SEKI)
+
+Indikator Terpilih Moneter dan Sistem Pembayaran (ITEMs)
+
+Statistik Ekonomi dan Keuangan Daerah (SEKDA)
+
+Statistik Utang Luar Negeri Indonesia (SULNI)
+
+Statistik Sistem Keuangan Indonesia (SSKI)
+
+Statistik Utang Sektor Publik Indonesia (SUSPI)
+
+Statistik Sistem Pembayaran dan Infrastruktur Pasar Keuangan (SPIP)
+
+JISDOR
+
+Kurs Transaksi BI
+
+Kurs Acuan Non-USD/IDR
+
+Kalkulator
+
+-
+
+Layanan
+
+Layanan
+
+Berbagai layanan yang disediakan oleh Bank Indonesia mencakup permohonan informasi, pengaduan, perizinan dsb.
+
+Permohonan Informasi
+
+Pelindungan dan Pengaduan Konsumen
+
+E-Licensing
+
+Daftar Lembaga Berizin
+
+Perpustakaan
+
+Layanan Kas Bank Indonesia
+
+Pengadaan Barang dan Jasa
+
+Kunjungan BI
+
+Museum BI
+
+Standar Sistem Pembayaran - SNAP
+
+Pasar Keuangan
+
+Sistem Pembayaran dan Pengelolaan Uang Rupiah
+
+-
+
+Informasi Publik
+
+Informasi Publik
+
+Informasi publik Bank Indonesia dalam rangka memenuhi Undang-Undang KIP Tahun 2008.
+
+Profil PPID
+
+Layanan Informasi
+
+Dasar Hukum
+
+Laporan Layanan Informasi Publik
+
+Daftar Informasi Publik
+
+Berita PPID
+
+Isu Hoaks
+
+Penghargaan dan Prestasi​
+
+-
+
+Tentang BI
+
+Tentang BI
+
+Informasi seputar organisasi, transformasi dan sejarah Bank Indonesia sebagai bank sentral Republik Indonesia.
+
+Profil
+
+Sejarah Bank Indonesia
+
+Transformasi Bank Indonesia
+
+Organisasi
+
+Governance
+
+Undang-Undang BI
+
+-
+
+Fungsi Utama
+
+Fungsi Utama
+
+Informasi terkait fungsi utama yang menjadi kewenangan pengelolaan Bank Indonesia demi mencapai dan memelihara stabilitas nilai Rupiah.
+
+Moneter
+
+Stabilitas Sistem Keuangan
+
+Sistem Pembayaran dan Pengelolaan Uang Rupiah
+
+Inflasi
+
+Indikator Moneter
+
+BI-Rate
+
+Operasi Moneter
+
+INDONIA dan Harga Pasar Uang Lainnya
+
+JISDOR, Kurs Acuan Non-USD/IDR, dan Kurs Transaksi
+
+Pasar Keuangan
+
+Ekonomi dan Keuangan Syariah
+
+Ikhtisar
+
+Instrumen Kebijakan Makroprudensial
+
+Protokol Manajemen Krisis
+
+Koordinasi BI dengan Lembaga/Otoritas Lain
+
+Pengembangan UMKM
+
+Keuangan Inklusif
+
+Keuangan Berkelanjutan
+
+Sistem Pembayaran Nilai Besar
+
+Sistem Pembayaran Ritel
+
+Pengelolaan Uang Rupiah
+
+Perizinan
+
+Anti Pencucian Uang dan Pencegahan Pendanaan Terorisme
+
+Standardisasi Kompetensi
+
+Blueprint Sistem Pembayaran Indonesia
+
+-
+
+Rupiah
+
+Rupiah
+
+Informasi seputar Rupiah sebagai mata uang Republik Indonesia yang dikelola oleh Bank Indonesia sesuai dengan Undang Undang.
+
+Gambar Uang
+
+Uang Rupiah Yang Dicabut
+
+Pencegahan dan Pemberantasan Uang Rupiah Palsu
+
+Cinta, Bangga, Paham Rupiah
+
+Proyek Garuda: Digital Rupiah
+
+-
+
+Publikasi
+
+Publikasi
+
+Produk publikasi Bank Indonesia meliputi peraturan, laporan, dan kajian, serta kalender kegiatan Bank Indonesia.
+
+Ruang Media
+
+Kalender
+
+Peraturan
+
+Transaksi
+
+Laporan
+
+Kajian
+
+E-Magazine
+
+Perekonomian Daerah
+
+Suku Bunga Obligasi Pemerintah RI
+
+Berita Terkini (Siaran Pers)
+
+Cerita BI
+
+Pidato Dewan Gubernur
+
+Operasi Moneter
+
+Non Operasi Moneter
+
+-
+
+Statistik
+
+Statistik
+
+Produk statistik yang meliputi indikator historikal seluruh sektor yang menjadi kewenangan pengelolaan Bank Indonesia.
+
+Special Data Dissemination Standard (SDDS)
+
+Statistik Ekonomi Keuangan
+
+Informasi Kurs
+
+Indikator
+
+Statistik Ekonomi dan Keuangan Indonesia (SEKI)
+
+Indikator Terpilih Moneter dan Sistem Pembayaran (ITEMs)
+
+Statistik Ekonomi dan Keuangan Daerah (SEKDA)
+
+Statistik Utang Luar Negeri Indonesia (SULNI)
+
+Statistik Sistem Keuangan Indonesia (SSKI)
+
+Statistik Utang Sektor Publik Indonesia (SUSPI)
+
+Statistik Sistem Pembayaran dan Infrastruktur Pasar Keuangan (SPIP)
+
+JISDOR
+
+Kurs Transaksi BI
+
+Kurs Acuan Non-USD/IDR
+
+Kalkulator
+
+-
+
+Layanan
+
+Layanan
+
+Berbagai layanan yang disediakan oleh Bank Indonesia mencakup permohonan informasi, pengaduan, perizinan dsb.
+
+Permohonan Informasi
+
+Pelindungan dan Pengaduan Konsumen
+
+E-Licensing
+
+Daftar Lembaga Berizin
+
+Perpustakaan
+
+Layanan Kas Bank Indonesia
+
+Pengadaan Barang dan Jasa
+
+Kunjungan BI
+
+Museum BI
+
+Standar Sistem Pembayaran - SNAP
+
+Pasar Keuangan
+
+Sistem Pembayaran dan Pengelolaan Uang Rupiah
+
+-
+
+Informasi Publik
+
+Informasi Publik
+
+Informasi publik Bank Indonesia dalam rangka memenuhi Undang-Undang KIP Tahun 2008.
+
+Profil PPID
+
+Layanan Informasi
+
+Dasar Hukum
+
+Laporan Layanan Informasi Publik
+
+Daftar Informasi Publik
+
+Berita PPID
+
+Isu Hoaks
+
+Penghargaan dan Prestasi​
+
+Karier
+
+Edukasi
+
+Glosarium
+
+Peta Situs
+
+EN
+ID
+
+-
+
+Tentang BI
+
+-
+
+Profil
+
+-
+
+Organisasi
+
+-
+
+Governance
+
+-
+
+Undang-Undang BI
+
+-
+
+Sejarah Bank Indonesia
+
+-
+
+Transformasi Bank Indonesia
+
+-
+
+Fungsi Utama
+
+-
+
+Moneter
+
+-
+
+Inflasi
+
+-
+
+Indikator Moneter
+
+-
+
+BI-Rate
+
+-
+
+Operasi Moneter
+
+-
+
+INDONIA dan Harga Pasar Uang Lainnya
+
+-
+
+JISDOR, Kurs Acuan Non-USD/IDR, dan Kurs Transaksi
+
+-
+
+Pasar Keuangan
+
+-
+
+Ekonomi dan Keuangan Syariah
+
+-
+
+Stabilitas Sistem Keuangan
+
+-
+
+Ikhtisar
+
+-
+
+Instrumen Kebijakan Makroprudensial
+
+-
+
+Protokol Manajemen Krisis
+
+-
+
+Koordinasi BI dengan Lembaga/Otoritas Lain
+
+-
+
+Pengembangan UMKM
+
+-
+
+Keuangan Inklusif
+
+-
+
+Keuangan Berkelanjutan
+
+-
+
+Sistem Pembayaran dan Pengelolaan Uang Rupiah
+
+-
+
+Sistem Pembayaran Nilai Besar
+
+-
+
+Sistem Pembayaran Ritel
+
+-
+
+Pengelolaan Uang Rupiah
+
+-
+
+Perizinan
+
+-
+
+Anti Pencucian Uang dan Pencegahan Pendanaan Terorisme
+
+-
+
+Standardisasi Kompetensi
+
+-
+
+Blueprint Sistem Pembayaran Indonesia
+
+-
+
+Rupiah
+
+-
+
+Gambar Uang
+
+-
+
+Uang Rupiah Yang Dicabut
+
+-
+
+Pencegahan dan Pemberantasan Uang Rupiah Palsu
+
+-
+
+Cinta, Bangga, Paham Rupiah
+
+-
+
+Proyek Garuda: Digital Rupiah
+
+-
+
+Publikasi
+
+-
+
+Ruang Media
+
+-
+
+Berita Terkini (Siaran Pers)
+
+-
+
+Cerita BI
+
+-
+
+Pidato Dewan Gubernur
+
+-
+
+Kalender
+
+-
+
+Peraturan
+
+-
+
+Transaksi
+
+-
+
+Operasi Moneter
+
+-
+
+Non Operasi Moneter
+
+-
+
+Laporan
+
+-
+
+Kajian
+
+-
+
+E-Magazine
+
+-
+
+Perekonomian Daerah
+
+-
+
+Suku Bunga Obligasi Pemerintah RI
+
+-
+
+Statistik
+
+-
+
+Special Data Dissemination Standard (SDDS)
+
+-
+
+Statistik Ekonomi Keuangan
+
+-
+
+Statistik Ekonomi dan Keuangan Indonesia (SEKI)
+
+-
+
+Indikator Terpilih Moneter dan Sistem Pembayaran (ITEMs)
+
+-
+
+Statistik Ekonomi dan Keuangan Daerah (SEKDA)
+
+-
+
+Statistik Utang Luar Negeri Indonesia (SULNI)
+
+-
+
+Statistik Sistem Keuangan Indonesia (SSKI)
+
+-
+
+Statistik Utang Sektor Publik Indonesia (SUSPI)
+
+-
+
+Statistik Sistem Pembayaran dan Infrastruktur Pasar Keuangan (SPIP)
+
+-
+
+Informasi Kurs
+
+-
+
+JISDOR
+
+-
+
+Kurs Transaksi BI
+
+-
+
+Kurs Acuan Non-USD/IDR
+
+-
+
+Kalkulator
+
+-
+
+Indikator
+
+-
+
+Layanan
+
+-
+
+Permohonan Informasi
+
+-
+
+Pelindungan dan Pengaduan Konsumen
+
+-
+
+E-Licensing
+
+-
+
+Daftar Lembaga Berizin
+
+-
+
+Pasar Keuangan
+
+-
+
+Sistem Pembayaran dan Pengelolaan Uang Rupiah
+
+-
+
+Perpustakaan
+
+-
+
+Layanan Kas Bank Indonesia
+
+-
+
+Pengadaan Barang dan Jasa
+
+-
+
+Kunjungan BI
+
+-
+
+Museum BI
+
+-
+
+Standar Sistem Pembayaran - SNAP
+
+-
+
+Informasi Publik
+
+-
+
+Profil PPID
+
+-
+
+Layanan Informasi
+
+-
+
+Dasar Hukum
+
+-
+
+Laporan Layanan Informasi Publik
+
+-
+
+Daftar Informasi Publik
+
+-
+
+Berita PPID
+
+-
+
+Isu Hoaks
+
+-
+
+Penghargaan dan Prestasi​
+
+Karier
+
+Edukasi
+
+Glosarium
+
+Peta Situs
+
+Bahasa Indonesia -->
+Bahasa Indonesia
+
+Bahasa Indonesia
+
+Bahasa Inggris
+
+-->
+
+-
+
+Home
+
+comes after the last crumb) -->
+
+-
+
+Fungsi Utama
+
+comes after the last crumb) -->
+
+# Moneter
+
+Start;Home;Fungsi Utama;bukan default.aspx
+
+- RecentCurrently selected
+
+Topic Article 1
+
+Topic Article 2
+
+Topic Article 3
+
+Topic Article 4
+
+Topic Article 5
+
+Topic Article 6
+
+Topic Article 7
+
+Topic Article 8
+-->
+
+### Baca Juga
+
+Berita Terkini (Siaran Pers)
+
+Laporan Kebijakan Moneter dan Tinjauan Kebijakan Moneter
+
+Publikasi Laporan Nusantara
+
+##
+​Tujuan
+K​​e​​bij​​akan
+Moneter
+
+Tujuan utama kebijakan
+moneter yang dilaksanakan oleh Bank Indonesia adalah untuk mencapai
+stabilitas nilai Rupiah, memelihara stabilitas sistem pembayaran,
+serta turut menjaga stabilitas sistem keuangan guna mendukung
+pertumbuhan ekonomi yang berkelanjutan sebagaimana tercantum dalam
+pada pasal 7 UU No.23 Tahun 1999 tentang Bank Indonesia sebagaimana
+telah beberapa kali diubah terakhir dengan UU No. 4 Tahun 2026
+tentang Pengembangan dan Penguatan Sektor Keuangan. Dimana yang
+dimaksud dengan "stabilitas nilai Rupiah" adalah kestabilan harga
+barang dan jasa serta nilai tukar Rupiah.
+
+Konsep
+stabilitas nilai Rupiah mencakup kestabilan harga barang dan jasa
+serta nilai tukar Rupiah. Kestabilan harga barang dan jasa secara
+umum diukur dari inflasi yang rendah dan stabil. Sementara itu,
+kestabilan nilai tukar Rupiah diukur dari kestabilan nilai rupiah
+terhadap mata uang negara lain. Kestabilan nilai Rupiah dalam artian
+inflasi yang rendah, dan stabil, serta kestabilan nilai tukar Rupiah
+sangat penting bagi tercapainya pertumbuhan ekonomi yang
+berkelanjutan. Kestabilan nilai tukar Rupiah diperlukan dan
+merupakan bagian yang tidak terpisahkan dari upaya untuk mendukung
+tercapainya inflasi yang rendah dan stabil.
+
+Dalam upaya
+mencapai tujuan tersebut, Bank Indonesia menerapkan kerangka
+kebijakan moneter yang disebut
+Inflation Targeting Framework (ITF) sejak 1 Juli 2005.
+Dalam kerangka tersebut, inflasi menjadi sasaran yang diutamakan (overriding
+objective). Bank Indonesia terus melakukan penyempurnaan
+kebijakan moneter guna memperkuat efektivitasnya. Hal ini dilakukan
+agar Bank Indonesia dapat menangani dinamika dan tantangan
+perekonomian yang terus berubah. Sebagai lembaga yang mengatur
+kebijakan moneter di Indonesia, Bank Indonesia memiliki peran
+penting dalam menjaga stabilitas nilai Rupiah dan mendukung
+pertumbuhan ekonomi yang berkelanjutan.
+
+Kerangka Kebijakan Moneter
+
+Kerangka kebijakan moneter meliputi
+strategi kebijakan moneter dan implementasi kebijakan moneter.
+Kerangka kerja kebijakan moneter yang diimplementasikan oleh Bank
+Indonesia adalah
+Inflation Targeting Framework (ITF). ITF adalah suatu
+kerangka kerja (framework) kebijakan moneter mengenai
+kisaran target sasaran inflasi yang hendak dicapai dalam beberapa
+periode kedepan serta diumumkan kepada publik sebagai perwujudan
+dari komitmen dan akuntabilitas bank sentral. ITF diimplementasikan
+dengan menggunakan suku bunga kebijakan sebagai sinyal kebijakan
+moneter dan suku bunga pasar uang antarbank untuk jangka waktu
+overnight di Indonesia - IndONIA (Indonesia
+Overnight Index Average) sebagai sasaran operasional.
+Kerangka kerja ini diterapkan secara resmi sejak 1 Juli 2005.
+
+Dengan menetapkan sasaran inflasi
+yang eksplisit dan diumumkan secara transparan, Bank Indonesia
+memberikan sinyal kepada masyarakat dan pelaku pasar mengenai
+komitmen bank sentral dalam menjaga stabilitas harga dan memperkuat
+kepercayaan publik. Selain itu, dengan menerapkan kerangka kerja
+yang konsisten dan transparan, Bank Indonesia juga meningkatkan
+akuntabilitasnya dalam menjalankan kebijakan moneter. Pengalaman
+krisis keuangan global 2008/2009 mengajarkan pentingnya
+fleksibilitas bagi bank sentral dalam merespons perkembangan ekonomi
+yang semakin kompleks dan peran sektor keuangan yang semakin kuat
+dalam memengaruhi stabilitas ekonomi makro. Berdasarkan pengalaman
+tersebut, Bank Indonesia Bank Indonesia memperkuat kerangka ITF
+menjadi
+Flexible ITF.
+
+Flexible ITF
+
+Flexible ITF adalah pengembangan
+dari kerangka kerja kebijakan moneter ITF yang dibangun dengan
+tetap mempertahankan elemen-elemen penting ITF.
+Flexible ITF merupakan kebijakan bank sentral yang
+memperkuat peran bank sentral dalam menjaga stabilitas sistem
+keuangan secara terintegrasi dengan mandat mencapai stabilitas
+harga. Kerangka
+Flexible ITF dibangun berdasarkan 5 elemen pokok, yaitu:
+
+-
+Strategi penargetan inflasi (Inflation
+Targeting) sebagai strategi dasar kebijakan moneter.
+
+-
+Integrasi kebijakan moneter dan
+makroprudensial untuk memperkuat transmisi kebijakan dan
+sekaligus mengupayakan stabilitas makroekonomi.
+
+-
+Peran kebijakan nilai tukar dan
+arus modal dalam mendukung stabilitas makroekonomi.
+
+-
+Penguatan koordinasi kebijakan
+Bank Indonesia dengan Pemerintah untuk pengendalian inflasi
+maupun dalam menjaga stabilitas moneter dan sistem keuangan.
+
+-
+Penguatan strategi komunikasi
+kebijakan sebagai bagian dari instrumen kebijakan.
+
+Mengapa Flexible ITF?
+
+Krisis keuangan global yang terjadi
+pada tahun 2008/2009 mengharuskan bank sentral untuk melakukan
+stabilitas sistem keuangan dan penyelamatan perekonomian. Kebijakan
+yang hanya mengedepankan penerapan ITF dipandang tidak lagi sesuai.
+Hal ini dikarenakan penerapan ITF secara ketat hanya fokus pada
+mandat kebijakan moneter untuk menjaga inflasi sesuai dengan
+targetnya, tidak cukup untuk menjaga stabilitas sistem perekonomian
+secara keseluruhan.
+
+Peran sistem keuangan makin besar
+dalam perekonomian, sehingga dampak ketidakstabilan sistem keuangan
+menjadi makin signifikan. Hal ini tercermin dari besarnya biaya
+penyelamatan dan dampak yang ditimbulkan oleh krisis keuangan global
+tahun 2008/2009. Hal ini menyadarkan pentingnya peran bank sentral
+untuk turut menjaga stabilitas sistem keuangan. Penerapan ITF untuk
+pencapaian stabilitas harga hanya memenuhi syarat perlu, belum
+kondisi kecukupan (necessary but not sufficient). Pasca krisis
+keuangan global tahun 2008/2009, bank sentral dituntut untuk semakin
+memperkuat stabilitas sistem keuangan untuk memastikan perekonomian
+berada dalam kondisi stabil, baik dari sisi makroekonomi maupun
+sektor keuangan.
+
+Untuk itu, keberhasilan penerapan ITF
+harus didukung dengan kerangka pengaturan di sektor keuangan secara
+makro (macroprudential regulatory framework). Oleh karena itu, Bank
+Indonesia memperkuat kerangka ITF menjadi Flexible ITF dengan makin
+memperkuat mandatnya dalam menjaga stabilitas harga dan turut
+menjaga stabilitas sistem keuangan.
+
+Bagaimana Flexible ITF diterapkan?
+
+Flexible ITF adalah kebijakan bank
+sentral yang memperkuat peran bank sentral dalam menjaga stabilitas
+sistem keuangan secara terintegrasi dengan mandat mencapai
+stabilitas harga. Dimana Penerapan Flexible ITF dilakukan melalui
+ruang fleksibilitas dalam mengintegrasikan kerangka stabilitas
+moneter dan sistem keuangan melalui penerapan instrumen bauran
+kebijakan moneter, makroprudensial, nilai tukar, aliran modal, dan
+penguatan kelembagaan untuk mengoptimalkan peran koordinasi dan
+komunikasi kebijakan.
+
+Terkait dengan strategi penargetan
+inflasi (inflation targeting), Bank Indonesia mengumumkan sasaran
+inflasi ke depan pada periode tertentu. Sasaran inflasi ditetapkan
+oleh pemerintah berkoordinasi dengan bank sentral untuk tiga tahun
+ke depan melalui Peraturan Menteri Keuangan (PMK), dan setiap
+periode Bank Indonesia mengevaluasi apakah proyeksi inflasi ke depan
+masih sesuai dengan sasaran yang ditetapkan.
+
+Proyeksi ini dilakukan dengan sejumlah
+model dan berbagai informasi yang tersedia untuk menggambarkan
+kondisi inflasi ke depan sebagai basis kebijakan moneter yang
+ditempuh. Hal ini merupakan implikasi dari adanya efek tunda/time
+lag kebijakan moneter sehingga target dalam pelaksanaan kebijakaan
+moneter didasarkan pada perkiraan inflasi ke depan. Upaya pencapaian
+target tersebut dilakukan melalui respons bauran kebijakan (policy
+mix) dengan memenuhi aspek transparansi dan akuntabilitas.
+
+Dalam rangka memperkuat efektivitas
+transmisi kebijakan moneter, pada 19 Agustus 2016 Bank Indonesia
+menetapkan BI 7-Day Reverse Repo Rate (BI7DRR) sebagai suku bunga
+kebijakan yang merepresentasikan sinyal respons kebijakan moneter
+dalam mengendalikan inflasi sesuai dengan sasaran. Penggunaan BI7DRR
+sebagai suku bunga acuan merupakan bagian dari reformulasi kebijakan
+moneter yang dilakukan oleh Bank Indonesia. Sebelumnya, Bank
+Indonesia menggunakan BI Rate sebagai suku bunga acuan yang setara
+dengan dengan instrumen moneter 12 bulan.
+
+Melalui penetapan BI 7DRR sebagai suku
+bunga acuan, tenor instrumen menjadi lebih pendek yakni setara
+dengan instrumen moneter 7 hari sehingga diharapkan dapat
+mempercepat transmisi kebijakan moneter dan mengarahkan inflasi
+sesuai dengan sasarannya. Reformulasi kebijakan moneter memiliki
+tiga tujuan utama yaitu:
+
+-
+Memperkuat sinyal arah kebijakan
+moneter.
+
+-
+Memperkuat efektivitas transmisi
+kebijakan moneter melalui pengaruhnya pada pergerakan suku bunga
+pasar uang dan suku bunga perbankan.
+
+-
+Mendorong pendalaman pasar keuangan,
+khususnya transaksi dan pembentukan struktur suku bunga di pasar
+uang antarbank untuk tenor 3 bulan hingga 12 bulan.
+
+Dalam implementasinya, reformulasi
+kebijakan moneter memegang empat prinsip.
+
+-
+Reformulasi tidak mengubah kerangka
+kebijakan moneter karena Bank Indonesia tetap menerapkan Flexible
+ITF.
+
+-
+Reformulasi tidak untuk mengubah
+stance kebijakan moneter yang sedang ditempuh.
+
+-
+Reformulasi membuat suku bunga
+kebijakan terefleksikan di instrumen moneter dan dapat
+ditransaksikan dengan ​Bank Indonesia.
+
+-
+Penentuan suku bunga sasaran
+operasional berdasarkan pertimbangan dapat dipengaruhi oleh suku
+bunga kebijakan. Sesuai dengan prinsip kedua, perubahan tersebut
+tidak mengubah stance kebijakan moneter karena kedua suku bunga
+kebijakan BI Rate dan BI 7DRR berada dalam satu struktur suku bunga
+(term structure) yang sama dalam mengarahkan inflasi agar
+sesuai dengan sasarannya.
+
+Berbagai
+kebijakan tersebut diperkuat oleh koordinasi kebijakan bersama
+Pemerintah, terutama dari sisi penawaran. Kebijakan pemerintah fokus
+untuk menjaga keterjangkauan harga, ketersediaan pasokan, kelancaran
+distribusi, serta komunikasi efektif untuk menjaga stabilitas harga
+pangan dan mengendalikan inflasi. Koordinasi antara Bank Indonesia
+dan Pemerintah dalam pengendalian inflasi diwujudkan melalui forum
+Tim Pengendalian Inflasi (TPI) yang aktif di tingkat pusat dan
+daerah. Sedangkan, dalam memperkuat stabilitas sistem keuangan, Bank
+Indonesia bekerja sama dengan Kementerian Keuangan, Otoritas Jasa
+Keuangan (OJK), dan Lembaga Penjamin Simpanan (LPS) melalui Komite
+Stabilitas Sistem Keuangan. Langkah koordinasi dan rekomendasi
+diberikan untuk memantau serta memelihara stabilitas sistem keuangan
+secara terus-menerus.
+
+Perlu
+dicatat, mulai 21 Desember 2023, Bank Indonesia menggunakan nama
+BI-Rate sebagai suku bunga kebijakan menggantikan BI7DRR untuk
+memperkuat komunikasi kebijakan moneter. Penggantian nama ini tidak
+mengubah makna dan tujuan BI-Rate sebagai
+stance kebijakan moneter Bank Indonesia, serta
+operasionalisasinya tetap mengacu pada transaksi
+reverse repo Bank Indonesia tenor 7 (tujuh) hari.
+
+## ​Transmisi Kebijakan Moneter
+
+Tujuan utama kebijakan moneter
+adalah menjaga dan memelihara stabilitas nilai tukar Rupiah, yang
+salah satunya tercermin dari tingkat inflasi yang rendah dan stabil.
+Untuk mencapai tujuan tersebut, Bank Indonesia menetapkan suku bunga
+kebijakan BI-Rate sebagai instrumen utama untuk mempengaruhi
+aktivitas kegiatan perekonomian dengan tujuan akhir mencapai sasaran
+inflasi. Namun, dalam proses transmisi kebijakan moneter tersebut,
+terdapat waktu yang dibutuhkan untuk mencapai sasaran inflasi
+melalui berbagai
+channel dan memerlukan waktu (time lag). Setiap
+channel transmisi kebijakan moneter memiliki
+time lag yang berbeda-beda.
+
+​​
+
+Pada kondisi normal, perbankan
+akan merespons kenaikan atau penurunan
+BI-Rate
+dengan menaikkan atau menurunkan suku bunga perbankan. Namun,
+jika perbankan melihat risiko perekonomian cukup tinggi, maka
+respons perbankan terhadap penurunan suku bunga
+BI-Rate akan
+lebih lambat. Sebaliknya, jika perbankan sedang melakukan
+konsolidasi untuk memperbaiki permodalan, penurunan suku bunga
+kredit dan peningkatan permintaan kredit tidak selalu direspons
+dengan menaikkan penyaluran kredit. Di sisi permintaan,
+penurunan suku bunga kredit perbankan juga tidak selalu
+direspons oleh meningkatnya permintaan kredit dari masyarakat
+jika prospek perekonomian sedang lesu. Efektivitas transmisi
+kebijakan moneter dipengaruhi oleh kondisi eksternal, sektor
+keuangan dan perbankan, serta sektor riil.
+
+​
+
+Transmisi kebijakan moneter pada
+jalur suku bunga, perubahan
+BI-Rate
+akan memengaruhi suku bunga deposito dan suku bunga kredit
+perbankan. Bank Indonesia dapat menerapkan kebijakan moneter
+yang ketat dengan menaikkan suku bunga yang berdampak pada
+permintaan agregat sehingga akan menurunkan tekanan inflasi.
+Sebaliknya, penurunan
+BI-Rate
+akan menurunkan suku bunga kredit sehingga meningkatkan
+permintaan kredit dari perusahaan dan rumah tangga. Penurunan
+suku bunga kredit juga akan menurunkan biaya modal perusahaan
+untuk investasi. Hal tersebut meningkatkan aktivitas konsumsi
+dan investasi, dan mendorong pertumbuhan ekonomi.
+
+Transmisi kebijakan pada jalur
+nilai tukar melalui perubahan suku bunga
+BI-Rate
+akan mempengaruhi nilai tukar. Jika
+BI-Rate
+naik, maka akan meningkatkan selisih antara suku bunga di
+Indonesia dengan suku bunga di luar negeri. Hal tersebut akan
+mendorong investor asing untuk menanamkan modalnya ke instrumen
+keuangan di Indonesia, karena mereka bisa mendapatkan tingkat
+pengembalian yang lebih tinggi. Aliran modal asing tersebut
+kemudian akan mendorong apresiasi nilai tukar Rupiah. Apresiasi
+nilai tukar Rupiah membuat harga barang impor menjadi lebih
+murah, sementara harga barang ekspor kita di luar negeri menjadi
+lebih mahal atau kurang kompetitif, sehingga dapat mendorong
+impor dan mengurangi ekspor. Adanya apresiasi rupiah kemudian
+akan berdampak pada penurunan tekanan inflasi.
+
+Perubahan suku bunga
+BI-Rate​
+juga memengaruhi perekonomian makro melalui perubahan harga
+aset. Kenaikan suku bunga akan menurunkan harga aset seperti
+saham dan obligasi, sehingga mengurangi kekayaan individu dan
+perusahaan yang pada gilirannya mengurangi kemampuan mereka
+untuk melakukan kegiatan ekonomi seperti konsumsi dan investasi.
+Hal ini akan mengurangi permintaan agregat sehingga menurunkan
+tekanan inflasi.
+
+Dampak perubahan suku bunga pada
+kegiatan ekonomi juga memengaruhi ekspektasi publik terhadap
+inflasi (jalur ekspektasi). Penurunan suku bunga akan mendorong
+aktivitas ekonomi dan pada akhirnya inflasi akan mendorong
+pekerja untuk mengantisipasi kenaikan inflasi dengan meminta
+upah yang lebih tinggi. Upah ini pada akhirnya akan dibebankan
+oleh produsen kepada konsumen melalui kenaikan harga.
+
+## Transparansi dan Aku​ntabilitas
+
+Berdasarkan UU No.23 Tahun 1999 tentang Bank Indonesia yang telah
+diubah beberapa kali terakhir dengan UU No. 4 Tahun 2023 tentang
+Pengembangan dan Penguatan Sektor Keuangan pada pasal 4 ayat 2
+tertera bahwa Bank Indonesia merupakan lembaga negara yang
+independen dalam melaksanakan tugas dan wewenangnya, bebas dari
+campur tangan Pemerintah dan/ atau pihak lain, kecuali untuk hal-hal
+tertentu yang secara tegas diatur dengan Undang-Undang tersebut.
+
+Namun, Independensi Bank Indonesia harus disertai dengan
+transparansi dan akuntabilitas. Pengaturan transparansi dan
+akuntabilitas Bank Indonesia makin dipertegas sebagaimana
+tertuang dalam UU tersebut pasal 58 bahwa Bank Indonesia wajib
+menyampaikan laporan kinerja kelembagaan dalam menjalankan
+Undang-undang ini, secara tertulis kepada Presiden dan DPR.
+
+Laporan yang disampaikan terdiri atas laporan triwulanan dan laporan
+tahunan. Bagian laporan tersebut juga disampaikan kepada masyarakat
+secara terbuka melalui media massa mencantumkan ringkasannya dalam
+Berita Negara. Setiap awal tahun anggaran, Bank Indonesia wajib
+menyampaikan informasi kepada masyrakat secara terbuka melalui media
+massa yang memuat: evaluasi terhadap pelaksanaan kebijakan Bank
+Indoensia pada tahun sebelumnya serta rencana kebijakan dan
+penetapan sasaran Bank Indonesia untuk tahun yang akan datang.
+
+Terkait anggaran, Bank Indonesia menyusun dan menyampaikan laporan
+keuangan tahunan kepada Presiden dan DPR. Bank Indonesia
+menyelesaikan penyusunan laporan keuangan tahunan paling lambat 30
+hari setelah tahun anggaran berakhir dan menyampaikan laporan
+keuangan tersebut kepada Badan Pemeriksa Keuangan untuk diperiksa
+paling lambat 7 hari setelah laporan tersebut selesai disusun. Bank
+Indonesia wajib mengumumkan laporan keuangan tahunan Bank Indonesia
+kepada publik melalui media massa.
+
+##
+Komunikasi Kebijakan Moneter
+
+Komunikasi kebijakan
+moneter Bank Indonesia merupakan cara Bank Indonesia berkomunikasi
+kepada masyarakat mengenai kondisi perekonomian saat ini, kebijakan
+yang diterapkan, serta proyeksi dan arah kebijakan kedepan.
+Tujuannya adalah memengaruhi ekspektasi dan perilaku masyarakat
+dalam kegiatan konsumsi, produksi, dan investasi, serta mengurangi
+ketidakpastian ke depan.
+
+Bank Indonesia melakukan
+komunikasi kebijakan moneter melalui berbagai media antara lain:
+
+-
+Siaran Pers dan
+Konferensi Pers
+
+-
+Publikasi Publikasi
+antara lain berupa Laporan Perekonomian Indonesia, Laporan Kebijakan
+Moneter, Tinjauan Kebijakan Moneter.
+
+-
+
+Website Bank Indonesia
+
+-
+Talkshow di radio dan
+televisi
+
+-
+Seminar/Diskusi dengan
+stakeholders
+
+-
+Diseminasi di daerah
+
+Komunikasi kebijakan
+moneter yang efektif sangat penting karena dapat memengaruhi
+ekspektasi masyarakat, yang pada gilirannya dapat memengaruhi
+kegiatan perekonomian riil, termasuk harga barang dan harga aset
+yang merupakan target bank sentral. Oleh karena itu, komunikasi
+kebijakan moneter merupakan alat atau toolkit yang penting dalam
+pengelolaan ekspektasi masyarakat.​
+
+##
+Koordinasi Pengendalian Inflasi
+​
+
+Pengendalian inflasi sangat penting
+dalam perekonomian suatu negara. Inflasi yang stabil dan rendah
+sangat diperlukan untuk mencapai kesejahteraan masyarakat, sesuai
+dengan tujuan kebijakan makro. Namun, sumber tekanan inflasi tidak
+hanya berasal dari sisi permintaan yang dapat dikelola oleh Bank
+Indonesia, tetapi juga berasal dari sisi penawaran, yaitu berkaitan
+dengan produksi dan distribusi barang.
+
+Selain itu, tekanan terhadap inflasi
+juga dapat berasal dari kebijakan pemerintah terkait dengan
+barang-barang yang termasuk ke dalam kelompok administered price
+(kelompok barang yang harganya diatur oleh Pemerintah) seperti harga
+BBM dan komoditas energi lainnya. Sehingga, untuk dapat mencapai
+tujuan kebijakan makro, maka diperlukan bauran kebijakan yang
+komprehensif dan terintegrasi.
+
+Oleh karena itu, dalam pengendalian
+inflasi, Bank Indonesia dan Pemerintah bekerja sama dengan membentuk
+Tim Pengendalian Inflasi (TPI). TPI di level pusat terbentuk sejak
+tahun 2005, kemudian diperkuat dengan pembentukan TPI di level
+daerah sejak tahun 2008. Kerja sama tersebut sebagai upaya untuk
+mengendalikan inflasi baik dalam lingkup nasional maupun daerah.
+Pemerintah bertanggung jawab untuk mengelola ekspektasi inflasi,
+serta pengelolaan penawaran diantaranya pengelolaan terhadap
+pasokan, distribusi barang, konektivitas, rantai perdagangan, dan
+subsidi.
+
+Koordinasi pengendalian inflasi
+diperkuat dengan landasan hukum berupa Perpres No.23/2017 tentang
+Tim Pengendalian Inflasi Nasional (TPIN). Ada tiga tim yang
+terbentuk dari TPIN, yaitu Tim Pengendalian Inflasi Pusat (TPIP),
+Tim Pengendalian Inflasi Daerah (TPID) Provinsi, dan TPID
+Kabupaten/Kota. Tim Pengendalian Inflasi Daerah atau TPID merupakan
+tim yang bertugas memantau dan menyiapkan langkah-langkah untuk
+mengatasi permasalahan inflasi khususnya di didaerah.
+
+Produk turunan dari dasar hukum ini
+selanjutnya ditindaklanjuti melalui penerbitan Peraturan Menteri
+Koordinator Bidang Perekonomian No.10 Tahun 2017 tentang Mekanisme
+dan Tata Kerja TPIP, TPID Provinsi, dan TPID Kabupaten/Kota,
+Keputusan Menteri Koordinator Bidang Perekonomian No.148 tahun 2017
+tentang Tugas dan Keanggotaan Kelompok Kerja dan Sekretariat Tim
+Pengendalian Inflasi Pusat (TPIP), dan Keputusan Menteri Dalam
+Negeri No.500.05-8135 Tahun 2017.
+
+Program pengendalian inflasi difokuskan
+pada 4K, yaitu Keterjangkauan harga, Ketersediaan pasokan,
+Kelancaran distribusi, dan Komunikasi efektif. Bank Indonesia
+bersama dengan TPIP & TPID terus berkomitmen dalam menjaga
+terkendalinya inflasi nasional, termasuk dalam Gerakan Nasional
+Pengendalian Inflasi Pangan (GNPIP).
+
+​
+
+​
+
+### Baca Juga
+
+Berita Terkini (Siaran Pers)
+
+Laporan Kebijakan Moneter dan Tinjauan Kebijakan Moneter
+
+Publikasi Laporan Nusantara
+
+## Sub Page
+
+####
+Inflasi
+
+####
+Indikator Moneter
+
+####
+BI-Rate
+
+####
+Operasi Moneter
+
+####
+IndONIA dan JIBOR
+
+####
+JISDOR dan Kurs Transaksi
+
+####
+Pasar Keuangan
+
+####
+Ekonomi dan Keuangan Syariah
+
+Jalan M.H. Thamrin No. 2, Jakarta Pusat,
+DKI Jakarta, 10350
+
+#### Kontak
+
+131
+
+1500131 (dari luar negeri)
+
+bicara@bi.go.id
+
+081 131 131 131 (Lisa)
+
+#### Tautan Lainnya
+
+Kalender
+
+Arsip
+
+Minisite
+
+Email
+
+Kelola Langganan Anda
+
+Sesuaikan preferensi langganan email Anda.
+
+Email :
+
+Cerita BI
+
+Berita Rilis
+
+Batal
+
+×
+
+✕
+
+©2026 Bank Indonesia
+
+Kami menggunakan cookie untuk meningkatkan kualitas website dan pengalaman pengguna.
+
+Terima dan Lanjutkan
+
+##### Menu Aksesibilitas
+
+Aktifkan mode suara
+
+Atur Ukuran Teks
+
+Atur Spasi Teks
+
+Mode Monokrom
+
+Pertebal Huruf
+
+Sorot Tautan
+
+Mode Kontras Terang
+
+Perbesar Cursor
+
+Atur Ulang Pengaturan
+
+##### Menu Aksesibilitas
+
+Aktifkan mode suara
+
+Atur Ukuran Teks
+
+Atur Spasi Teks
+
+Mode Monokrom
+
+Pertebal Huruf
+
+Sorot Tautan
+
+Mode Kontras Terang
+
+Perbesar Cursor
+
+Atur Ulang Pengaturan
+
+#
+Hubungi Lisa

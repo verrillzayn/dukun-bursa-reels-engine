@@ -1,0 +1,28 @@
+{
+  "audio": {
+    "durationSeconds": 135.38,
+    "durationInFrames": 4062,
+    "fps": 30.0,
+    "sampleRate": 44100,
+    "channels": 1,
+    "sampleWidth": 2,
+    "samples": 5970258
+  },
+  "files": [
+    {
+      "path": "input/01a1ee9b-33af-7000-8c07-cc54e92bc4f1-1795004652744-6fba4cf3-be9a-4bab-aa69-04a3d54b7a3f-mono.wav",
+      "bytes": 11940560,
+      "sha256": "7382429791016b9e55fbbba6536ef1d373f47974ffab6bd5d3327e8d76173272"
+    },
+    {
+      "path": "input/dukun_bursa_bi_rate_6_persen_ihsg_130detik_alur_materi_dan_sumber.md",
+      "bytes": 7136,
+      "sha256": "14b03e897e01565f62d9209a0f775e967969cec7deab345167efa306686b3f01"
+    },
+    {
+      "path": "input/dukun_bursa_bi_rate_6_persen_ihsg_130detik_transkrip_tanpa_timestamp.txt",
+      "bytes": 1726,
+      "sha256": "87db4ac2f1ccbebc6e8a52975b2e58e23578b62e26c66147b2e9bf58bf075427"
+    }
+  ]
+}

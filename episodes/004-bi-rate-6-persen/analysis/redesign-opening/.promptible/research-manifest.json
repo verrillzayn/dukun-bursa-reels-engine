@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "status": "RESEARCH_READY",
+  "createdAt": "2026-11-22T09:04:30.233Z",
+  "cacheKey": "ed359863cc1cb69430ff3a8cd28034916c68ea5f74cc5260e526f0c9398c9f69",
+  "researchMode": "abstract",
+  "visualMode": "abstract",
+  "product": "Dukun Bursa episode 004 policy and market contrast",
+  "referenceId": "openmontage-claude-pipeline",
+  "brief": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\004-bi-rate-6-persen\\analysis\\redesign-opening\\.promptible\\research-brief.md",
+  "briefSha": "c86ce7fff3557848868f1553a1bdeac3d942004525f87d15906b4a773f152564",
+  "sources": [],
+  "logos": [
+    {
+      "kind": "logo",
+      "path": "C:\\veril\\project\\dukun-bursa-reels-engine\\public\\brand\\logo-dukun-bursa-white.png",
+      "sha256": "fc9e72d1ddf68295be80aa676d3c511365322a5c91f82be2dd4cfbf9c995060b",
+      "bytes": 12038
+    }
+  ],
+  "surfaces": []
+}

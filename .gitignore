@@ -8,3 +8,5 @@ out/
 public/episodes/
 .DS_Store
 public/audio
+
+temp

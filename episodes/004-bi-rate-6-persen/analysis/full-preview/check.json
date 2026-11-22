@@ -1,0 +1,14 @@
+{
+  "id": "BiRateReview",
+  "results": [
+    {
+      "frame": 2049,
+      "missingImages": []
+    },
+    {
+      "frame": 2595,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

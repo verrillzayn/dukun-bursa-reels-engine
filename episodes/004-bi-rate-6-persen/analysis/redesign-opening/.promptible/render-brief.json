@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "status": "BUILD_AUTHORIZED",
+  "createdAt": "2026-11-22T09:04:43.367Z",
+  "format": "9:16",
+  "dimensions": {
+    "width": 1080,
+    "height": 1920
+  },
+  "background": "clean-dark",
+  "referenceId": "openmontage-claude-pipeline",
+  "referenceVideo": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline.mp4",
+  "referenceSheet": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline-contact-sheet.jpg",
+  "referenceVideoSha": "3af51afa723465e1a074cacdb6a1a21fcce8d35d769d0d70ddb5e4d102f60a3b",
+  "referenceSheetSha": "6f74e579e0f64c134b546e28c92bcbad9c3c68fa6094055dc4b50fa700a5d7de",
+  "researchManifest": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\004-bi-rate-6-persen\\analysis\\redesign-opening\\.promptible\\research-manifest.json",
+  "researchManifestSha": "de2aec6386b4ce81aab0b96925d20e6d16a79e4119a9d9f975948e2905d752ff",
+  "researchMode": "abstract",
+  "visualMode": "abstract",
+  "product": "Dukun Bursa episode 004 policy and market contrast",
+  "claimSource": "user transcript and cached BI and Technoz sources",
+  "beat": "Shared-world rupiah versus saham risk resolves into independently sourced BI rate and IHSG comparison",
+  "requestedDuration": 14.3,
+  "referenceObservations": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\004-bi-rate-6-persen\\analysis\\redesign-opening\\.promptible\\reference-observations.md",
+  "referenceObservationsSha": "d89ba00108e3d1c3655f889a24d36cfbe9666d6a47a2d36a2932280044a61d5a",
+  "referenceInspectedAt": "2026-11-22T09:06:45.347Z"
+}

@@ -1,7 +1,20 @@
 {
-  "version": 1,
-  "note": "Local snapshot integrity; no runtime fetch or source-checkout dependency. See docs/provenance.md.",
+  "version": 2,
   "skills": {
+    "article-highlights": {
+      "source": "Liamrjohnston/remotion-motion-graphics-skill",
+      "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+      "sourceType": "github",
+      "skillPath": "skills/article-highlights/SKILL.md",
+      "computedHash": "8e634065e2e6e14a9df4f0d22aa8d1aef699689b79c396371ebcaefd73f2b07b"
+    },
+    "cinematic-camera": {
+      "source": "Liamrjohnston/remotion-motion-graphics-skill",
+      "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+      "sourceType": "github",
+      "skillPath": "skills/cinematic-camera/SKILL.md",
+      "computedHash": "ba5ce59874c845e380a89cc750693f0ea3d8cefa915614d93b6ef0e63816b74d"
+    },
     "domain-modeling": {
       "kind": "bundled-local-snapshot",
       "files": {
@@ -9,7 +22,8 @@
         "agents/openai.yaml": "ce496c77c77a090877bff10f198c9770fb52e23088351350ea0826380f948ff8",
         "GLOSSARY-FORMAT.md": "61fa9f6f9231070461dd4f7d4cfad377c33013c1e5668e1e6c0a8e4500944b3b",
         "SKILL.md": "b62d997256cc073e123d4303da8e9db00db0e28de9739660ca3e55ab76e09cdb"
-      }
+      },
+      "computedHash": ""
     },
     "dukun-bursa-production": {
       "kind": "authored",
@@ -20,20 +34,30 @@
         "references/verification.md": "73273e3c8e30bfa2854e64b312142249cab2b59a481a75f861f4b57095f3522b",
         "references/visual-code-recipes.md": "72711b8ce5e7fa943c45e4bb7ff27a9ad681ddf0f7288ea5f675c9b2a4c8234b",
         "SKILL.md": "9a665115791fc76b2479243057b3f27894dce049ecc0722e988f2106c8ea1fc2"
-      }
+      },
+      "computedHash": ""
     },
     "grilling": {
       "kind": "bundled-local-snapshot",
       "files": {
         "agents/openai.yaml": "ad75163922ff8263acdd25ebc37420e8fcf1fccb93483fd5742e9bd26f5c45f6",
         "SKILL.md": "ec91c3f684a0a6323eaf30faa26d3aac5b95f28811eca6d4f108138934063c5c"
-      }
+      },
+      "computedHash": ""
+    },
+    "motion-graphics": {
+      "source": "Liamrjohnston/remotion-motion-graphics-skill",
+      "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+      "sourceType": "github",
+      "skillPath": "skills/motion-graphics/SKILL.md",
+      "computedHash": "660b57b8abcccdd2e48c020984e12cd240d1b01bde545412776d4ef64b4a3c10"
     },
     "ponytail": {
       "kind": "bundled-local-snapshot",
       "files": {
         "SKILL.md": "f18008471528f0adde90a560d053f85935eed5cee26c447b7177ad24472bcf32"
-      }
+      },
+      "computedHash": ""
     },
     "remotion-best-practices": {
       "kind": "bundled-local-snapshot",
@@ -186,7 +210,8 @@
         "remotion-upgrade/assets/remotion-icon.svg": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58",
         "remotion-upgrade/REFERENCE.md": "7fcc89867dd57219e6c89fa77da6efd51d57970b60cad2b6f7dd1cfb1e4d3666",
         "SKILL.md": "c491302acdc7b659c11f23c7898f519c4cf6c2bb8b186ade2aeab1bcaca25be0"
-      }
+      },
+      "computedHash": ""
     },
     "reverse-engineer-video": {
       "kind": "bundled-local-snapshot",
@@ -201,7 +226,15 @@
         "scripts/ocr.py": "eebde5ddcbad912a5bf90c0dbdb56f15e5d45042ea0cd7352011b6c3dc4a7ccb",
         "scripts/sheets.py": "a58beaae66b088a3d1cccdd6315a2eeae04f4e20b4042040f76e19a6413ef140",
         "SKILL.md": "0dc0795936a41e26b469675c382cb82ad2a07638fb8c0d851ea2b8667b0c3439"
-      }
+      },
+      "computedHash": ""
+    },
+    "terminal-inserts": {
+      "source": "Liamrjohnston/remotion-motion-graphics-skill",
+      "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+      "sourceType": "github",
+      "skillPath": "skills/terminal-inserts/SKILL.md",
+      "computedHash": "ebc861b73ffb8f4d34d77da6859876583c208819ec8a5490c6cb610c85528032"
     },
     "writing-for-agents": {
       "kind": "bundled-local-snapshot",
@@ -209,7 +242,8 @@
         "agents/openai.yaml": "486c388ed1babac6ea25001147b41d3ff6c8892b0128ae1b0bef8feea6363428",
         "SKILL-MECHANICS.md": "86f112c08d785cc224c13dcda75c0724b74bd62622cc61d4b7ab3dbbaf37f6fc",
         "SKILL.md": "1c0c4ebf2d221917591144f0ced4fe46dae13301cb3d6d93fc88ecf0dda6aed2"
-      }
+      },
+      "computedHash": ""
     }
   }
 }

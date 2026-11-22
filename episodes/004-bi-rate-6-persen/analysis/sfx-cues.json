@@ -1,0 +1,126 @@
+{
+  "newCues": [
+    {
+      "name": "Whoosh rupiah to portfolio",
+      "start": 2.97,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.28,
+      "duration": 0.543
+    },
+    {
+      "name": "Whoosh portfolio to rate",
+      "start": 5.54,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.28,
+      "duration": 0.543
+    },
+    {
+      "name": "Whoosh two sides of policy",
+      "start": 14.42,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.25,
+      "duration": 0.543
+    },
+    {
+      "name": "Whoosh decision to alarm paper",
+      "start": 26.7,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.3,
+      "duration": 0.543
+    },
+    {
+      "name": "Whoosh inflation to global risks",
+      "start": 42.37,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.25,
+      "duration": 0.543
+    },
+    {
+      "name": "MSCI highlighter first line",
+      "start": 46.35,
+      "file": "audio/sfx-kit-main/sounds/writing-and-drawing/writing-highlighter.wav",
+      "rate": 0.85,
+      "gain": 0.55,
+      "duration": 0.44823529411764707
+    },
+    {
+      "name": "MSCI highlighter second line",
+      "start": 47.02,
+      "file": "audio/sfx-kit-main/sounds/writing-and-drawing/writing-highlighter.wav",
+      "rate": 0.85,
+      "gain": 0.5,
+      "duration": 0.44823529411764707
+    },
+    {
+      "name": "Whoosh MSCI to allocation",
+      "start": 48.2,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.28,
+      "duration": 0.543
+    },
+    {
+      "name": "Whoosh asset to credit contract",
+      "start": 64.47,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.28,
+      "duration": 0.543
+    },
+    {
+      "name": "Credit contract settles",
+      "start": 65.29,
+      "file": "audio/sfx-kit-main/sounds/foley/foley-paper-touch.wav",
+      "rate": 1.0,
+      "gain": 0.14,
+      "duration": 0.31
+    },
+    {
+      "name": "Whoosh lending to bank funding",
+      "start": 81.37,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.25,
+      "duration": 0.543
+    },
+    {
+      "name": "Whoosh paper to brake chassis",
+      "start": 86.22,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.3,
+      "duration": 0.543
+    },
+    {
+      "name": "October credit figure lands",
+      "start": 104.29,
+      "file": "audio/sfx-kit-main/sounds/data/data-number-land.wav",
+      "rate": 1.0,
+      "gain": 0.14,
+      "duration": 0.233
+    },
+    {
+      "name": "Whoosh credit to market factors",
+      "start": 109.72,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.25,
+      "duration": 0.543
+    },
+    {
+      "name": "Whoosh market to Wangsit",
+      "start": 120.72,
+      "file": "audio/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav",
+      "rate": 1.0,
+      "gain": 0.28,
+      "duration": 0.543
+    }
+  ],
+  "existingCuesRetained": 5,
+  "originalAudioUnchanged": true
+}

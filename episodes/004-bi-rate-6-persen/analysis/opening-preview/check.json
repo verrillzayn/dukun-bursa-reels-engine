@@ -1,0 +1,14 @@
+{
+  "id": "BiRateOpening",
+  "results": [
+    {
+      "frame": 105,
+      "missingImages": []
+    },
+    {
+      "frame": 150,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "BiRateRedesign",
+  "results": [
+    {
+      "frame": 135,
+      "missingImages": []
+    },
+    {
+      "frame": 240,
+      "missingImages": []
+    },
+    {
+      "frame": 265,
+      "missingImages": []
+    },
+    {
+      "frame": 315,
+      "missingImages": []
+    },
+    {
+      "frame": 395,
+      "missingImages": []
+    },
+    {
+      "frame": 425,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

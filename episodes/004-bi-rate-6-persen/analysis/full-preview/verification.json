@@ -1,0 +1,59 @@
+{
+  "composition": "BiRateReview",
+  "durationInFrames": 4062,
+  "fps": 30,
+  "reviewFrames": [
+    0,
+    240,
+    390,
+    510,
+    750,
+    990,
+    1180,
+    1400,
+    1710,
+    1850,
+    2000,
+    2270,
+    2530,
+    2750,
+    3000,
+    3210,
+    3440,
+    3570,
+    3820,
+    4030
+  ],
+  "transitionFrames": [
+    183,
+    810,
+    1455,
+    2049,
+    2595,
+    3300,
+    3621,
+    3980
+  ],
+  "checks": {
+    "typeScript": "pass",
+    "targetedEslint": "pass",
+    "portability": "pass",
+    "originalAudioHash": "unchanged",
+    "servedAudio": "identical",
+    "visualCoverage": "0-4061 no gaps",
+    "runtimeAfterRestart": "pass",
+    "audioPlayback": {
+      "muted": false,
+      "volume": 1,
+      "playbackRate": 1,
+      "duration": 135.38
+    },
+    "listenedWordSync": "not verified"
+  },
+  "corrections": "Restarted stale Studio build, removed title collisions, separated pedal labels, removed ghost bank on credit hold, corrected entry caption clearance and outgoing deposit title.",
+  "limits": [
+    "Frame captures and short playback only; no video export.",
+    "Course series and spot-close evidence still manual_required.",
+    "ASR caption flags retained."
+  ]
+}

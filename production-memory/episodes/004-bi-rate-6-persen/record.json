@@ -1,0 +1,111 @@
+{
+  "episodeId": "004-bi-rate-6-persen",
+  "sequence": 4,
+  "productionState": "opening-redesign-feedback-recorded",
+  "finalApproval": null,
+  "summary": "User explicitly likes the redesigned camera movement, but dislikes the elements and their animation. For episode 5, keep the successful camera direction while developing more creative visuals and element animation that fit Dukun Bursa. Full redesign is not approved; no export.",
+  "findings": [
+    {
+      "scope": "storyboard and sample implementation",
+      "status": "documented_approval",
+      "summary": "User approved storyboard and authorized only sample shots 12-14, then separately requested scene 1. No sample result/final approval.",
+      "evidence": "evidence.md"
+    },
+    {
+      "scope": "background depth, element timing and camera",
+      "status": "requested_change",
+      "summary": "User says plain backgrounds and static animation keep recurring. Explicitly requests production memory and ref-001 1-5 second study.",
+      "evidence": "evidence.md"
+    },
+    {
+      "scope": "scene 1 implementation",
+      "status": "reported_fixed",
+      "summary": "Native Rp protection, layered grain/rails/orbits/foreground brackets, separately timed focus/hold and portfolio overlap/exit implemented. Technical and frame checks pass; user review and perceptual sync pending.",
+      "evidence": "../../../episodes/004-bi-rate-6-persen/analysis/opening-study/findings.md"
+    },
+    {
+      "scope": "remaining episode implementation",
+      "status": "documented_approval",
+      "summary": "User: oke, coba generate sisanya bro. Authorizes continuation, not final approval or export.",
+      "evidence": "evidence.md#full-episode-continuation"
+    },
+    {
+      "scope": "full Studio preview",
+      "status": "reported_fixed",
+      "summary": "17 shots implemented with chapter palettes, focus/hold, native diagrams, authentic MSCI PDF, source/date labels and original narration. Frame/runtime checks passed after targeted corrections; result awaits user review.",
+      "evidence": "../../../episodes/004-bi-rate-6-persen/analysis/full-review.md"
+    },
+    {
+      "scope": "material, depth, caption and motion feel",
+      "status": "requested_change",
+      "summary": "User sees improved natural motion but still computerized. Requests texture on BI sheet and white chapter, animated MSCI highlight, caption backgrounds and deeper layering, with supplied editing-technique transcript.",
+      "evidence": "evidence.md#material-revision"
+    },
+    {
+      "scope": "material revision implementation",
+      "status": "reported_fixed",
+      "summary": "Acquired ambientCG Paper001/Paper003 CC0; material stacks, imperfect paper edges, contact shadows, selective settle, two marker strokes and caption plates implemented. Technical/frame checks pass, subjective result awaits user review.",
+      "evidence": "../../../episodes/004-bi-rate-6-persen/analysis/material-revision.md"
+    },
+    {
+      "scope": "timestamp composition and redundant labels",
+      "status": "requested_change",
+      "summary": "User flags ambiguous inflation position at 42s, cramped INVESTOR at 53s, redundant retention/borrowing text and pink badge, bad animated composition at 80s, unexplained arch at 95s, and buildings too high at 107s.",
+      "evidence": "evidence.md#composition-revision"
+    },
+    {
+      "scope": "timestamp layout revision",
+      "status": "reported_fixed",
+      "summary": "Root composition issues corrected and representative target/adjacent frames verified. Native Rp arch removed, buildings lowered 180px, heading no longer in credit camera. Results await user review.",
+      "evidence": "../../../episodes/004-bi-rate-6-persen/analysis/composition-revision.md"
+    },
+    {
+      "scope": "transition and highlight sound",
+      "status": "requested_change",
+      "summary": "User requests simple whooshes, a sound for the animated MSCI highlight, and a few appropriate element sounds.",
+      "evidence": "evidence.md#sound-revision"
+    },
+    {
+      "scope": "SFX implementation",
+      "status": "reported_fixed",
+      "summary": "11 soft whooshes, 2 highlighter sounds and 2 accents added; existing 5 cues retained. Technical cue checks pass. Narration read error in verification browser prevents a listening audit; user mix review pending.",
+      "evidence": "../../../episodes/004-bi-rate-6-persen/analysis/sfx-revision.md"
+    },
+    {
+      "scope": "background music",
+      "status": "reported_fixed",
+      "summary": "User requests mmaudio-start-somewhere-good-512524.mp3 barely audible throughout. Implemented loop at 0.015 gain. Source 110.832s; full composition 135.38s. Technical checks pass, subjective balance not verified.",
+      "evidence": "evidence.md#background-music"
+    },
+    {
+      "scope": "animation choreography",
+      "status": "requested_change",
+      "summary": "User says easing is acceptable but animation triggers feel computerized and elements insufficiently integrated. Requests discussion of event timing and relationships, not another easing fix.",
+      "evidence": "evidence.md#opening-redesign-2026-11-22"
+    },
+    {
+      "scope": "opening redesign using newly installed skills",
+      "status": "requested_change",
+      "summary": "User authorizes fresh opening redesign around 13.20 seconds. Requires dark, supplied logo, original VO/background sound. Gives new motion skills priority over prior element-density constraints; terminal optional.",
+      "evidence": "evidence.md#opening-redesign-2026-11-22"
+    },
+    {
+      "scope": "opening redesign Studio implementation",
+      "status": "reported_fixed",
+      "summary": "BiRateRedesign built separately. Concept and fact focus handoffs, shared camera, layered markers, end hold; full original audio retained. Targeted code/frame and technical playback checks passed. Independent visual critic confirmed cropped remnants and premature IHSG emphasis resolved. Subjective user approval and perceptual audio review pending.",
+      "evidence": "../../../episodes/004-bi-rate-6-persen/analysis/redesign-opening/review.md"
+    },
+    {
+      "scope": "BiRateRedesign camera movement",
+      "status": "explicit_like",
+      "summary": "User: Untuk kamera movement, gue udah suka. Scope is camera movement only, not elements, element animation or full result.",
+      "evidence": "evidence.md#opening-redesign-user-feedback-for-episode-5"
+    },
+    {
+      "scope": "visual elements, element animation and episode 5 direction",
+      "status": "requested_change",
+      "summary": "User dislikes redesigned elements and their animation, finds element choices insufficiently creative, and asks for theme to fit Dukun Bursa. Explicitly requests recording this feedback for episode 5. Retain liked camera direction; specific replacement visuals remain undecided.",
+      "evidence": "evidence.md#opening-redesign-user-feedback-for-episode-5"
+    }
+  ]
+}

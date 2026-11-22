@@ -1,0 +1,34 @@
+{
+  "id": "BiRateSample",
+  "results": [
+    {
+      "frame": 2585,
+      "missingImages": []
+    },
+    {
+      "frame": 2740,
+      "missingImages": []
+    },
+    {
+      "frame": 2845,
+      "missingImages": []
+    },
+    {
+      "frame": 2960,
+      "missingImages": []
+    },
+    {
+      "frame": 3075,
+      "missingImages": []
+    },
+    {
+      "frame": 3210,
+      "missingImages": []
+    },
+    {
+      "frame": 3300,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}
