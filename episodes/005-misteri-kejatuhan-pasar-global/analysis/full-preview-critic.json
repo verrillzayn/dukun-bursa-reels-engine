@@ -1,0 +1,22 @@
+{
+  "critic": "independent",
+  "referenceId": "tsenta-one-click-wall",
+  "verdict": "pass",
+  "scope": "Studio preview only; not MP4 delivery authorization",
+  "scores": {
+    "research_fidelity": 9,
+    "reference_fidelity": 8,
+    "concept_specificity": 9,
+    "product_authenticity": 9,
+    "mobile_readability": 8,
+    "composition": 8,
+    "motion_causality": 8,
+    "material_restraint": 9
+  },
+  "hardFailures": [],
+  "notes": [
+    "Revised logo safe areas, party labels, IMF logo contrast and teaser timing passed independent review.",
+    "Critic noted old end capture was stale; frames3770,3790,3817 subsequently refreshed from final sequential fade implementation.",
+    "No render/export. Audible sync unverified due automated-browser WAV media read error."
+  ]
+}

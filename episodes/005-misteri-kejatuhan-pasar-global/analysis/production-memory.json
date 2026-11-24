@@ -1,0 +1,84 @@
+{
+  "episodeId": "005-misteri-kejatuhan-pasar-global",
+  "productionState": "asset-paper-parallax-revision-awaiting-review",
+  "finalApproval": null,
+  "findings": [
+    {
+      "scope": "Scenes 07-11 camera movement",
+      "status": "explicit_like",
+      "summary": "User explicitly likes camera movement; preserve it.",
+      "userWording": "Bro, animasi camera movement-nya gue udah suka!"
+    },
+    {
+      "scope": "Episode palette and long explanation scenes",
+      "status": "requested_change",
+      "summary": "Dark is the dominant theme, particularly for long explanations; light is allowed as a short interlude only.",
+      "userWording": "karena scene penjelasan ini biasanya panjang, gue pengen tema utamanya tetap gelap, dan tema terang itu hanya selingan aja untuk yang scene singkat-singkat."
+    },
+    {
+      "scope": "Scenes 07-11 dark palette",
+      "status": "reported_fixed",
+      "summary": "Charcoal background, paper text, brighter olive and muted red, original white logo, dark share materials and caption plates. Camera, movement, positions and audio preserved. User review pending.",
+      "evidence": "dark-revision/"
+    },
+    {
+      "scope": "Scene hierarchy, semantic elements, texture and depth",
+      "status": "requested_change",
+      "summary": "One clear hero per beat. Remove unnecessary labels and functionless panels. Use purposeful large cropped support on distinct depth planes; texture the full background. Explanatory scenes can remain restrained without becoming bare. Spoken-word highlights use accent color.",
+      "evidence": "reference-depth/findings.md",
+      "userStatements": [
+        "Gue rasa lo tuh selalu kekurangan elemen dekorasi, Bro.",
+        "Dan tolong catat ini di salah satu prinsip utama, karena dari beberapa episode sebelumnya dan episode sekarang, itu sangat banyak teks atau label yang tidak wajib yang dimasukkan."
+      ],
+      "screenshot": "../assets/source/user-hierarchy-feedback.png"
+    },
+    {
+      "scope": "Scenes 07-11 hierarchy/material revision",
+      "status": "reported_fixed",
+      "summary": "Removed central texture seam, diagram perimeter and unmotivated connectors. Removed company/illustration and redundant volume/agreement labels. Enlarged valuation result, quieted operand count, added full-frame monochrome fibers/grain and cropped brand/math depth layers. Accent olive caption highlights. Main camera and VO unchanged. User review pending.",
+      "evidence": "hierarchy-revision/"
+    },
+    {
+      "scope": "Payment arrow placement",
+      "status": "reported_fixed",
+      "summary": "User flags payment line as misplaced. Lowered arrow and moving payment marker by 60 world pixels, and separated amount block by the same offset. No camera/timing change. User review pending.",
+      "evidence": "payment-arrow-revision/"
+    },
+    {
+      "scope": "full episode implementation",
+      "status": "reported_fixed",
+      "summary": "User authorized full Studio implementation without rendering. New scenes follow revised charcoal hierarchy, semantic roles and full-frame depth. Independent preview critique passed after safe-area, contrast and teaser-timing corrections. Full user approval and audible sync remain unknown.",
+      "evidence": "full-review.md"
+    },
+    {
+      "scope": "first full preview",
+      "status": "requested_change",
+      "summary": "User rejected repeated left mascot decor and bland0-47s slide-based staging. Requested major revision using static004-006 composition and video001/003 integrated reveal, exit, focus, camera and diagram motion.",
+      "evidence": "major-revision-direction.md"
+    },
+    {
+      "scope": "major revision",
+      "status": "reported_fixed",
+      "summary": "Opening rebuilt with staged physical vector objects and focus/scale handoffs, varying moving background structures; global mascot removed; return-market and closing diagrams animated. Independent visual review passed after layout corrections. User review, motion smoothness and audible sync remain unknown.",
+      "evidence": "major-revision-review.md"
+    },
+    {
+      "scope": "Opening and IMF highlight",
+      "status": "explicit_like",
+      "summary": "User likes opening animation and IMF highlight treatment, while rejecting settled layout and requesting supplied gold, rupiah decor, actual textured paper and transitions. No final approval.",
+      "evidence": "asset-paper-parallax-review.md"
+    },
+    {
+      "scope": "voice cues, short stage and Wangsit",
+      "status": "reported_fixed",
+      "summary": "Market rows now reveal on aligned names. Blink Treasury stage removed, paper slides in/out, continuous dim cropped mascot moves with parallax to centered Wangsit. Independent visual preview check passed after targeted spacing/contrast fixes. Await user review; audible sync unknown.",
+      "evidence": "asset-paper-parallax-review.md"
+    },
+    {
+      "scope": "background music and selected transition/highlight effects",
+      "status": "reported_fixed",
+      "summary": "Added requested marimba bed at 0.2% linear gain, fifteen soft whooshes on major visual handoffs, and one IMF marker highlight sound. Narration unchanged. Awaiting user Studio review; mix has not been independently auditioned.",
+      "evidence": "audio-cues.md"
+    }
+  ]
+}

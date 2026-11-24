@@ -10,3 +10,6 @@ public/episodes/
 public/audio
 
 temp
+
+episodes/*/analysis/**/*.png
+episodes/*/analysis/**/*.jpg

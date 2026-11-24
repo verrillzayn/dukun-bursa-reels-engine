@@ -1,0 +1,61 @@
+{
+  "stage": "full-preview-asset-paper-parallax-revision",
+  "notes": [
+    "Episode 5 initialized from temp/materi-temp. Three original inputs copied with original filenames and bound in inputs.json. Narration: 127.24 seconds, untrimmed at 1x, 3818 frames at 30 fps; overrides outline target of 120 seconds. Scope authorized: initialization only. Latest three production-memory records read. Carry forward episode 4 camera movement feedback only; develop more creative elements and element choreography fitting Dukun Bursa. Next: material analysis and factual-source verification before asset planning. No implementation or render approval.",
+    "Material analysis and asset plan ready for chat review: analysis/material-analysis.md, analysis/source-audit.md, assets/asset-plan.md. Authentic IMF PDF and page-1 derivative acquired and visually checked; provenance hashes in assets/provenance.json. Market claims audited; gold -2.81% needs observation-time/feed context, primary IDX and some source visuals manual_required. Cached ASR matched to 238 transcript words; structural validation passed, 138 flags, perceptual sync unverified. Proposed visual: one bid reprices 100-share-unit ownership field; only traded unit and payment transfer. Surface choice asked in chat, pending. Next: resolve evidence/context and review visual direction before detailed storyboard. No implementation/export approval; no composition code authored.",
+    "17-scene storyboard authored in storyboard.md over full 127.24-second narration. User research accepted as editorial basis per clarification; original 25-page PDF not required for display or production. Market figures shown as editorial typography, only IMF evidence insert required; no mandatory new user assets. Palette dark/paper/dark remains proposal pending review. Representative scene proposed: 07-11, bid/revaluation/transaction with adjacent handoffs. ASR timing remains provisional. Await storyboard review and explicit sample implementation instruction. No implementation or export authorized.",
+    "Scenes 07-11 implemented as GlobalSelloffSample in implementation/ValuationSample.tsx. Original audio unchanged at 1x; sample occupies original 47.54-82.92s span. Studio http://localhost:3000/GlobalSelloffSample. TypeScript, targeted lint and portability passed. Independent visual critic passed after final framing correction. Audio playback verification blocked by browser-agent 204/media read error despite valid source and HTTP range response. See analysis/sample-review.md. Await user review. No full episode continuation or export approval.",
+    "User explicitly likes camera movement; preserved all camera/motion/timing. Revised scenes 07-11 to dark charcoal with paper text, readable olive/red, dark stock units and white supplied logo. Long explanation scenes dominant dark; light only short interludes. Storyboard direction updated. TypeScript/lint pass and four representative dark frames captured/checked. Feedback saved in analysis/production-memory.json. Await palette review. Audio verification limitation remains; no export.",
+    "Revised scenes07-11 after user screenshot/reference feedback: eliminated texture seam/central panel and meaningless enclosure/connectors; removed redundant labels, established dominant valuation result, full-frame monochrome fiber/grain, purposeful cropped mascot/math depth layers, olive caption highlights. Camera keys and original VO unchanged. Supplied video studied in analysis/reference-depth; main principle recorded in production creative-direction reference and AGENTS pointer. TypeScript/lint/portability pass; independent frame critic passed after spacing correction. Audio verification limitation persists. Await user review; no export or full-episode continuation approval.",
+    "Full 17-beat Studio review implemented as GlobalSelloffReview. Scenes07-11 preserve revised camera and payment arrow. Opening editorial market data, unchanged VO, real IMF excerpt, qualified cash question, Wangsit and part2 teaser. Independent preview critic passed 8.5 after hierarchy/contrast/semantic/timing corrections. TypeScript, episode lint, portability, camera and arithmetic asserts passed. Studio captures only; no export. Automated audio playback still reports FFmpegDemuxer read error, so listening and precise perceptual sync remain unverified. No required new assets or placeholders. See analysis/full-review.md.",
+    "User rejected first full preview as templated, static and uncreative. Rebuilt0-47.54s in OpeningRevision.tsx using explicit static004-006 and video001/003 study. Removed global decorative mascot, added object-specific reveal/action/exit, focus/scale handoffs, moving chapter-specific geometry, progressive transaction relation, updated closing market and diagram motion. Preserved valuation sample and original narration. Checks and independent visual critique pass after targeted corrections. Await user review; no export. See analysis/major-revision-review.md. Smoothness and audible sync not independently verified.",
+    "Supplied gold normalized/reused across shots; duplicate hook stock foreground replaced with user rupiah. Liked hook motion retained, settled placement cleaned. Return assets reveal at actual aligned words83.52/84.66/85.10. Blink Treasury stage removed. Textured IMF paper slides dark-to-light and light-to-dark, marker retained. Continuous dim half-mascot to centered Wangsit parallax, centered title, old leaked mascot removed. Focused checks and independent visual review passed after gold/contrast polish. No export; audible sync remains unverified. See analysis/asset-paper-parallax-review.md.",
+    "User requested sound4stock marimba background at about 0.2% volume plus appropriate transition/element effects. Added full-length track at 0.002 linear gain with one-second fades, fifteen low soft whooshes at major visual handoffs, and one highlighter sound synced to the IMF marker. Narration unchanged at 1x. Cue sheet: analysis/audio-cues.md. Await Studio review; audible balance not independently verified; no render/export."
+  ],
+  "approvals": [
+    {
+      "scope": "Implement Studio sample scenes 07-11 only",
+      "userWording": "Oke, coba generate dulu adegan 07 sampai 11. gunakan skills skills yang relevan ya bro seperti cinematic camera, ataupun motion graphics dan ponytail",
+      "date": "2026-11-22",
+      "excludes": [
+        "full episode implementation",
+        "render/export"
+      ]
+    },
+    {
+      "scope": "Scenes 07-11 camera movement only",
+      "userWording": "Bro, animasi camera movement-nya gue udah suka!",
+      "excludes": [
+        "palette",
+        "full episode",
+        "export"
+      ]
+    },
+    {
+      "scope": "Implement full episode in Studio for review, no render/export",
+      "date": "2026-11-22",
+      "userWording": "Bro, gue pengen lo generate full untuk episode 5. Lo baca dulu sesi kita sebelumnya, di mana gue ada beberapa revisi untuk preview scene. Dan lo implementasi sekarang untuk full scene-nya.",
+      "constraints": [
+        "Jangan dulu dirender.",
+        "Check semantic elements, ambiguous positioning, depth and background; use existing assets and report missing assets."
+      ]
+    },
+    {
+      "scope": "Opening animation only, settled composition still needs revision",
+      "userWording": "Tuh, animasinya gue udah suka. Cuman setelah animasi itu, jadi berantakan gitu, bro, posisi elemen maupun teksnya.",
+      "excludes": [
+        "settled layout",
+        "full episode approval",
+        "export"
+      ]
+    },
+    {
+      "scope": "IMF article highlight treatment only",
+      "userWording": "Gue udah suka article highlighting-nya, tapi gue pengen itu jadi article dengan elemen paper-nya juga ada, Bro.",
+      "excludes": [
+        "paper implementation approval",
+        "export"
+      ]
+    }
+  ]
+}

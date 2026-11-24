@@ -1,0 +1,53 @@
+[
+  {
+    "path": "assets/source/imf-gmm-2026-11-20.pdf",
+    "sha256": "24a012a14b96cd9062ed4647920057197b0978dd10631112cf6cbb8e6df70cc0",
+    "classification": "authentic evidence",
+    "sourceUrl": "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/archive/GMM%20November%2020,%202026.pdf",
+    "acquiredOn": "2026-11-22"
+  },
+  {
+    "path": "assets/derived/imf-gmm-page-1.png",
+    "sha256": "e7fb62bffdeb15012329357792e2566177f910fddb969549f708a62df371b441",
+    "classification": "derived evidence",
+    "sourceUrl": "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/archive/GMM%20November%2020,%202026.pdf",
+    "acquiredOn": "2026-11-22"
+  },
+  {
+    "path": "assets/source/gold-3.svg",
+    "classification": "user-supplied conceptual illustration",
+    "localSource": "temp/assets/gold-3.svg",
+    "sha256": "3763717eb6c7091aaa0050211727ab443997f4f9fef4fef1c442cdb12ff526f5",
+    "acquiredOn": "2026-11-22"
+  },
+  {
+    "path": "assets/derived/gold-3-fit.svg",
+    "classification": "derived conceptual illustration",
+    "localSource": "assets/source/gold-3.svg",
+    "sha256": "1ef684e9f75ea7a352829581f4f18f907320d250e5312cc9f81008fa97696360",
+    "acquiredOn": "2026-11-22",
+    "derivation": "Only root width/height/viewBox changed. Visible gold bounds normalized to2450 520 1370 1080. Original artwork paths unchanged; source preserved."
+  },
+  {
+    "path": "assets/source/currency/Rupiah_10000.png",
+    "classification": "user-supplied conceptual illustration",
+    "localSource": "episodes/003-kasta-uang-likuiditas/assets/source/8_Ilustrasi_Uang_Rupiah_PNG/Rupiah_10000.png",
+    "sha256": "34d54c5e1bd7fc5fb1d1009c3020dfcba16809340fb1b86fabc002f79b64de17",
+    "acquiredOn": "2026-11-22",
+    "notes": "Supplied illustration and watermark preserved. Background decoration only, no global-cash magnitude claim."
+  },
+  {
+    "path": "assets/source/textures/Paper001_1K-JPG_Color.jpg",
+    "classification": "paper texture",
+    "localSource": "episodes/004-bi-rate-6-persen/assets/source/textures/Paper001_1K-JPG_Color.jpg",
+    "sha256": "e8db6f5b91f7882f4711ab5b2dc5c2e91f822d4f80a7d0081991532cf5cd9b9a",
+    "acquiredOn": "2026-11-22"
+  },
+  {
+    "path": "assets/source/textures/Paper003_1K-JPG_Color.jpg",
+    "classification": "paper texture",
+    "localSource": "episodes/004-bi-rate-6-persen/assets/source/textures/Paper003_1K-JPG_Color.jpg",
+    "sha256": "78a89e7a1f0da87ec00bfcd846d9cb9cb84af2180518186d25e9988015b77f9a",
+    "acquiredOn": "2026-11-22"
+  }
+]

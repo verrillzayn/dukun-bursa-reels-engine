@@ -1,0 +1,62 @@
+{
+  "id": "GlobalSelloffReview",
+  "results": [
+    {
+      "frame": 1120,
+      "missingImages": []
+    },
+    {
+      "frame": 1340,
+      "missingImages": []
+    },
+    {
+      "frame": 2770,
+      "missingImages": []
+    },
+    {
+      "frame": 2810,
+      "missingImages": []
+    },
+    {
+      "frame": 2880,
+      "missingImages": []
+    },
+    {
+      "frame": 3330,
+      "missingImages": []
+    },
+    {
+      "frame": 3380,
+      "missingImages": []
+    },
+    {
+      "frame": 3595,
+      "missingImages": []
+    },
+    {
+      "frame": 3640,
+      "missingImages": []
+    },
+    {
+      "frame": 3700,
+      "missingImages": []
+    },
+    {
+      "frame": 3735,
+      "missingImages": []
+    },
+    {
+      "frame": 3770,
+      "missingImages": []
+    },
+    {
+      "frame": 3790,
+      "missingImages": []
+    },
+    {
+      "frame": 3817,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

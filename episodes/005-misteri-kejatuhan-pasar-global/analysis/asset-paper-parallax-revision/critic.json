@@ -1,0 +1,22 @@
+{
+  "critic": "independent",
+  "verdict": "pass",
+  "scope": "Studio preview only",
+  "referenceId": "asset-paper-parallax-revision",
+  "scores": {
+    "research_fidelity": 9,
+    "reference_fidelity": 8,
+    "concept_specificity": 9,
+    "product_authenticity": 9,
+    "mobile_readability": 8,
+    "composition": 8,
+    "motion_causality": 9,
+    "material_restraint": 9
+  },
+  "hardFailures": [],
+  "notes": [
+    "Visible paper/marker layering, moving theme handoff and continuous centered-mascot parallax passed.",
+    "Gold-label overlap and logo contrast polish identified; corrected and recaptured in650 and2945 after review.",
+    "No MP4/export and no audible playback certification."
+  ]
+}

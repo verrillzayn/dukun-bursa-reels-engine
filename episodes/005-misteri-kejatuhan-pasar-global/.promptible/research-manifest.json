@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "status": "RESEARCH_READY",
+  "createdAt": "2026-11-22T10:12:34.399Z",
+  "cacheKey": "559f302664cc98a36e5863cd62e0bcd5d0434a1ef24ad111fbd8bb8d3a2bddfa",
+  "researchMode": "abstract",
+  "visualMode": "abstract",
+  "product": "Market capitalization and transaction value",
+  "referenceId": "tsenta-one-click-wall",
+  "brief": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\005-misteri-kejatuhan-pasar-global\\.promptible\\research-brief.md",
+  "briefSha": "9cadfa9e49e42ec6f002b5232aa3f58a3fac689b8fb7fde97cd33738ac687283",
+  "sources": [],
+  "logos": [],
+  "surfaces": []
+}

@@ -1,0 +1,23 @@
+{
+  "critic": "independent",
+  "referenceId": "major-revision-direction",
+  "verdict": "pass",
+  "scope": "Studio preview, no export approval",
+  "scores": {
+    "research_fidelity": 9,
+    "reference_fidelity": 8,
+    "concept_specificity": 9,
+    "product_authenticity": 9,
+    "mobile_readability": 9,
+    "composition": 8,
+    "motion_causality": 8,
+    "material_restraint": 9
+  },
+  "hardFailures": [],
+  "notes": [
+    "Inspected actual static reference004-006. Adopted foreground/midground/rear separation and tactile illustration; vector material is an interpretation of photographic references.",
+    "Nasdaq safe margin and IHSG object overlap corrected and rechecked.",
+    "Persistent decorative mascot removed outside preserved valuation chapter. Identity and Wangsit appearances serve explicit beats.",
+    "Stills establish composition; source supports motion intent. Playback smoothness and audible sync are not independently established."
+  ]
+}

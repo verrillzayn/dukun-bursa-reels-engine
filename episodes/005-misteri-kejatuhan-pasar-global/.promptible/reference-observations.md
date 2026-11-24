@@ -1,0 +1,15 @@
+## Composition
+Inspected the bundled tsenta-one-click-wall contact sheet and a frame extracted at 1.8 seconds from its actual MP4. It begins close enough to read a single action and reveals a field of related results. The system has spatial continuity and neutral material shadows. Our ownership field is an abstract diagram, not an invented product screen. Prior episode 4 frames 60 and 135 were also inspected alongside their actual camera source; their approval is limited to camera movement.
+## Camera
+The approved contact sheet shows a strong close-detail to large-system scale difference. It does not prove exact keyframes. We adopt hold, travel, hold, with the buyer's bid changing during a hold and field repricing after that action. Episode 4 source separates camera destinations and holds; reuse this grammar, not its object choices. There are no three fully approved project renders to claim as an aesthetic baseline.
+## Identity
+Dukun Bursa supplied logo stays intact. User-requested dark charcoal, paper text, restrained olive and Georgia/Arial carry the existing identity. Supporting diagram lines and neutral contact shadows establish depth. No product marks from the reference are needed.
+## Research match
+One changed price affects the valuation of the entire unchanged share count. The scale reveal fits this relationship. A later transfer moves one of 100 million-share units and its Rp900 million payment. Calculations follow supplied material. The research gate's 2-15 second limit means its duration field documents a representative 12-second mechanism, not permission to shorten the full 35.4-second narration span or export it.
+## Anti-pattern
+No floating card grid, ticket, order-book recreation, arbitrary counting, disappearing stock units or cash destruction. Physical transfer and price repricing are different actions. This preflight authorizes code only. User requested a Studio sample; candidate MP4/export and MP4 delivery gates are not run without explicit export approval. Independent critic will inspect Studio captures and source for this preview, without claiming MP4 delivery authorization.
+
+Additional user reference: 20.83-second supplied clip studied at 15fps with inspected contact/detail sheets. Observed large hero words, cropped figures/clock/currency at different contrasts, overlaps and quieter rear paths. Adopted scale/contrast separation, purposeful cropped brand support and full-frame material. Do not copy its statues, clock, dollar assets or unsupported financial symbolism. User explicitly allows a neutral background gradient in this revision.
+
+## User-directed major revision
+The full-preview look was rejected. Read analysis/major-revision-direction.md. Inspected static004?006 and consecutive motion sheets for local video0010?6s and video00313.7?23.7s. Adopt foreground/midground/rear scale and focus handoff from001; progressive actor/relation/state reveal from003. Do not repeat the mascot as global scenery. Preserve source qualifications, dark dominant palette and existing valuation camera.

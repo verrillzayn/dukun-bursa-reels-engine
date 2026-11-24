@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "status": "BUILD_AUTHORIZED",
+  "createdAt": "2026-11-22T10:12:34.490Z",
+  "format": "9:16",
+  "dimensions": {
+    "width": 1080,
+    "height": 1920
+  },
+  "background": "clean-dark",
+  "referenceId": "tsenta-one-click-wall",
+  "referenceVideo": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\tsenta-one-click-wall.mp4",
+  "referenceSheet": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\tsenta-one-click-wall-contact-sheet.jpg",
+  "referenceVideoSha": "c8ee2b878406f42553acd43ed3cd4fb0de49f0fc2e4450bdeaaa05168122d2d1",
+  "referenceSheetSha": "927371a077071145f840cfb44f57c4dfa51d5d175be56ce7c05c50b6c46f1672",
+  "researchManifest": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\005-misteri-kejatuhan-pasar-global\\.promptible\\research-manifest.json",
+  "researchManifestSha": "216c49a6c8580478656bb65e3a3ea4a409d08ab62da5ae1762b2871c5b947bd7",
+  "researchMode": "abstract",
+  "visualMode": "abstract",
+  "product": "Market capitalization and transaction value",
+  "claimSource": "user",
+  "beat": "User-directed hierarchy and material revision, retaining approved camera and supplied conceptual calculations",
+  "requestedDuration": 12,
+  "referenceObservations": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\005-misteri-kejatuhan-pasar-global\\.promptible\\reference-observations.md",
+  "referenceObservationsSha": "0c5ec43dd5312c4f44911e1ae807197c20aeecfd6e8b22d48d03f164f475f395",
+  "referenceInspectedAt": "2026-11-22T11:13:11.519Z"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "uniqueSvgMaterialIds": true,
+  "checkedFrames": [
+    60,
+    285,
+    530,
+    650,
+    740,
+    850,
+    1120,
+    1350,
+    1426,
+    2520
+  ],
+  "cameraKeyAssertions": "pass",
+  "note": "Studio frame seeking and live SVG material ID checks; not audible playback verification"
+}
