@@ -1,0 +1,21 @@
+{
+  "episodeId": "006-global-selloff-part-2",
+  "sequence": null,
+  "productionState": "sample-background-revised-awaiting-review",
+  "finalApproval": null,
+  "summary": "User found the leverage sample background too plain. Visible accounting-material planes and foreground depth added; result awaits user review. Sample-only feedback, no production sequence assigned.",
+  "findings": [
+    {
+      "scope": "shots 10-13 Studio sample background",
+      "status": "requested_change",
+      "summary": "User: backgroundnya mmasih polos bro. Faint grain and fine rules were insufficient in this sample.",
+      "evidence": "background-revision.md"
+    },
+    {
+      "scope": "shots 10-13 background material and depth revision",
+      "status": "reported_fixed",
+      "summary": "Layered angled accounting surface, ruled material, visible edges and foreground parallax added. Four representative frames and code checks passed. User satisfaction unknown; do not treat as a global template.",
+      "evidence": "background-revision/contact-sheet.jpg"
+    }
+  ]
+}

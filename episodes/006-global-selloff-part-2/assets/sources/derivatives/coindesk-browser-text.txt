@@ -1,0 +1,304 @@
+﻿Skip to main content
+News
+Video
+Prices
+More
+Sponsored
+Sign In
+Sign Up
+Crypto
+Stocks
+CD20
+$1,643.96
+Up 1.39 percent
+1.39%
+BTC
+$61,488.09
+Up 1.08 percent
+1.08%
+ETH
+$1,717.30
+Up 0.46 percent
+0.46%
+XRP
+$0.95
+Up 3.66 percent
+3.66%
+SOL
+$72.49
+Up 3.00 percent
+3.00%
+HYPE
+$64.34
+Up 3.66 percent
+3.66%
+TRX
+$0.31
+Up 2.01 percent
+2.01%
+Markets
+Bitcoin plunges below $59,000 as rush to cash puts new bear market lows back in play
+Bitcoin is closing in on its $57,700 summer low as Delphi Digital strategist warns the Fed could make matters worse and STS Digital sees cash as the place to hide.
+By Krisztian Sandor|Edited by Nikhilesh De
+Nov 20, 2026, 1:13 p.m. EST
+3 min read
+Share
+
+Make
+preferred on
+Enlarge image
+Bitcoin (BTC) price action on Friday (CoinDesk)
+Summary
+Show
+Bitcoin fell below $59,000, erasing its August-September rebound and coming within roughly 2% of its June-July bear market low of $57,700.
+
+Bitcoin 
+BTC
+$61,225.08
+ fell below the $59,000 mark on Friday as widespread selling picked up across crypto, stocks and gold, putting the largest crypto within striking distance of a fresh bear market low.
+
+The entire August-September rebound to $87,000 has now vanished. With bitcoin less than 2% away from a fresh 2026 low, calls that the bear market had already bottomed at $57,700 this summer are looking increasingly premature.
+
+Wall Street's artificial intelligence (AI) trade is unraveling quickly following Claude maker Anthropic's 
+ANT
+$87.66
+·
+Market Closed
+ stock market debut. The company's shares plunged more than 14%, erasing all the gains from its $83 IPO price.
+
+The semiconductor ETF (SOXX) sank 8% and the Nasdaq dropped 3.8%, both hitting their weakest levels since April.
+
+Bitcoin miners that have tied their fortunes to the AI data-center boom were hit even harder. Hut 8 
+HUT
+$51.36
+·
+Market Closed
+ tumbled nearly 15%, while Core Scientific 
+CORZ
+$12.36
+·
+Market Closed
+, CleanSpark 
+CLSK
+$5.5300
+·
+Market Closed
+ and Bitdeer (BTDR) lost more than 13%. IREN 
+IREN
+$14.64
+·
+Market Closed
+, Cipher Mining 
+CIFR
+$6.2000
+·
+Market Closed
+ and TeraWulf 
+WULF
+$10.91
+·
+Market Closed
+ fell roughly 12%-13%.
+
+The damage spread well beyond AI stocks. Gold dropped another 2% toward $3,500 an ounce, its lowest price since September 2025.
+
+Across crypto, ether 
+ETH
+$1,715.80
+ fell 7%, while XRP (XRP), solana (SOL) and BNB 
+BNB
+$559.65
+ lost 5%-6%. Hyperliquid's HYPE slid 8% and zcash (ZEC), one of the market's strongest performers in recent months, plunged 14%.
+
+The rush to sell piled pressure on leveraged traders, forcing the liquidation of roughly $1.5 billion in crypto derivatives positions over the past 24 hours, according to CoinGlass. Exchanges automatically closed positions as falling prices left traders without enough collateral to keep their bets open.
+
+Enlarge image
+Liquidations across leveraged crypto derivatives over the past 24 hours. (CoinGlass)
+Fleeing to cash
+
+The broad selloff has left investors with very few places to hide, said Maxime Seiler, co-founder and CEO of trading firm STS Digital.
+
+“This is a one-sided risk-off, with AI and tech leading it,” Seiler said. “The place to hide is cash: two-year Treasuries at around 4.7%, or Swiss francs.”
+
+The broad selloff has left investors with few places to hide, according to Maxime Seiler, co-founder and CEO of trading firm STS Digital.
+
+Seiler also sees an opportunity in gold after its recent decline, but said keeping cash on hand gives investors room to buy when prices fall further.
+
+“Cash also gives you the optionality to buy the correction instead of riding it,” he said. “As we say, it’s good to have options.”
+
+Newsletters
+Crypto Daybook Americas - The latest moves in crypto markets, in context
+Market analysis for crypto traders and investors.
+Preview
+Sign up
+By signing up, you will receive emails about CoinDesk products and you agree to our terms & conditions and privacy policy.
+Fed rate hike fears add to the pressure
+
+The market turmoil came as Federal Reserve policymakers started raising the prospect of larger interest rate hikes to combat stubborn U.S. inflation.
+
+Fed Governor Christopher Waller earlier this week floated a 50-basis-point hike, or a signal that rates could rise at a faster pace.
+
+Scott Freeman, market strategist at Delphi Digital, said the broad selloff reflects a shortage of liquidity that leaves markets exposed when investors rush to sell.
+
+"This isn’t just a crypto story or an AI story. It’s a liquidity story," Freeman said. "The margin of safety offered by liquidity is low, so when something breaks there’s no cushion, and bitcoin, the AI names and gold all get hit on the same day."
+
+He worries the Fed could end up raising rates just as the economy starts to slow.
+
+"Financial conditions are tightening right as our leading indicators for growth are rolling over, and the Fed still looks set to hike into it," Freeman said. "That’s the setup for a policy error."
+
+Read more: Fed's rate hike push may be a mistake. Here's why
+
+Delphi Digital isn't betting on a rebound yet.
+
+"We’ve been underweight equities and crypto, and nothing today changes that," Freeman said.
+
+Markets
+Bitcoin News
+Artificial Intelligence
+Market Wrap
+Related Assets
+Bitcoin
+$61,225.08
+0.57%
+Ethereum
+$1,715.80
+0.38%
+BNB
+$559.65
+0.76%
+Related Stocks
+Market Closed
+Anthropic
+$87.66
+-1.40%
+Hut 8 Corp. Common Stock
+$51.36
++11.77%
+Core Scientific, Inc. Common Stock
+$12.36
++9.09%
+Latest Crypto News
+1
+U.S. CFTC sets policies on event contract data, using crypto to check financial boxes
+1 hour ago
+2
+New York judge declines to block Kalshi from operating in the state for now
+7 hours ago
+3
+Nvidia's Jensen Huang faces Senate scrutiny despite Trump-backed return as CEO
+7 hours ago
+4
+Bitcoin rebound already losing steam as AI trade returns with a bang
+7 hours ago
+5
+Cathie Wood's ARK Invest pulls the plug on two planned crypto ETFs
+8 hours ago
+6
+Binance hackers push $247 million through transactions designed to cloud the source
+10 hours ago
+7
+Eric Trump-backed American Bitcoin secures $150 million loan against its bitcoin
+10 hours ago
+8
+Bitcoin's 5-year return is nearly zero, great narratives are fading and what's left is the Fed
+10 hours ago
+9
+Nvidia soars as Jensen Huang returns to lead company
+11 hours ago
+10
+Fidelity Investments, Strive, Etoro join OKX-ICE tokenized securities venue
+11 hours ago
+Thought Leadership
+Regulated Cold Wallets with Instant Transaction Signing
+By CoinDesk
+Oct 22, 2026
+Commissioned byHex Trust
+Read More
+More From Markets
+Bitcoin rebound already losing steam as AI trade returns with a bang
+Nvidia soars as Jensen Huang returns to lead company
+Ethereum wallets holding $72 billion ETH are under threat of a future quantum attack
+More From Bitcoin
+U.S. CFTC sets policies on event contract data, using crypto to check financial boxes
+New York judge declines to block Kalshi from operating in the state for now
+Nvidia's Jensen Huang faces Senate scrutiny despite Trump-backed return as CEO
+You have 2 articles remaining this month.
+
+Get unlimited access — create a free account.
+
+Sign up for free
+
+Already have an account? Sign in
+
+About
+About Us
+Masthead
+Careers
+Blog
+Investor Relations
+Contact
+Contact Us
+Accessibility
+Advertise
+Media Kit
+Sitemap
+System status
+Newsletters
+CoinDesk Headlines
+Crypto Daybook Americas
+State of Crypto
+Crypto for Advisors
+Crypto Long & Short
+Tokenization Weekly
+News
+Markets
+Finance
+Tech
+Policy
+Focus
+Videos
+CoinDesk Daily
+Editor's Picks
+Shorts
+Spotlight
+Podcasts
+CoinDesk Podcast Network
+Markets Outlook
+Gen C
+Cryptocurrencies
+Latest crypto prices
+Trending
+Mining Calculator
+Bitcoin (BTC)
+Ethereum (ETH)
+Hyperliquid (HYPE)
+XRP
+Solana (SOL)
+Latest US Stock Prices
+Data & Indices
+Market Data
+Index Offering
+API
+Documentation and Governance
+Events
+CoinDesk: Policy & Regulation
+Consensus Miami
+Consensus Hong Kong
+Sponsored
+Thought Leadership
+Press Releases
+Advertise with CoinDesk
+Research
+Research Hub
+Exchange Benchmark
+Ethics
+Privacy
+Terms of Use
+Cookie Settings
+Do Not Sell My Info
+Bug Bounty Program
+© 2026 CoinDesk, Inc.
+
+Disclosure & Polices: CoinDesk is an award-winning media outlet that covers the cryptocurrency industry. Its journalists abide by a strict set of editorial policies. CoinDesk has adopted a set of principles aimed at ensuring the integrity, editorial independence and freedom from bias of its publications. CoinDesk is part of Bullish (NYSE:BLSH), an institutionally focused global digital asset platform that provides market infrastructure and information services. Bullish owns and invests in digital asset businesses and digital assets and CoinDesk employees, including journalists, may receive Bullish equity-based compensation.
+
+ 

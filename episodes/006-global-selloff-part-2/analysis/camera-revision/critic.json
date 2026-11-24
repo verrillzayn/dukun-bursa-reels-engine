@@ -1,0 +1,26 @@
+{
+  "critic": "independent",
+  "referenceId": "episode-006-existing-investigative-financial-space",
+  "verdict": "pass",
+  "scores": {
+    "research_fidelity": 9,
+    "reference_fidelity": 8,
+    "concept_specificity": 9,
+    "product_authenticity": 9,
+    "mobile_readability": 9,
+    "composition": 8,
+    "motion_causality": 8,
+    "material_restraint": 9
+  },
+  "hardFailures": [],
+  "notes": [
+    "Bounded visual still review only: inspected preview/contact-sheet.jpg, larger Studio captures at 45s and 59s, and final/contact-sheet.jpg. This is not playback, MP4/export, full-episode, or speech-sync approval.",
+    "Opening 11.4–12.1s: three asset stems meet a common horizontal bus; the central debt branch points toward UTANG with clear separation. The sampled 6–8s labels do not overlap connectors.",
+    "Financing 45s and 47.3s: red up-arrow clears the heading; consequence labels clear the connector; chip and gold sit on the right branches. A short free connector stub below the header is a minor aesthetic concern, not a material overlap.",
+    "AI 18.5/20.5s captures show changed chip position and rotation. The 59s question arrow ends before Balik modal rather than crossing text. Sampled frames establish state change, not smoothness of animation.",
+    "27.5/29.4s editorial agenda is legible, avoids fabricated causal illustration, and clearly distinguishes the three topics. User preference on this replacement remains unapproved.",
+    "Final leverage 69/69.7/70.5s: Rp20 juta debt and Rp10 jt capital are entirely inside frame; the old Leverage heading is gone before SIMULASI. Shared bar geometry establishes visual continuity across sampled states.",
+    "Transition wipe samples in final/contact-sheet.jpg precede the builder's last wipe-coverage correction. Those wipe frames are excluded from this pass and need one focused check of the final correction. No final wipe smoothness claim is made.",
+    "No fabricated product surface, neon/glow, altered brand logo, or essential unreadable content observed in the inspected final still states. Original audio was not evaluated or modified. Export remains unauthorized."
+  ]
+}

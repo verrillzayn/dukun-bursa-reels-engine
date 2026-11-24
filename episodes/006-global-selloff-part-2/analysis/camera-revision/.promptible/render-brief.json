@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "status": "BUILD_AUTHORIZED",
+  "createdAt": "2026-11-24T04:05:11.271Z",
+  "format": "9:16",
+  "dimensions": {
+    "width": 1080,
+    "height": 1920
+  },
+  "background": "dark-grid",
+  "referenceId": "openmontage-claude-pipeline",
+  "referenceVideo": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline.mp4",
+  "referenceSheet": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline-contact-sheet.jpg",
+  "referenceVideoSha": "3af51afa723465e1a074cacdb6a1a21fcce8d35d769d0d70ddb5e4d102f60a3b",
+  "referenceSheetSha": "6f74e579e0f64c134b546e28c92bcbad9c3c68fa6094055dc4b50fa700a5d7de",
+  "researchManifest": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\006-global-selloff-part-2\\analysis\\camera-revision\\.promptible\\research-manifest.json",
+  "researchManifestSha": "3d90a460d018592c2961b3bce2c2f08bd67ca35d2d35e354009c2b14d056b30b",
+  "researchMode": "abstract",
+  "visualMode": "abstract",
+  "product": "Dukun Bursa conceptual transitions",
+  "claimSource": "user",
+  "beat": "Funding blocks travel into the leverage accounting example with readable holds",
+  "requestedDuration": 8,
+  "referenceObservations": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\006-global-selloff-part-2\\analysis\\camera-revision\\.promptible\\reference-observations.md",
+  "referenceObservationsSha": "9bc4807024e29116438a0fca2bdb16fc7a03337e8674041ea90877acc5c4fda1",
+  "referenceInspectedAt": "2026-11-24T04:05:40.405Z"
+}

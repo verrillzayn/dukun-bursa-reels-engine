@@ -1,0 +1,44 @@
+{
+  "stage": "connector-camera-revision-review",
+  "notes": [
+    "Repaired opening topology, removed title decoration, animated chip, replaced 27s imagery with editorial agenda, rerouted financing/AI connectors, connected funding into leverage camera world and added chapter wipes.",
+    "Targeted code checks and Studio frames pass; independent still critic passed. See analysis/camera-revision/review.md. User visual review and full perceptual playback pending. No export."
+  ],
+  "approvals": [
+    {
+      "date": "2026-11-24",
+      "scope": "Studio sample of storyboard shots 10-13, leverage through margin call",
+      "userWording": "gas bro",
+      "context": "Reply to proposed sample implementation; not full-episode or export authorization"
+    },
+    {
+      "date": "2026-11-24",
+      "scope": "Full episode Studio implementation after scene 10 sample",
+      "userWording": "Bro, gue mau lanjutin episode 6. Di sesi sebelumnya, kita udah bikin preview dari adegan scene 10 Gue pengen lo lanjut generate keseluruhan video.",
+      "context": "Continuation authorization. No explicit export request or final visual approval."
+    },
+    {
+      "date": "2026-11-24",
+      "scope": "Implement discussed main dark background direction based on episode 3, with quieter decoration",
+      "userWording": "Coba implementasikan, Bro.",
+      "context": "Background revision authorization only, not final result approval or export."
+    }
+  ],
+  "feedback": [
+    {
+      "date": "2026-11-24",
+      "scope": "Opening 00:00?00:13 elements/motion; background explicitly deferred",
+      "userWording": "Gue gak terlalu suka style dari motion elemennya, khususnya untuk scene pertama dan kedua. 00:00 - 00:13 Coba lo lihat episode sebelumnya. Di situ juga ada scene yang mirip, yaitu yang menggambarkan saham jatuh, Bitcoin jatuh, dan emas jatuh, dan di situ gue pakai elemen-elemen custom, kok. Dan soal background juga, gue masih sangat gak suka stylenya. Mungkin kita satu-satu deh. Coba lo benerin yang scene 1 dan 2 dulu soal elemen, dan untuk background, kita tunda dulu Habis lo benerin scene 1 dan 2"
+    },
+    {
+      "date": "2026-11-24",
+      "scope": "Supplied assets, connector/highlight alignment, red arrows, illustration labels and 1:40 animation",
+      "summary": "User requests this revision and states supplied Icons8 assets are covered by their premium license. Ask before acquiring any additional required illustration."
+    },
+    {
+      "date": "2026-11-24",
+      "scope": "Remaining connector errors, title purpose, static chip, 27s dislike, financing/AI overlaps and missing transitions",
+      "summary": "User requested cinematic-camera for selected transitions and effects for others. No final result or export approval."
+    }
+  ]
+}

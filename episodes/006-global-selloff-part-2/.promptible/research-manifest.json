@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "status": "RESEARCH_READY",
+  "createdAt": "2026-11-24T02:12:53.501Z",
+  "cacheKey": "c52bdf176744795b5f4fc20b82e64f7c10d9b7fe48302c7dc0ac1e908b2080fa",
+  "researchMode": "authentic",
+  "visualMode": "editorial",
+  "product": "Global selloff education",
+  "referenceId": "openmontage-claude-pipeline",
+  "brief": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\006-global-selloff-part-2\\.promptible\\full-research-brief.md",
+  "briefSha": "02da3a214e2e62524b1586887629558d8795fc2401344c1366535d7550ea1c0e",
+  "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+    "https://live.euronext.com/en/financial-news/tech-leads-global-stocks-rout-treasury-yields-fall"
+  ],
+  "logos": [
+    {
+      "kind": "logo",
+      "path": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\006-global-selloff-part-2\\assets\\brand-logo.png",
+      "sha256": "fc9e72d1ddf68295be80aa676d3c511365322a5c91f82be2dd4cfbf9c995060b",
+      "bytes": 12038
+    }
+  ],
+  "surfaces": [
+    {
+      "kind": "surface",
+      "path": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\006-global-selloff-part-2\\assets\\sources\\derivatives\\fed-policy-page.png",
+      "sha256": "21274881cbab059bcf53c5737f6c1294039f2187f3c7df06e8f0e30db1859ab3",
+      "bytes": 378482
+    }
+  ]
+}

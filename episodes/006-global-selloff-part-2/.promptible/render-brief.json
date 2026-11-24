@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "status": "BUILD_AUTHORIZED",
+  "createdAt": "2026-11-24T02:13:01.343Z",
+  "format": "9:16",
+  "dimensions": {
+    "width": 1080,
+    "height": 1920
+  },
+  "background": "clean-dark",
+  "referenceId": "openmontage-claude-pipeline",
+  "referenceVideo": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline.mp4",
+  "referenceSheet": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline-contact-sheet.jpg",
+  "referenceVideoSha": "3af51afa723465e1a074cacdb6a1a21fcce8d35d769d0d70ddb5e4d102f60a3b",
+  "referenceSheetSha": "6f74e579e0f64c134b546e28c92bcbad9c3c68fa6094055dc4b50fa700a5d7de",
+  "researchManifest": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\006-global-selloff-part-2\\.promptible\\research-manifest.json",
+  "researchManifestSha": "5b45042103bfd17ee20429cf79084c2192acbd3a0346280280931526c4481e9b",
+  "researchMode": "authentic",
+  "visualMode": "editorial",
+  "product": "Global selloff education",
+  "claimSource": "user narration and acquired sources",
+  "beat": "Connected evidence and concept worlds continue the leverage sample through the full episode; fifteen-second mechanism preflight",
+  "requestedDuration": 15,
+  "referenceObservations": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\006-global-selloff-part-2\\.promptible\\reference-observations.md",
+  "referenceObservationsSha": "7363e045a47076e04936e2bf7645bb26a52559f2929f279eed7f944231e17c01",
+  "referenceInspectedAt": "2026-11-24T02:37:18.800Z"
+}

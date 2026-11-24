@@ -1,0 +1,63 @@
+{
+  "episodeId": "006-global-selloff-part-2",
+  "sequence": 6,
+  "productionState": "connector-camera-revision-review",
+  "finalApproval": null,
+  "summary": "Remaining connector/overlap issues revised, chip animated, 27s replaced by topic agenda. Funding now continues into accounting with shared camera; chapter wipes added. Technical/still checks pass, user review pending.",
+  "findings": [
+    {
+      "scope": "sample material depth",
+      "status": "requested_change",
+      "summary": "User found the sample background plain. Layered ruled material, physical edges and near/far separation added; carried into the full continuation. This is not a final aesthetic approval.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/analysis/background-revision.md"
+    },
+    {
+      "scope": "full episode implementation",
+      "status": "documented_approval",
+      "summary": "User asks to continue episode 6 and generate the whole video after scene 10 preview. Authorizes full implementation; no explicit export request.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/production.json"
+    },
+    {
+      "scope": "full Studio preview",
+      "status": "reported_fixed",
+      "summary": "Full narration implemented with acquired evidence and reused leverage sample. Framing/readability corrections verified in targeted Studio stills; final user satisfaction unknown.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/analysis/full-review.md"
+    },
+    {
+      "scope": "opening scenes 1?2 elements and whole background style",
+      "status": "requested_change",
+      "summary": "User dislikes motion element style, points to episode 5 custom shares/gold/Bitcoin, and strongly dislikes background. Requests opening elements first and defers background. Do not treat the accounting material as a liked/global style.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/production.json"
+    },
+    {
+      "scope": "opening element revision",
+      "status": "reported_fixed",
+      "summary": "Prior episode artwork copied locally and adapted to episode 6 narration with weighted falls and regrouping toward debt. Background unchanged by user direction. Satisfaction unknown.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/analysis/opening-elements-revision.md"
+    },
+    {
+      "scope": "main dark background direction, excluding special scenes and transitions",
+      "status": "requested_change",
+      "summary": "User likes episode 3 dark background color and some supporting elements. Grid is optional. Episode 3 decoration feels too busy and weakens the main content focus. Discuss a quieter version of that background; do not interpret this as approval of all episode 3 elements or a request to copy its full decoration.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/analysis/background-direction.md"
+    },
+    {
+      "scope": "main dark background revision",
+      "status": "reported_fixed",
+      "summary": "Implemented the requested episode 3 dark color direction with fine grain and faint grid. Removed tilted accounting surfaces, foreground edges and duplicate texture; preserved content and light insert. Targeted checks pass; subjective approval unknown.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/analysis/background-direction.md"
+    },
+    {
+      "scope": "asset/alignment revision and 1:40 motion",
+      "status": "reported_fixed",
+      "summary": "Implemented user-requested supplied assets, recreated 27s map, connector and marker fixes, stronger decline red, removed illustration labels, and gold-to-cash handoff. Technical/selected Studio checks pass. User satisfaction unknown.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/analysis/asset-alignment-revision.md"
+    },
+    {
+      "scope": "connectors and cinematic transitions",
+      "status": "reported_fixed",
+      "summary": "User rejected prior connector/map result and requested selective cinematic-camera. Topology, layout, chip and transitions revised. Independent still review passes; full playback and user satisfaction unverified. Preserve user edits to notes and positions.",
+      "evidence": "../../../episodes/006-global-selloff-part-2/analysis/camera-revision/review.md"
+    }
+  ]
+}

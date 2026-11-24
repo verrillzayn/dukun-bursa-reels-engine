@@ -1,0 +1,26 @@
+{
+  "id": "GlobalSelloffPart2Review",
+  "results": [
+    {
+      "frame": 160,
+      "missingImages": []
+    },
+    {
+      "frame": 375,
+      "missingImages": []
+    },
+    {
+      "frame": 1035,
+      "missingImages": []
+    },
+    {
+      "frame": 2280,
+      "missingImages": []
+    },
+    {
+      "frame": 2730,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

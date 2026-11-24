@@ -1,0 +1,105 @@
+[
+  {
+    "file": "assets/sources/originals/reuters-euronext.html",
+    "url": "https://live.euronext.com/en/financial-news/tech-leads-global-stocks-rout-treasury-yields-fall",
+    "retrievedAt": "2026-11-24T01:30:26.757467+00:00",
+    "usage": "Editorial evidence archive; no stock-photo reuse license inferred.",
+    "httpStatus": 200,
+    "finalUrl": "https://live.euronext.com/en/financial-news/tech-leads-global-stocks-rout-treasury-yields-fall",
+    "contentType": "text/html; charset=UTF-8",
+    "status": "acquired_content_reviewed",
+    "bytes": 239194,
+    "sha256": "cd1b273284a98ef1fa60fd66fd3d69a35bc6f31003fb26a450ce71c9f8b18f84"
+  },
+  {
+    "file": "assets/sources/originals/fed-minutes.html",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+    "retrievedAt": "2026-11-24T01:30:26.759316+00:00",
+    "usage": "Editorial evidence archive; no stock-photo reuse license inferred.",
+    "httpStatus": 200,
+    "finalUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+    "contentType": "text/html",
+    "status": "acquired_content_reviewed",
+    "bytes": 122840,
+    "sha256": "88e38377df7e78aa9444e5f39f369530810a8500f2477de4c9c1f2b53df32430"
+  },
+  {
+    "file": "assets/sources/originals/fed-minutes.pdf",
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261028.pdf",
+    "retrievedAt": "2026-11-24T01:30:26.759316+00:00",
+    "usage": "Editorial evidence archive; no stock-photo reuse license inferred.",
+    "httpStatus": 200,
+    "finalUrl": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261028.pdf",
+    "contentType": "application/pdf",
+    "status": "acquired_content_reviewed",
+    "bytes": 450936,
+    "sha256": "5ff3c6abd23cc375ccf8e50c0f8d72e343a65fd4a8cc1e752db2700ceda3bc57"
+  },
+  {
+    "file": "assets/sources/derivatives/coindesk-browser-text.txt",
+    "url": "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play",
+    "retrievedAt": "2026-11-24T01:30:26.760323+00:00",
+    "usage": "Editorial evidence archive; no stock-photo reuse license inferred.",
+    "status": "acquired_browser_text_reviewed",
+    "directDownloadError": "HTTP Error 429: Too Many Requests",
+    "method": "agent-browser get text body; rendered text derivative",
+    "sha256": "35d8c7a9538811c3657ccaeae62f13768b7ad2c073b40be6eafcbd14be534263"
+  },
+  {
+    "file": "assets/sources/originals/wgc-gold-liquidity.html",
+    "url": "https://www.gold.org/goldhub/research/gold-prices-swing-as-markets-sell-off",
+    "retrievedAt": "2026-11-24T01:30:26.760323+00:00",
+    "usage": "Editorial evidence archive; no stock-photo reuse license inferred.",
+    "httpStatus": 200,
+    "finalUrl": "https://www.gold.org/goldhub/research/gold-prices-swing-as-markets-sell-off",
+    "contentType": "text/html; charset=UTF-8",
+    "status": "acquired_content_reviewed",
+    "bytes": 84532,
+    "sha256": "686ae612ce7ac9756134cc650935a5666b929a7138f4da4769e3cf69ba22614b"
+  },
+  {
+    "file": "assets/sources/derivatives/imf-browser-text.txt",
+    "url": "https://www.imf.org/en/blogs/articles/2026/10/12/global-financial-markets-face-rising-risks-from-ai-bond-yields-and-cyberattacks",
+    "retrievedAt": "2026-11-24T01:30:26.760323+00:00",
+    "usage": "Editorial evidence archive; no stock-photo reuse license inferred.",
+    "status": "acquired_browser_text_reviewed",
+    "directDownloadError": "HTTP Error 403: Forbidden",
+    "method": "agent-browser get text body; rendered text derivative",
+    "sha256": "a94f156822ea7cbbbd991e0a716f5636dfba0cd7a872282e12ae0e099ac1895c"
+  },
+  {
+    "file": "assets/sources/derivatives/fed-policy-page.png",
+    "sourceFile": "assets/sources/originals/fed-minutes.pdf",
+    "method": "Poppler pdftoppm physical page11, printed page10; PNG scaled to1800px; no source content altered",
+    "usage": "Authentic Fed outlook evidence; editorial excerpt and marker authored separately in composition",
+    "sha256": "21274881cbab059bcf53c5737f6c1294039f2187f3c7df06e8f0e30db1859ab3"
+  },
+  {
+    "file": "assets/derived/gold-3-fit.svg",
+    "classification": "user-supplied conceptual illustration reused by user direction",
+    "sourceFile": "episodes/005-misteri-kejatuhan-pasar-global/assets/derived/gold-3-fit.svg",
+    "method": "Unmodified regular copy of prior episode fitted user-supplied SVG",
+    "sha256": "1ef684e9f75ea7a352829581f4f18f907320d250e5312cc9f81008fa97696360"
+  },
+  {
+    "files": [
+      "assets/sources/elements/icons8-ai-chip-1500.png",
+      "assets/sources/elements/icons8-data-center.svg",
+      "assets/sources/elements/the-fed.png",
+      "assets/sources/elements/icons8-debt-750.png"
+    ],
+    "source": "User supplied Icons8 assets",
+    "license": "User states premium account license covers these assets, 2026-11-24",
+    "classification": "conceptual illustration"
+  },
+  {
+    "files": [
+      "assets/derived/rupiah/Rupiah_20000.png",
+      "assets/derived/rupiah/Rupiah_50000.png",
+      "assets/derived/rupiah/Rupiah_100000.png"
+    ],
+    "source": "Regular copies of user supplied episode 3 currency artwork",
+    "classification": "conceptual illustration",
+    "sourceDirectory": "episodes/003-kasta-uang-likuiditas/assets/source/8_Ilustrasi_Uang_Rupiah_PNG"
+  }
+]

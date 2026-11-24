@@ -1,0 +1,317 @@
+[
+  {
+    "text": " Bayangin",
+    "startMs": 69440,
+    "endMs": 70000,
+    "timestampMs": null,
+    "confidence": 0.834497849146525
+  },
+  {
+    "text": " modal",
+    "startMs": 70620,
+    "endMs": 70940,
+    "timestampMs": null,
+    "confidence": 0.7140988111495972
+  },
+  {
+    "text": " sepuluh",
+    "startMs": 70940,
+    "endMs": 71240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " juta,",
+    "startMs": 71240,
+    "endMs": 71780,
+    "timestampMs": null,
+    "confidence": 0.892632931470871
+  },
+  {
+    "text": " pinjam",
+    "startMs": 72220,
+    "endMs": 72580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dua",
+    "startMs": 72580,
+    "endMs": 72760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puluh",
+    "startMs": 72760,
+    "endMs": 73060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " juta.",
+    "startMs": 73060,
+    "endMs": 73500,
+    "timestampMs": null,
+    "confidence": 0.9962283074855804
+  },
+  {
+    "text": " Total",
+    "startMs": 73940,
+    "endMs": 74240,
+    "timestampMs": null,
+    "confidence": 0.740864634513855
+  },
+  {
+    "text": " investasi",
+    "startMs": 74240,
+    "endMs": 75200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiga",
+    "startMs": 75200,
+    "endMs": 75627,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puluh",
+    "startMs": 75627,
+    "endMs": 76160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " juta.",
+    "startMs": 76160,
+    "endMs": 76640,
+    "timestampMs": null,
+    "confidence": 0.9943079948425293
+  },
+  {
+    "text": " Aset",
+    "startMs": 77220,
+    "endMs": 77460,
+    "timestampMs": null,
+    "confidence": 0.6602469235658646
+  },
+  {
+    "text": " turun",
+    "startMs": 77460,
+    "endMs": 77760,
+    "timestampMs": null,
+    "confidence": 0.8498294353485107
+  },
+  {
+    "text": " sepuluh",
+    "startMs": 77760,
+    "endMs": 78000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " persen?",
+    "startMs": 78000,
+    "endMs": 78380,
+    "timestampMs": null,
+    "confidence": 0.7184382379055023
+  },
+  {
+    "text": " Nilainya",
+    "startMs": 78980,
+    "endMs": 79400,
+    "timestampMs": null,
+    "confidence": 0.8403834849596024
+  },
+  {
+    "text": " tinggal",
+    "startMs": 79400,
+    "endMs": 79700,
+    "timestampMs": null,
+    "confidence": 0.9486578404903412
+  },
+  {
+    "text": " dua",
+    "startMs": 79700,
+    "endMs": 79825,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puluh",
+    "startMs": 79825,
+    "endMs": 80032,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tujuh",
+    "startMs": 80032,
+    "endMs": 80240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " juta.",
+    "startMs": 80240,
+    "endMs": 81020,
+    "timestampMs": null,
+    "confidence": 0.989690512418747
+  },
+  {
+    "text": " Setelah",
+    "startMs": 81020,
+    "endMs": 81860,
+    "timestampMs": null,
+    "confidence": 0.769916445016861
+  },
+  {
+    "text": " utang,",
+    "startMs": 81860,
+    "endMs": 82260,
+    "timestampMs": null,
+    "confidence": 0.9588691890239716
+  },
+  {
+    "text": " modal",
+    "startMs": 82680,
+    "endMs": 82880,
+    "timestampMs": null,
+    "confidence": 0.3211272358894348
+  },
+  {
+    "text": " lo",
+    "startMs": 82880,
+    "endMs": 83200,
+    "timestampMs": null,
+    "confidence": 0.837181568145752
+  },
+  {
+    "text": " tinggal",
+    "startMs": 83200,
+    "endMs": 83660,
+    "timestampMs": null,
+    "confidence": 0.9568029046058655
+  },
+  {
+    "text": " tujuh",
+    "startMs": 83660,
+    "endMs": 84020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " juta.",
+    "startMs": 84020,
+    "endMs": 84640,
+    "timestampMs": null,
+    "confidence": 0.803209662437439
+  },
+  {
+    "text": " Artinya",
+    "startMs": 85220,
+    "endMs": 85740,
+    "timestampMs": null,
+    "confidence": 0.9313654601573944
+  },
+  {
+    "text": " rugi",
+    "startMs": 86220,
+    "endMs": 86480,
+    "timestampMs": null,
+    "confidence": 0.4274265021085739
+  },
+  {
+    "text": " tiga",
+    "startMs": 86480,
+    "endMs": 86960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puluh",
+    "startMs": 86960,
+    "endMs": 87560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " persen!",
+    "startMs": 87560,
+    "endMs": 87980,
+    "timestampMs": null,
+    "confidence": 0.73735311627388
+  },
+  {
+    "text": " Kalau",
+    "startMs": 89060,
+    "endMs": 89340,
+    "timestampMs": null,
+    "confidence": 0.8865755796432495
+  },
+  {
+    "text": " jaminan",
+    "startMs": 89340,
+    "endMs": 90557,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " kurang,",
+    "startMs": 90557,
+    "endMs": 91600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " broker",
+    "startMs": 92180,
+    "endMs": 92400,
+    "timestampMs": null,
+    "confidence": 0.9063453674316406
+  },
+  {
+    "text": " menagih",
+    "startMs": 92400,
+    "endMs": 92980,
+    "timestampMs": null,
+    "confidence": 0.6876315375169119
+  },
+  {
+    "text": " tambahan",
+    "startMs": 92980,
+    "endMs": 93360,
+    "timestampMs": null,
+    "confidence": 0.8466464877128601
+  },
+  {
+    "text": " dana.",
+    "startMs": 93360,
+    "endMs": 93760,
+    "timestampMs": null,
+    "confidence": 0.8771414160728455
+  },
+  {
+    "text": " Namanya",
+    "startMs": 94280,
+    "endMs": 94720,
+    "timestampMs": null,
+    "confidence": 0.9788708388805389
+  },
+  {
+    "text": " margin",
+    "startMs": 94720,
+    "endMs": 95460,
+    "timestampMs": null,
+    "confidence": 0.7644880414009094
+  },
+  {
+    "text": " call.",
+    "startMs": 95460,
+    "endMs": 95920,
+    "timestampMs": null,
+    "confidence": 0.9613516926765442
+  }
+]
