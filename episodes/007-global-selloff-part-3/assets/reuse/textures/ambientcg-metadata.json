@@ -1,0 +1,362 @@
+{
+    "searchQuery": {
+        "forceSpecificAssetId": false,
+        "category": [],
+        "assetId": [
+            "paper001",
+            "paper003"
+        ],
+        "dataType": [],
+        "creationMethod": null,
+        "queryString": "",
+        "sort": "Popular",
+        "createdUsingAssetId": null,
+        "basedOnAssetId": null,
+        "variationsOfAssetId": null,
+        "limit": 100,
+        "offset": 0
+    },
+    "numberOfResults": 2,
+    "currentPageHttp": "https://ambientcg.com/api/v2/full_json?id=paper001%2Cpaper003&sort=popular&limit=100&include=statisticsData%2ClabelData%2CpreviewData%2CtechnicalData%2CfileData",
+    "foundAssets": [
+        {
+            "assetId": "Paper001",
+            "releaseDate": "2018-01-20 00:00:00",
+            "earlyReleaseDate": "2018-01-20 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRApproximated",
+            "category": null,
+            "downloadCount": 164248,
+            "downloadCountMonth": 33888,
+            "downloadCountWeek": 6686,
+            "popularityScore": 8.246034050199668,
+            "tags": [
+                "1",
+                "paper",
+                "white"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Paper 001",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Paper",
+            "shortLink": "https://ambientcg.com/a/Paper001",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+                                    "fileName": "Paper001_1K-JPG.zip",
+                                    "size": 5028873,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper001_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper001_2K-JPG.zip",
+                                    "fileName": "Paper001_2K-JPG.zip",
+                                    "size": 16201816,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper001_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper001_4K-JPG.zip",
+                                    "fileName": "Paper001_4K-JPG.zip",
+                                    "size": 44059058,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper001_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper001_1K-PNG.zip",
+                                    "fileName": "Paper001_1K-PNG.zip",
+                                    "size": 10247535,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper001_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper001_2K-PNG.zip",
+                                    "fileName": "Paper001_2K-PNG.zip",
+                                    "size": 36574990,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper001_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper001_4K-PNG.zip",
+                                    "fileName": "Paper001_4K-PNG.zip",
+                                    "size": 24627033,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper001/Paper001_SQ_Color.jpg?91634&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper001/Paper001_SQ_Displacement.jpg?68877&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper001/Paper001_SQ_NormalDX.jpg?35413&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper001/Paper001_SQ_Roughness.jpg?3329",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper001/Paper001_SQ_Color.jpg?90761,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper001/Paper001_SQ_Displacement.jpg?65514,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper001/Paper001_SQ_NormalDX.jpg?82949,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper001/Paper001_SQ_Roughness.jpg?49454&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Paper001.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Paper001.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Paper001.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Paper001.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Paper001.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Paper001.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Paper001.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Paper001.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Paper001.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Paper001.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Paper001.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Paper001.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Paper001.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Paper001.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Paper001.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Paper001.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Paper001.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Paper001.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Paper001.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Paper001.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Paper001.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Paper001.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Paper001.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Paper001.webp"
+            }
+        },
+        {
+            "assetId": "Paper003",
+            "releaseDate": "2018-08-30 00:00:00",
+            "earlyReleaseDate": "2018-08-30 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRApproximated",
+            "category": null,
+            "downloadCount": 87369,
+            "downloadCountMonth": 14066,
+            "downloadCountWeek": 3699,
+            "popularityScore": 5.228843880277624,
+            "tags": [
+                "3",
+                "creased",
+                "paper",
+                "white"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Paper 003",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Paper",
+            "shortLink": "https://ambientcg.com/a/Paper003",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper003_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper003_1K-JPG.zip",
+                                    "fileName": "Paper003_1K-JPG.zip",
+                                    "size": 2545301,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper003_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper003_2K-JPG.zip",
+                                    "fileName": "Paper003_2K-JPG.zip",
+                                    "size": 7668597,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper003_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper003_4K-JPG.zip",
+                                    "fileName": "Paper003_4K-JPG.zip",
+                                    "size": 42172822,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper003_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper003_8K-JPG.zip",
+                                    "fileName": "Paper003_8K-JPG.zip",
+                                    "size": 252340806,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper003_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper003_1K-PNG.zip",
+                                    "fileName": "Paper003_1K-PNG.zip",
+                                    "size": 11659545,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper003_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper003_2K-PNG.zip",
+                                    "fileName": "Paper003_2K-PNG.zip",
+                                    "size": 45198729,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper003_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper003_4K-PNG.zip",
+                                    "fileName": "Paper003_4K-PNG.zip",
+                                    "size": 193230482,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Paper003_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Paper003_8K-PNG.zip",
+                                    "fileName": "Paper003_8K-PNG.zip",
+                                    "size": 727625344,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper003/Paper003_SQ_Color.jpg?43796&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper003/Paper003_SQ_Displacement.jpg?60150&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper003/Paper003_SQ_NormalDX.jpg?63204&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper003/Paper003_SQ_Roughness.jpg?54565",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper003/Paper003_SQ_Color.jpg?37838,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper003/Paper003_SQ_Displacement.jpg?279,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper003/Paper003_SQ_NormalDX.jpg?54493,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Paper003/Paper003_SQ_Roughness.jpg?40244&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Paper003.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Paper003.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Paper003.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Paper003.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Paper003.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Paper003.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Paper003.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Paper003.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Paper003.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Paper003.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Paper003.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Paper003.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Paper003.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Paper003.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Paper003.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Paper003.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Paper003.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Paper003.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Paper003.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Paper003.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Paper003.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Paper003.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Paper003.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Paper003.webp"
+            }
+        }
+    ]
+}

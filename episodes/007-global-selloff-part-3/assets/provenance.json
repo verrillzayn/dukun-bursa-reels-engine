@@ -1,0 +1,162 @@
+[
+  {
+    "file": "assets/reuse/rupiah/Rupiah_100000.png",
+    "sourceFile": "episodes/006-global-selloff-part-2/assets/derived/rupiah/Rupiah_100000.png",
+    "method": "unmodified regular copy",
+    "sha256": "f326461a4bee1e3906db07deb7c765db4a451f143daf125b31b99232051f7b37"
+  },
+  {
+    "file": "assets/reuse/rupiah/Rupiah_20000.png",
+    "sourceFile": "episodes/006-global-selloff-part-2/assets/derived/rupiah/Rupiah_20000.png",
+    "method": "unmodified regular copy",
+    "sha256": "9574c895b451ffe0785646fd6303a0232becd64e49f5cf1fe7b8b524223e66da"
+  },
+  {
+    "file": "assets/reuse/rupiah/Rupiah_50000.png",
+    "sourceFile": "episodes/006-global-selloff-part-2/assets/derived/rupiah/Rupiah_50000.png",
+    "method": "unmodified regular copy",
+    "sha256": "662f25030adef3e09ac3981ab7c0001b8d0034763f89c540f7d590563fdaceab"
+  },
+  {
+    "file": "assets/reuse/textures/ambientcg-license.html",
+    "sourceFile": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/textures/ambientcg-license.html",
+    "method": "unmodified regular copy",
+    "sha256": "86d690c1384e979c84fcb607c66dcd4802ff75f917a2fbef1658add632d1b11b"
+  },
+  {
+    "file": "assets/reuse/textures/ambientcg-metadata.json",
+    "sourceFile": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/textures/ambientcg-metadata.json",
+    "method": "unmodified regular copy",
+    "sha256": "c3cf9cdd12ebd3dbe4ed47d2eeed75de1ea04978b3d4958d2445d132cb3c1834"
+  },
+  {
+    "file": "assets/reuse/textures/Paper001_1K-JPG_Color.jpg",
+    "sourceFile": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/textures/Paper001_1K-JPG_Color.jpg",
+    "method": "unmodified regular copy",
+    "sha256": "e8db6f5b91f7882f4711ab5b2dc5c2e91f822d4f80a7d0081991532cf5cd9b9a"
+  },
+  {
+    "file": "assets/reuse/textures/Paper003_1K-JPG_Color.jpg",
+    "sourceFile": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/textures/Paper003_1K-JPG_Color.jpg",
+    "method": "unmodified regular copy",
+    "sha256": "78a89e7a1f0da87ec00bfcd846d9cb9cb84af2180518186d25e9988015b77f9a"
+  },
+  {
+    "file": "assets/reuse/icons8-debt-750.png",
+    "sourceFile": "episodes/006-global-selloff-part-2/assets/sources/elements/icons8-debt-750.png",
+    "method": "unmodified regular copy; inherited provenance must be retained",
+    "sha256": "7588f9099af9df163897bea69af44b8c7a24fd8347dc448c002b60b13ac0df14"
+  },
+  {
+    "file": "assets/sources/originals/imf-gmm-2026-11-20.pdf",
+    "sourceFile": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/imf-gmm-2026-11-20.pdf",
+    "method": "unmodified regular copy; inherited provenance must be retained",
+    "sha256": "24a012a14b96cd9062ed4647920057197b0978dd10631112cf6cbb8e6df70cc0"
+  },
+  {
+    "file": "assets/sources/derivatives/imf-gmm-page-1.png",
+    "sourceFile": "episodes/005-misteri-kejatuhan-pasar-global/assets/derived/imf-gmm-page-1.png",
+    "method": "unmodified regular copy; inherited provenance must be retained",
+    "sha256": "e7fb62bffdeb15012329357792e2566177f910fddb969549f708a62df371b441"
+  },
+  {
+    "file": "assets/sources/derivatives/bi-rdg-2026-11-18.txt",
+    "sourceFile": "episodes/004-bi-rate-6-persen/assets/source/bi-rdg-2026-11-18.txt",
+    "method": "unmodified regular copy; inherited provenance must be retained",
+    "sha256": "8caa3c9faa54c45cf9cfa4847c3f19096940dd7c50696d628624d83e46a424d5"
+  },
+  {
+    "url": "https://ekon.go.id/files/pasar_harian/1795172236_2026.11.20%20Laporan%20Pasar%20Harian.pdf",
+    "retrievedAt": "2026-11-24T05:07:59.728595+00:00",
+    "contentType": "application/pdf",
+    "finalUrl": "https://ekon.go.id/files/pasar_harian/1795172236_2026.11.20%20Laporan%20Pasar%20Harian.pdf",
+    "file": "assets/sources/originals/kemenko-2026-11-20.pdf",
+    "sha256": "20cd453f29b6bb742ef9052a5426112d0d139607a2054e77f975f8ec51d8c2ac",
+    "status": "acquired_content_reviewed",
+    "bytes": 368041
+  },
+  {
+    "url": "https://www.ici.org/research/stats/mmf",
+    "retrievedAt": "2026-11-24T05:07:59.746601+00:00",
+    "status": "manual_required",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/Default.aspx",
+    "retrievedAt": "2026-11-24T05:07:59.747594+00:00",
+    "status": "manual_required",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "url": "https://finance.detik.com/bursa-dan-valas/d-8763001/modal-asing-rp-100-triliun-keluar-dari-pasar-modal-ri",
+    "retrievedAt": "2026-11-24T05:07:59.748596+00:00",
+    "contentType": "text/html; charset=UTF-8",
+    "finalUrl": "https://finance.detik.com/bursa-dan-valas/d-8763001/modal-asing-rp-100-triliun-keluar-dari-pasar-modal-ri",
+    "file": "assets/sources/originals/detik-net-sell.html",
+    "sha256": "b6ce5c65e64a2c0d66f839259d954dc7cee4cbf43182fd8b991b6c539250a11c",
+    "status": "acquired_content_reviewed",
+    "bytes": 268031
+  },
+  {
+    "file": "assets/sources/derivatives/ici-browser-text.txt",
+    "url": "https://www.ici.org/research/stats/mmf",
+    "method": "agent-browser get text body; release and table reviewed; not screenshot",
+    "status": "acquired_text_reviewed",
+    "sha256": "f9abbba44568e8796d92a7972fb3709f42e9f9627282de5a0ba49a3ed29b12c9"
+  },
+  {
+    "file": "assets/sources/derivatives/bi-rdg-2026-11-18.txt",
+    "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx",
+    "method": "reused episode 4 text; decision reviewed",
+    "status": "acquired_text_reviewed",
+    "sha256": "8caa3c9faa54c45cf9cfa4847c3f19096940dd7c50696d628624d83e46a424d5"
+  },
+  {
+    "file": "assets/sources/derivatives/detik-net-sell.txt",
+    "method": "local extraction/render from matching archived source; no source wording altered",
+    "sha256": "96a56dc6b798108150a690bdb57087ec20c765f91ed3fa56a1beb8af59dc770d"
+  },
+  {
+    "file": "assets/sources/derivatives/kemenko-page-1.png",
+    "method": "local extraction/render from matching archived source; no source wording altered",
+    "sha256": "7f01d3d22549be551d57b1ab4bcfab40a66bd68876d393ebc10ad3285d35b139"
+  },
+  {
+    "file": "assets/sources/derivatives/kemenko-page-1.txt",
+    "method": "local extraction/render from matching archived source; no source wording altered",
+    "sha256": "cb1871679b7eb3ecc882b2fa7c397ab7391b58ea78da091eb2574c2d8724b4e1"
+  },
+  {
+    "file": "assets/sources/derivatives/kemenko-page-2.txt",
+    "method": "local extraction/render from matching archived source; no source wording altered",
+    "sha256": "358916de749e8e062ce236a184590cf7be1ce67f93b32588e8201637d74bb5bf"
+  },
+  {
+    "file": "assets/sources/manual-assets/icons8-bonds.svg",
+    "source": "user supplied Icons8 artwork",
+    "classification": "conceptual illustration",
+    "license": "No new license statement supplied; preserve original files and verify publication rights as needed",
+    "sha256": "ea0553e43f61f13865fdcdf2433c39af971c2d9c7f34a13fce8fedb9d5f279ce"
+  },
+  {
+    "file": "assets/sources/manual-assets/icons8-dollar-bag.svg",
+    "source": "user supplied Icons8 artwork",
+    "classification": "conceptual illustration",
+    "license": "No new license statement supplied; preserve original files and verify publication rights as needed",
+    "sha256": "2e7108716ec0235d2c56eb84810b9dfb627332c75e13b73866cd777aa7f33b02"
+  },
+  {
+    "file": "assets/sources/manual-assets/icons8-man-holding-bags-with-money.svg",
+    "source": "user supplied Icons8 artwork",
+    "classification": "conceptual illustration",
+    "license": "No new license statement supplied; preserve original files and verify publication rights as needed",
+    "sha256": "16cf0379c2344849da0afcf3ae4236050bb3087a7f46a66de665f18f053497b1"
+  },
+  {
+    "file": "assets/sources/manual-assets/icons8-stack-of-money.svg",
+    "source": "user supplied Icons8 artwork",
+    "classification": "conceptual illustration",
+    "license": "No new license statement supplied; preserve original files and verify publication rights as needed",
+    "sha256": "66671cd4851532b1b828909e565738c5f38407bf41c6c9dba5f558d37c8da5eb"
+  }
+]

@@ -1,0 +1,372 @@
+-0.13
+DTD (%)
+-0.77
+MTD (%)
+-8.64
+YTD (%)
+-0.92
+DTD (%)
+1.77
+MTD (%)
+-40.48
+YTD (%)
+NEGARA
+LEVEL
+DTD (%)
+MTD (%)
+YTD (%)
+1M Trend
+NEGARA
+LEVEL
+DTD (%)
+MTD (%)
+YTD (%)
+1M Trend
+Indonesia
+18,268
+-0.13
+-0.77
+-8.64
+Singapura
+1.29
+0.13
+-0.94
+-0.36
+Malaysia
+4.11
+-0.06
+-1.36
+-1.31
+India
+92.79
+0.55
+2.34
+-3.13
+Filipina
+63.81
+-0.20
+-0.11
+-7.81
+Brazil
+5.94
+0.00
+-8.46
+-7.84
+Thailand
+33.92
+-0.10
+-0.69
+-7.11
+Afsel
+17.50
+0.03
+-4.51
+-5.36
+NEGARA
+LEVEL
+DTD (%)
+MTD (%)
+YTD (%)
+1M Trend
+NEGARA
+LEVEL
+DTD (%)
+MTD (%)
+YTD (%)
+1M Trend
+Indonesia
+5,146.33
+-0.92
+1.77
+-40.48
+Singapura
+4,976.08
+-2.04
+-7.45
+7.10
+Malaysia
+1,555.47
+-0.68
+-3.72
+-7.42
+India
+25,764.70
+0.98
+11.76
+-1.40
+Filipina
+5,306.98
+-3.12
+-6.57
+-12.32
+Brazil
+166,376.43
+0.00
+-0.92
+3.26
+Thailand
+1,451.11
+-1.46
+-4.44
+15.20
+Afsel
+97,579.95
+-0.82
+-1.84
+-9.63
+NEGARA
+LEVEL
+DTD (bps)
+MTD (bps)
+YTD (bps)
+1M Trend
+NEGARA
+LEVEL
+DTD (bps)
+MTD (bps)
+YTD (bps)
+1M Trend
+Indonesia
+7.75
+4.20
+5.40
+169.80
+Thailand
+1.93
+-1.50
+-14.70
+29.20
+AS
+5.00
+-4.43
+7.29
+83.48
+Malaysia
+3.81
+-1.90
+-10.20
+30.80
+Singapura
+2.26
+-0.60
+3.40
+15.00
+Tiongkok
+1.58
+-0.40
+-5.10
+-26.40
+KOMODITAS
+LEVEL
+DTD (%)
+MTD (%)
+YTD (%)
+Unit
+KOMODITAS
+LEVEL
+DTD (%)
+MTD (%)
+YTD (%)
+Unit
+Batubara
+144.95
+0.00
+-3.66
+34.84 US$/MMBTu
+Brent
+90.87
+-1.21
+-22.76
+49.33
+US$/Barrel
+CPO
+4,090
+-1.26
+-8.07
+2.30
+MYR/MT
+Gandum
+578
+-0.13
+-4.31
+13.91
+US$/bu.
+Nikel
+15,591
+0.00
+2.10
+-6.34
+US$/Ton
+Jagung
+437
+-0.51
+-2.46
+-0.80
+US$/bu.
+Aluminium
+2,869.50
+0.00
+-6.50
+-4.21
+US$/MT
+Kedelai
+1,210.25
+0.23
+-0.98
+17.44
+US$/bu.
+Tembaga
+12,526.00
+0.00
+-11.51
+0.83
+US$/lb.
+Emas
+3,579.07
+-1.28
+-7.63
+-17.14
+US$/t oz.
+YTD
+18,268
+5,146
+MTD
+YTD
+MTD
+NEGARA
+NEGARA
+-75
+-5,676
+918
+3,015
+-5
+-1,743
+1,160
+3,050
+221
+7,030
+-114
+15,323
+-766
+1,264
+992
+8,988
+-11,099
+-152,357
+-
+15,323
+Brazil
+Indonesia
+Malaysia
+Filipina
+Thailand
+India
+Brazil
+Indonesia
+Malaysia
+Filipina
+Thailand
+India
+11,745
+-18,685
+6
+-766
+4500.00
+4700.00
+4900.00
+5100.00
+5300.00
+5500.00
+5700.00
+5900.00
+6100.00
+6300.00
+6500.00
+17,300
+17,500
+17,700
+17,900
+18,100
+18,300
+18,500
+22/Oct/26
+23/Oct/26
+24/Oct/26
+25/Oct/26
+26/Oct/26
+27/Oct/26
+28/Oct/26
+29/Oct/26
+30/Oct/26
+31/Oct/26
+1/Nov/26
+2/Nov/26
+3/Nov/26
+4/Nov/26
+5/Nov/26
+6/Nov/26
+7/Nov/26
+8/Nov/26
+9/Nov/26
+10/Nov/26
+11/Nov/26
+12/Nov/26
+13/Nov/26
+14/Nov/26
+15/Nov/26
+16/Nov/26
+17/Nov/26
+18/Nov/26
+19/Nov/26
+20/Nov/26
+Rupiah
+IHSG
+INDEKS HARGA
+SAHAM GABUNGAN
+69.52
+-1277.10
+-2369.17
+-1328.01
+-1735.27
+-220.60
+-7.12
+1499.34
+429.71
+1581.45
+-376.61
+2641.78
+1330.74
+4197.50
+-333.92
+416.03
+-82.66
+382.64
+May/25
+Jun/25
+Jul/25
+Aug/25
+Sep/25
+Oct/25
+Nov/25
+Dec/25
+Jan/26
+Feb/26
+Mar/26
+Apr/26
+May/26
+Jun/26
+Jul/26
+Aug/26
+Sep/26
+Oct/26
+PERGERAKAN NILAI TUKAR
+PERGERAKAN INDEKS SAHAM
+YIELD OBLIGASI PEMERINTAH 10T (%)
+ARUS MODAL EKUITAS - Juta USD
+ARUS MODAL OBLIGASI - Juta USD
+PERGERAKAN HARGA KOMODITAS 
+ARUS MODAL SRBI - Juta USD (est.)
+(LHS)
+(RHS)
+NILAI TUKAR
+RUPIAH (Rp/USD)

@@ -1,0 +1,22 @@
+{
+  "stage": "audio-revision-review",
+  "notes": [
+    "GlobalSelloffPart3Review full Studio draft, 127.60s at 1x. User-liked sample continued. Targeted lint and selected frames passed. JISDOR manual_required; perceptual caption sync pending. Preserved episode 6 type error blocks project typecheck. No explicit MP4 export approval. See analysis/full-review.md.",
+    "User requests scene-by-scene review of positioning, connectors and plain background. Eleven fresh Studio destination frames inspected; findings in analysis/scene-audit/review.md. Composition unchanged, no export. Connector corridors and optical grouping take priority; motion playback pending.",
+    "Four screenshot positions revised: opening bracket, ICI tick/date, BI-rate artwork spacing, monitoring alignment. Added engraved matte layered background and adjacent connector/closing clearance fixes. Targeted lint, diagnostics and ten Studio captures pass. Technical playback only; user approval, full listening review and export approval pending. See analysis/layout-revision/review.md.",
+    "User rejects geometric background as AI slop and recalls texturing/layering/depth. Removed ornamental geometry; normalized paper/crease material, physical edge and object contact/cast shadows replace it. Four Studio stills, targeted lint and diagnostics pass. MarketObject artwork unchanged. Subjective approval unknown. See analysis/material-depth-revision/review.md.",
+    "Added Sound4Stock marimba background at 5% with fades and restrained SFX accents on selected transitions and visual reveals. Added a slow soft whoosh at 37.8s and medium soft whooshes to other internal camera moves (59.1s, 83.3s, 96s, 113.6s). Added a subtle visual zoom-out and fade over the final second; audio remains unchanged. Listening review and export remain pending."
+  ],
+  "approvals": [
+    {
+      "scope": "representative scene implementation and Studio preview only",
+      "userWording": "Gue udah dapetin aset-aset yang dibutuhkan. Tolong lo bikin, langsung generate preview scene.",
+      "date": "2026-11-24"
+    },
+    {
+      "scope": "sample style liked and full episode implementation for review, not final approval or explicit export",
+      "userWording": "Tolong lanjut generasi episode 7. Preview style gue udah lumayan suka. Coba lo generate keseluruhan video dulu, nanti gue review.",
+      "date": "2026-11-24"
+    }
+  ]
+}

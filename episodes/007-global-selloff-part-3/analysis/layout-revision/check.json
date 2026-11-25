@@ -1,0 +1,46 @@
+{
+  "id": "GlobalSelloffPart3Review",
+  "results": [
+    {
+      "frame": 450,
+      "missingImages": []
+    },
+    {
+      "frame": 1050,
+      "missingImages": []
+    },
+    {
+      "frame": 1440,
+      "missingImages": []
+    },
+    {
+      "frame": 2430,
+      "missingImages": []
+    },
+    {
+      "frame": 2790,
+      "missingImages": []
+    },
+    {
+      "frame": 3360,
+      "missingImages": []
+    },
+    {
+      "frame": 3750,
+      "missingImages": []
+    },
+    {
+      "frame": 500,
+      "missingImages": []
+    },
+    {
+      "frame": 2480,
+      "missingImages": []
+    },
+    {
+      "frame": 3400,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

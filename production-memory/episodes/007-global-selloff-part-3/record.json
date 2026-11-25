@@ -1,0 +1,51 @@
+{
+  "episodeId": "007-global-selloff-part-3",
+  "sequence": 7,
+  "productionState": "material-depth-revision-review",
+  "finalApproval": null,
+  "summary": "User rejects geometric background as AI slop. Reworked to material textures, physical edge and object contact/cast shadows; four Studio stills and targeted checks pass. Subjective approval pending, no export.",
+  "findings": [
+    {
+      "scope": "sample visual style",
+      "status": "explicit_like",
+      "summary": "User: Preview style gue udah lumayan suka. Approval is limited to the sample style.",
+      "evidence": "../../../episodes/007-global-selloff-part-3/production.json"
+    },
+    {
+      "scope": "full implementation",
+      "status": "documented_approval",
+      "summary": "User requested the whole episode for later review. Does not establish final approval or explicit export approval.",
+      "evidence": "../../../episodes/007-global-selloff-part-3/production.json"
+    },
+    {
+      "scope": "full Studio draft",
+      "status": "reported_fixed",
+      "summary": "All narration covered with conceptual mechanisms, sourced domestic excerpt and mascot closing. Corrected ICI scene remnants and text wrap. JISDOR evidence and perceptual speech sync remain pending.",
+      "evidence": "../../../episodes/007-global-selloff-part-3/analysis/full-review.md"
+    },
+    {
+      "scope": "whole episode positioning, connectors and background",
+      "status": "requested_change",
+      "summary": "User flags positioning, connectors and plain background and requests each scene reviewed. Audit inspected 11 destination frames and source; no fixes or approval claimed. Highest priority: IDR/USD connector collision, BI-rate grouping, destination optical balance, meaningful line endpoints and restrained spatial background depth.",
+      "evidence": "../../../episodes/007-global-selloff-part-3/analysis/scene-audit/review.md"
+    },
+    {
+      "scope": "circled positioning and background/decor revision",
+      "status": "reported_fixed",
+      "summary": "User requested four circled fixes and more creative background. Opening bracket/text, ICI dates/tick, BI-rate artwork spacing and monitoring line centers revised. Added matte planes, engraving and travel-linked depth, plus adjacent connector clearance. Ten stills and targeted checks pass; full perceptual motion/sync and subjective approval remain unknown.",
+      "evidence": "../../../episodes/007-global-selloff-part-3/analysis/layout-revision/review.md"
+    },
+    {
+      "scope": "geometric backdrop and material direction",
+      "status": "requested_change",
+      "summary": "User recalls earlier texturing, layering and depth discussion and calls current backdrop AI slop. Repeated ornamental geometry is not an accepted interpretation of material depth. This is not a rejection of all supporting decor.",
+      "evidence": "../../../episodes/007-global-selloff-part-3/analysis/material-depth-revision/review.md"
+    },
+    {
+      "scope": "material background and object depth revision",
+      "status": "reported_fixed",
+      "summary": "Removed ellipses/curve stacks/ruler/brackets/diagonal planes. Applied normalized local fiber/crease textures, narrow physical material edge and object contact/cast shadows; source paper uses multiply. MarketObject artwork unchanged. Four stills and targeted checks pass. User satisfaction unknown.",
+      "evidence": "../../../episodes/007-global-selloff-part-3/analysis/material-depth-revision/review.md"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "status": "BUILD_AUTHORIZED",
+  "createdAt": "2026-11-24T05:38:07.942Z",
+  "format": "9:16",
+  "dimensions": {
+    "width": 1080,
+    "height": 1920
+  },
+  "background": "clean-dark",
+  "referenceId": "openmontage-claude-pipeline",
+  "referenceVideo": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline.mp4",
+  "referenceSheet": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline-contact-sheet.jpg",
+  "referenceVideoSha": "3af51afa723465e1a074cacdb6a1a21fcce8d35d769d0d70ddb5e4d102f60a3b",
+  "referenceSheetSha": "6f74e579e0f64c134b546e28c92bcbad9c3c68fa6094055dc4b50fa700a5d7de",
+  "researchManifest": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\007-global-selloff-part-3\\.promptible\\research-manifest.json",
+  "researchManifestSha": "f83ce573c2037afc4b4deafcb6e17fa0a7cd1f238851a67e4471e8003600cba4",
+  "researchMode": "abstract",
+  "visualMode": "abstract",
+  "product": "Bond price yield and currency risk",
+  "claimSource": "user",
+  "beat": "Bond price rises as market yield falls, reverse for domestic contrast",
+  "requestedDuration": 10,
+  "referenceObservations": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\007-global-selloff-part-3\\.promptible\\reference-observations.md",
+  "referenceObservationsSha": "89d419376d37471cfc67ea4684cf1c059971089b4108ad37ee63b6a10d4d85a2",
+  "referenceInspectedAt": "2026-11-24T06:12:59.810Z"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "GlobalSelloffPart3Sample",
+  "results": [
+    {
+      "frame": 2445,
+      "missingImages": []
+    },
+    {
+      "frame": 2865,
+      "missingImages": []
+    },
+    {
+      "frame": 3015,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

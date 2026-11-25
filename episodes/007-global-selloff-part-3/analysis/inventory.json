@@ -1,0 +1,28 @@
+{
+  "audio": {
+    "durationSeconds": 127.6,
+    "durationInFrames": 3828,
+    "fps": 30.0,
+    "sampleRate": 44100,
+    "channels": 1,
+    "sampleWidth": 2,
+    "samples": 5627160
+  },
+  "files": [
+    {
+      "path": "input/01a2024f-a756-7003-a57e-1139276d73ab-1795335238562-a0562d86-5f60-43f3-9ba9-3eb292f3b82e-mono.wav",
+      "bytes": 11254364,
+      "sha256": "9d2d56898ce10949104823a1b6e2932b3135cdacd6dd22e792747cddb0523ba4"
+    },
+    {
+      "path": "input/dukun_bursa_global_selloff_part_3_120detik_alur_materi_dan_sumber.md",
+      "bytes": 14358,
+      "sha256": "204d07d4609fe7f8ea41feb1abd668b7ef6e6b38aac544c3fce42212b41549bf"
+    },
+    {
+      "path": "input/dukun_bursa_global_selloff_part_3_120detik_transkrip_tanpa_timestamp.txt",
+      "bytes": 1552,
+      "sha256": "85f46ad4a2f3e0dc1080a29bbd14c84388ede09e7f5605ce3a0680ac2e38fffb"
+    }
+  ]
+}

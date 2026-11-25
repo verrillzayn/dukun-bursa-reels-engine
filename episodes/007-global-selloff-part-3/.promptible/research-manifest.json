@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "status": "RESEARCH_READY",
+  "createdAt": "2026-11-24T05:37:43.856Z",
+  "cacheKey": "3c51980ffd1e48c3ba7a46b2a8ceb67d59bef7c85190af814079fa6a676ea368",
+  "researchMode": "abstract",
+  "visualMode": "abstract",
+  "product": "Bond price yield and currency risk",
+  "referenceId": "openmontage-claude-pipeline",
+  "brief": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\007-global-selloff-part-3\\.promptible\\research-brief.md",
+  "briefSha": "f5ee20e81e49a5c5688f07874a458209557c3b57a12ef06db75bb83be71e1259",
+  "sources": [],
+  "logos": [],
+  "surfaces": []
+}
