@@ -6,6 +6,8 @@ import {GlobalSelloffReview} from '../episodes/005-misteri-kejatuhan-pasar-globa
 import {GlobalSelloffPart2Review} from '../episodes/006-global-selloff-part-2/implementation/Episode';
 import {GlobalSelloffPart3Sample} from '../episodes/007-global-selloff-part-3/implementation/CurrencySample';
 import {GlobalSelloffPart3Review} from '../episodes/007-global-selloff-part-3/implementation/Episode';
+import {MsciMechanismSample} from '../episodes/008-msci-klarifikasi/implementation/MechanismSample';
+import {MsciKlarifikasiReview} from '../episodes/008-msci-klarifikasi/implementation/Episode';
 
 // A setup check, not an episode or reusable scene template.
 const SetupCheck = () => (
@@ -16,6 +18,8 @@ const SetupCheck = () => (
 
 export const RemotionRoot = () => (
   <>
+  <Composition id="MsciKlarifikasiReview" component={MsciKlarifikasiReview} durationInFrames={4186} fps={30} width={1080} height={1920} />
+  <Composition id="MsciMechanismSample" component={MsciMechanismSample} durationInFrames={4186} fps={30} width={1080} height={1920} />
   <Composition id="SetupCheck" component={SetupCheck} durationInFrames={30} fps={30} width={1080} height={1920} />
   <Composition id="GlobalSelloffPart3Sample" component={GlobalSelloffPart3Sample} durationInFrames={3828} fps={30} width={1080} height={1920} />
   <Composition id="GlobalSelloffPart3Review" component={GlobalSelloffPart3Review} durationInFrames={3828} fps={30} width={1080} height={1920} />

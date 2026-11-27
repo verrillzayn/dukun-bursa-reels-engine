@@ -1,0 +1,349 @@
+{
+  "assets": [
+    {
+      "id": "E01",
+      "url": "https://www.bloombergtechnoz.com/detail-news/128698/msci-tegaskan-tak-ada-kompromi-soal-konsultasi-standalone-market",
+      "retrievedAt": "2026-11-25T03:49:56.625348+00:00",
+      "status": "verified_relevant_excerpt",
+      "httpStatus": 200,
+      "finalUrl": "https://www.bloombergtechnoz.com/detail-news/128698/msci-tegaskan-tak-ada-kompromi-soal-konsultasi-standalone-market",
+      "path": "assets/source/evidence/E01.html",
+      "sha256": "48c5f071632630ef79b5ebe1e69bfaeb438358888e6f040cf7c8b43d620239e5",
+      "note": "Publication date and relevant visible text inspected; full paginated article not presumed acquired."
+    },
+    {
+      "id": "E02",
+      "url": "https://www.bloombergtechnoz.com/detail-news/128705/ihsg-balik-arah-jadi-merah-terbeban-sentimen-msci",
+      "retrievedAt": "2026-11-25T03:49:56.625348+00:00",
+      "status": "verified_relevant_excerpt",
+      "httpStatus": 200,
+      "finalUrl": "https://www.bloombergtechnoz.com/detail-news/128705/ihsg-balik-arah-jadi-merah-terbeban-sentimen-msci",
+      "path": "assets/source/evidence/E02.html",
+      "sha256": "692888831ac7c1d5cba3daad7f8e45adfe05589b4480332a6fbf02fc731e3c05",
+      "note": "Publication date and relevant visible text inspected; full paginated article not presumed acquired."
+    },
+    {
+      "id": "E03",
+      "url": "https://www.bloombergtechnoz.com/detail-news/128708/kabar-dari-msci-bikin-rupiah-balik-arah-jadi-merah",
+      "retrievedAt": "2026-11-25T03:49:56.626339+00:00",
+      "status": "verified_relevant_excerpt",
+      "httpStatus": 200,
+      "finalUrl": "https://www.bloombergtechnoz.com/detail-news/128708/kabar-dari-msci-bikin-rupiah-balik-arah-jadi-merah",
+      "path": "assets/source/evidence/E03.html",
+      "sha256": "274f404adb20ef1874b4594d3681ca762ff34689b9c901f777219df2464afb80",
+      "note": "Publication date and relevant visible text inspected; full paginated article not presumed acquired."
+    },
+    {
+      "id": "E04",
+      "url": "https://www.bloombergtechnoz.com/detail-news/128720/penguatan-ihsg-terpangkas-dibayangi-kabar-msci-terbaru",
+      "retrievedAt": "2026-11-25T03:49:56.626339+00:00",
+      "status": "verified_relevant_excerpt",
+      "httpStatus": 200,
+      "finalUrl": "https://www.bloombergtechnoz.com/detail-news/128720/penguatan-ihsg-terpangkas-dibayangi-kabar-msci-terbaru",
+      "path": "assets/source/evidence/E04.html",
+      "sha256": "d599aec59c055a08cee6372e678e46608807533813cd252f2beaaac03f356b9d",
+      "note": "Publication date and relevant visible text inspected; full paginated article not presumed acquired."
+    },
+    {
+      "id": "E05",
+      "url": "https://www.bloombergtechnoz.com/detail-news/128761/ihsg-fluktuatif-sepanjang-hari-wait-and-see-pernyataan-msci",
+      "retrievedAt": "2026-11-25T03:49:56.626339+00:00",
+      "status": "verified_relevant_excerpt",
+      "httpStatus": 200,
+      "finalUrl": "https://www.bloombergtechnoz.com/detail-news/128761/ihsg-fluktuatif-sepanjang-hari-wait-and-see-pernyataan-msci",
+      "path": "assets/source/evidence/E05.html",
+      "sha256": "7e2c5a7668ce3fc10684b9e7da65590d115b15747c8dc9fa34001df03f288ce5",
+      "note": "Publication date and relevant visible text inspected; full paginated article not presumed acquired."
+    },
+    {
+      "id": "E06",
+      "url": "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=cOQ9FiTsR0g%3D",
+      "retrievedAt": "2026-11-25T03:49:56.627343+00:00",
+      "status": "verified_relevant_excerpt",
+      "httpStatus": 200,
+      "finalUrl": "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=cOQ9FiTsR0g%3D",
+      "path": "assets/source/evidence/E06.html",
+      "sha256": "e1a1246abaf285aa0b37c6879cc720421a4862b9370e71dc89a1f8957bc90d2e",
+      "note": "Publication date and relevant visible text inspected; full paginated article not presumed acquired."
+    },
+    {
+      "id": "E07",
+      "url": "https://www.msci.com/indexes/index-resources/market-classification",
+      "retrievedAt": "2026-11-25T03:49:56.627343+00:00",
+      "status": "manual_required",
+      "httpStatus": 200,
+      "finalUrl": "https://www.msci.com/indexes/index-resources/market-classification",
+      "path": "assets/source/evidence/E07.html",
+      "sha256": "c2cae590700fbacaad4fb1cf37cb9052a1f910aaaea5462c62bcfde6237540d0",
+      "note": "No usable article body in downloaded response."
+    },
+    {
+      "id": "E08",
+      "url": "https://www.reuters.com/world/asia-pacific/msci-says-no-decision-made-indonesia-market-downgrade-proposal-2026-11-24/",
+      "retrievedAt": "2026-11-25T03:49:56.627343+00:00",
+      "status": "manual_required",
+      "httpStatus": 401,
+      "finalUrl": "https://www.reuters.com/world/asia-pacific/msci-says-no-decision-made-indonesia-market-downgrade-proposal-2026-11-24/",
+      "path": "assets/source/evidence/E08.html",
+      "sha256": "a9e624094c3abbdd5090955fccbb17d3e0af4f5e62a1ac3e6e7fbb59ae3eafa3",
+      "note": "HTTP success requires content/date/claim verification; errors are acquisition logs, not evidence."
+    },
+    {
+      "id": "E09",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Berkomitmen-untuk-Terus-Melanjutkan-dan-Memperkuat-Reformasi-Pasar-Modal-Indonesia.aspx",
+      "retrievedAt": "2026-11-25T03:49:57.054685+00:00",
+      "status": "verified_relevant_excerpt",
+      "httpStatus": 200,
+      "finalUrl": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Berkomitmen-untuk-Terus-Melanjutkan-dan-Memperkuat-Reformasi-Pasar-Modal-Indonesia.aspx",
+      "path": "assets/source/evidence/E09.html",
+      "sha256": "a5a3cf1328aa4c1d7b97400fdfa009fa87208d9ce30bc220571d3941860c3a79",
+      "note": "Publication date and relevant visible text inspected; full paginated article not presumed acquired."
+    },
+    {
+      "id": "E10",
+      "url": "https://www.idx.co.id/en/news/press-release/2731",
+      "retrievedAt": "2026-11-25T03:49:57.064683+00:00",
+      "status": "manual_required",
+      "httpStatus": 403,
+      "finalUrl": "https://www.idx.co.id/en/news/press-release/2731",
+      "path": "assets/source/evidence/E10.html",
+      "sha256": "32e112da431dcc0d4d3288a5f0aeb65efa747e43859b25b9aec113ac17235e00",
+      "note": "HTTP success requires content/date/claim verification; errors are acquisition logs, not evidence."
+    },
+    {
+      "id": "E11",
+      "url": "https://market.bisnis.com/read/20261124/7/2024072/ihsg-ditutup-menguat-ke-5241-saham-byan-bmri-hingga-bbca-melaju",
+      "retrievedAt": "2026-11-25T03:49:57.066681+00:00",
+      "status": "manual_required",
+      "httpStatus": 403,
+      "finalUrl": "https://market.bisnis.com/read/20261124/7/2024072/ihsg-ditutup-menguat-ke-5241-saham-byan-bmri-hingga-bbca-melaju",
+      "path": "assets/source/evidence/E11.html",
+      "sha256": "20b9d494e48094ec20621effcb63b275bba5ce5765483acac1753f60dfa48ce9",
+      "note": "No usable article body in downloaded response."
+    },
+    {
+      "id": "dark-grain",
+      "class": "brand",
+      "status": "acquired_local",
+      "path": "assets/source/brand/dark-grain.png",
+      "source": "public/brand/dark-grain.png",
+      "sha256": "6914b0fb5295f3c9ab32802dce14d609db76f9ca010147a20815950835ea638d",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "logo-dukun-bursa-white",
+      "class": "brand",
+      "status": "acquired_local",
+      "path": "assets/source/brand/logo-dukun-bursa-white.png",
+      "source": "public/brand/logo-dukun-bursa-white.png",
+      "sha256": "fc9e72d1ddf68295be80aa676d3c511365322a5c91f82be2dd4cfbf9c995060b",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "logo-dukun-bursa",
+      "class": "brand",
+      "status": "acquired_local",
+      "path": "assets/source/brand/logo-dukun-bursa.png",
+      "source": "public/brand/logo-dukun-bursa.png",
+      "sha256": "a77fff37ae6a88e8c5da82889648f7c12decf5b525b534123b1e73d319058654",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "mascot-character-sheet",
+      "class": "brand",
+      "status": "acquired_local",
+      "path": "assets/source/brand/mascot-character-sheet.png",
+      "source": "public/brand/mascot-character-sheet.png",
+      "sha256": "eb33d7e4daa99bdb5426bf59c36df0760332dcb2ab8388b99b6dbac0736b9523",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "mascot-expressions",
+      "class": "brand",
+      "status": "acquired_local",
+      "path": "assets/source/brand/mascot-expressions.png",
+      "source": "public/brand/mascot-expressions.png",
+      "sha256": "a2eadc637d37b5f731e7e97dc630b6c3812187a534c2923ba8161238bdadf0bb",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "mascot-open",
+      "class": "brand",
+      "status": "acquired_local",
+      "path": "assets/source/brand/mascot-open.png",
+      "source": "public/brand/mascot-open.png",
+      "sha256": "e21938f10a09b9627b43142af6623f512edb70211e3041500e25e4f5cfb4f36f",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "mascot-pointing",
+      "class": "brand",
+      "status": "acquired_local",
+      "path": "assets/source/brand/mascot-pointing.png",
+      "source": "public/brand/mascot-pointing.png",
+      "sha256": "837472c5bcec8768bb088e422e7bdd3712ce3f65dd285faf76975fc39d273cf7",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "mascot-poses",
+      "class": "brand",
+      "status": "acquired_local",
+      "path": "assets/source/brand/mascot-poses.png",
+      "source": "public/brand/mascot-poses.png",
+      "sha256": "05fbdac5fb09169bc2de19753ff7b686205e212af23ebd6342c240de256f67a9",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "ambientcg-license",
+      "class": "material",
+      "status": "acquired_local",
+      "path": "assets/source/textures/ambientcg-license.html",
+      "source": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/textures/ambientcg-license.html",
+      "sha256": "86d690c1384e979c84fcb607c66dcd4802ff75f917a2fbef1658add632d1b11b",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "ambientcg-metadata",
+      "class": "material",
+      "status": "acquired_local",
+      "path": "assets/source/textures/ambientcg-metadata.json",
+      "source": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/textures/ambientcg-metadata.json",
+      "sha256": "c3cf9cdd12ebd3dbe4ed47d2eeed75de1ea04978b3d4958d2445d132cb3c1834",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "Paper001_1K-JPG_Color",
+      "class": "material",
+      "status": "acquired_local",
+      "path": "assets/source/textures/Paper001_1K-JPG_Color.jpg",
+      "source": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/textures/Paper001_1K-JPG_Color.jpg",
+      "sha256": "e8db6f5b91f7882f4711ab5b2dc5c2e91f822d4f80a7d0081991532cf5cd9b9a",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "Paper003_1K-JPG_Color",
+      "class": "material",
+      "status": "acquired_local",
+      "path": "assets/source/textures/Paper003_1K-JPG_Color.jpg",
+      "source": "episodes/005-misteri-kejatuhan-pasar-global/assets/source/textures/Paper003_1K-JPG_Color.jpg",
+      "sha256": "78a89e7a1f0da87ec00bfcd846d9cb9cb84af2180518186d25e9988015b77f9a",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "Rupiah_100000",
+      "class": "conceptual",
+      "status": "acquired_local",
+      "path": "assets/source/currency/Rupiah_100000.png",
+      "source": "episodes/007-global-selloff-part-3/assets/reuse/rupiah/Rupiah_100000.png",
+      "sha256": "f326461a4bee1e3906db07deb7c765db4a451f143daf125b31b99232051f7b37",
+      "note": "Preserved original; textures retain bundled ambientCG metadata/license. Currency illustrates conversion, not an actual flow."
+    },
+    {
+      "id": "MSCI-local",
+      "status": "verified_relevant_excerpt",
+      "path": "assets/source/evidence/msci-consultation-local.pdf",
+      "source": "episodes/004-bi-rate-6-persen/assets/source/MSCI Launches a Consultation on a Proposal to Reclassify Indonesia from Emerging Market to Standalone Market Status.pdf",
+      "sha256": "0e6e46f46c72af01865d0f66c8b2f37a3f0e9563d0551053f181ae6590788f2d",
+      "note": "PDF text agrees with live Oct 15 announcement; retained locally supplied source, no open license asserted."
+    },
+    {
+      "id": "briefcase-business",
+      "class": "conceptual",
+      "status": "acquired",
+      "path": "assets/source/icons/briefcase-business.svg",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/briefcase-business.svg",
+      "license": "ISC",
+      "sha256": "98388a2bf7b9d102d77772d125d26f59ea3bed0d8573a5fc8907003099ae9a54",
+      "note": "Supporting icon only; no official logo or factual UI."
+    },
+    {
+      "id": "landmark",
+      "class": "conceptual",
+      "status": "acquired",
+      "path": "assets/source/icons/landmark.svg",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/landmark.svg",
+      "license": "ISC",
+      "sha256": "28408ef995796bffc390e8f217cdaa61e383627789d66300d4ff839248a3f144",
+      "note": "Supporting icon only; no official logo or factual UI."
+    },
+    {
+      "id": "calendar-days",
+      "class": "conceptual",
+      "status": "acquired",
+      "path": "assets/source/icons/calendar-days.svg",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/calendar-days.svg",
+      "license": "ISC",
+      "sha256": "9330eb8d7c4989e97b6361314abbf02953243c602874725c9e58ceca00da3bd7",
+      "note": "Supporting icon only; no official logo or factual UI."
+    },
+    {
+      "id": "file-search",
+      "class": "conceptual",
+      "status": "acquired",
+      "path": "assets/source/icons/file-search.svg",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/file-search.svg",
+      "license": "ISC",
+      "sha256": "6cfea3242132f7f0ae32d66110f9f3ba93a22c16f53a776d77accc6b5a3a31e7",
+      "note": "Supporting icon only; no official logo or factual UI."
+    },
+    {
+      "id": "network",
+      "class": "conceptual",
+      "status": "acquired",
+      "path": "assets/source/icons/network.svg",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/network.svg",
+      "license": "ISC",
+      "sha256": "626be730feea1e5ea7539fbf78b4a3fcb927ce5d7dc43364f2216908672ac792",
+      "note": "Supporting icon only; no official logo or factual UI."
+    },
+    {
+      "id": "scale",
+      "class": "conceptual",
+      "status": "acquired",
+      "path": "assets/source/icons/scale.svg",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/scale.svg",
+      "license": "ISC",
+      "sha256": "a7faa238b153311b18aaffb14ade8989128eaac35a92482edb7a7ee04c7333de",
+      "note": "Supporting icon only; no official logo or factual UI."
+    },
+    {
+      "id": "arrow-left-right",
+      "class": "conceptual",
+      "status": "acquired",
+      "path": "assets/source/icons/arrow-left-right.svg",
+      "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/arrow-left-right.svg",
+      "license": "ISC",
+      "sha256": "2d64da427cbb3f14e522658459903829575b09ec15162c1a69ea6ad341a4359a",
+      "note": "Supporting icon only; no official logo or factual UI."
+    },
+    {
+      "id": "msci-official-white.svg",
+      "class": "identifying_brand",
+      "path": "assets/source/identity/msci-official-white.svg",
+      "url": "https://www.msci.com/assets/webmasters-aem/msci-logo_with_title_white2.svg",
+      "status": "acquired_pending_visual_check",
+      "sha256": "c260c14717ab93c27b01e2a641144faf675290328f3475b6cc3bbdca0e1c59d1",
+      "rights": "Official identifying asset; trademark remains owner property. No endorsement implied.",
+      "note": "SVG XML parsed, viewBox 0 0 117 32. Found on official homepage via agent-browser; visual placement QA pending."
+    },
+    {
+      "id": "ojk-official.png",
+      "class": "identifying_brand",
+      "path": "assets/source/identity/ojk-official.png",
+      "url": "https://ojk.go.id/_catalogs/masterpage/responsive-master/images/logo.png",
+      "status": "acquired_visually_checked",
+      "sha256": "713e289770a8cf4a18179bad0fc58904724dc9f5404531157166d34c6082c4aa",
+      "rights": "Official identifying asset; trademark remains owner property. No endorsement implied.",
+      "note": "Official header asset, 114x51 RGBA. Small attribution only; not adequate as hero."
+    },
+    {
+      "id": "technoz-official-white.png",
+      "class": "identifying_brand",
+      "path": "assets/source/identity/technoz-official-white.png",
+      "url": "https://www.bloombergtechnoz.com/desktop/images/logo2025-white.png",
+      "status": "acquired_visually_checked",
+      "sha256": "0ea7fe83bd5a049adffae83d357493d139a945e7a279a6be93c23dbf5ed01190",
+      "rights": "Official identifying asset; trademark remains owner property. No endorsement implied."
+    }
+  ]
+}

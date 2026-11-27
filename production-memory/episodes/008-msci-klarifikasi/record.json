@@ -1,0 +1,63 @@
+{
+  "episodeId": "008-msci-klarifikasi",
+  "sequence": 8,
+  "productionState": "motion-revision-preview",
+  "finalApproval": null,
+  "summary": "User rejected PowerPoint-like full motion outside approved sample. Implemented evolving causal object/text choreography across remaining narration, preserving sample. Targeted checks, temporal still review and technical playback pass within scope; perceptual motion/audio audit and user approval pending, no export.",
+  "findings": [
+    {
+      "scope": "mechanism sample",
+      "status": "explicit_like",
+      "summary": "User: Untuk sampelnya, tuh gue udah suka. Preserve connected membership/portfolio/FX system.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/production.json"
+    },
+    {
+      "scope": "illustration footer and conditional qualifier",
+      "status": "requested_change",
+      "summary": "Remove illustration label and replace amber color on jika disetujui dan berlaku efektif. Scope is this episode, not removal of substantive qualifications.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/production.json"
+    },
+    {
+      "scope": "full Studio implementation",
+      "status": "reported_fixed",
+      "summary": "Full 139.52s narration covered; footer removed, qualifier paper white, independent eleven-still review passes. Missing original Nov 23 proof remains manual_required; no fabricated evidence, no export, full perceptual sync unverified.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/analysis/full-review.md"
+    },
+    {
+      "scope": "full episode motion outside approved sample; future production lesson",
+      "status": "requested_change",
+      "summary": "User wants dense evolving animation through narration, approximately every meaningful word/phrase, not literally every word. Objects react and important text is choreographed throughout; repeated reveal?long static hold?exit is rejected. Caption highlights/slow zoom alone do not satisfy this. Preserve liked sample. Prior still pass did not validate motion.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/analysis/motion-revision.md"
+    },
+    {
+      "scope": "major motion revision implementation",
+      "status": "reported_fixed",
+      "summary": "Replaced generic entrance/static/exit chapters with narration-anchored object reactions, kinetic important text, document reading handoff, benchmark replication, low-to-close focus, moving consultation deadlines, network-to-governance/enforcement and hope-to-evidence closing. Sample unchanged. Independent scoped visual review and two technical playback traces checked; this is not user approval or perceptual sync verification.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/analysis/motion-revision-review.md"
+    },
+    {
+      "scope": "opening conceptual holding block and Indonesia label",
+      "status": "requested_change",
+      "summary": "User dislikes ambiguous block illustration and the font/color of its Indonesia label in first scene. Do not generalize to rejection of approved mechanism sample.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/production.json"
+    },
+    {
+      "scope": "opening index representation",
+      "status": "reported_fixed",
+      "summary": "Opening revision: user dislikes ambiguous Indonesia holding-block illustration and its label font/color. Replaced only opening block with sourced IHSG intraday level 5.314,73, bold Arial in paper white, explicit intraday/source labels, rise and fade before clarification. No fabricated chart/ticking values. Other scenes and approved sample unchanged. Four Studio frames, targeted ESLint and editor diagnostics checked; full perceptual playback not repeated. User approval pending.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/analysis/opening-index-revision/check.json"
+    },
+    {
+      "scope": "opening MSCI clarification to MERAH handoff",
+      "status": "reported_fixed",
+      "summary": "User requested carrying the MSCI clarification element from around 9s into the MERAH scene and placing it in the empty lower area. Same element now travels down 370px during 10.8-12.15s, holds below MERAH, and fades 14.25-14.85s before the question. Existing user edits to opening labels/positions preserved. Targeted lint and five Studio captures pass; no full playback or export.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/analysis/opening-clarification-handoff/check.json"
+    },
+    {
+      "scope": "01:16 mandate-text connector collision",
+      "status": "reported_fixed",
+      "summary": "01:16 user-circled mandate text was crossed by the lingering index-to-fund world connector, not clipped text. Added fade to that connector after camera arrival at local 10.1-10.8s (episode 65.5-66.2s), keeping its travel drawing intact and clearing the later mandate text. Shared Mechanism fixes both full and sample. Targeted ESLint and four Studio captures around arrival and 76-78s pass; no full playback repeated.",
+      "evidence": "../../../episodes/008-msci-klarifikasi/analysis/mandate-connector-fix/check.json"
+    }
+  ]
+}

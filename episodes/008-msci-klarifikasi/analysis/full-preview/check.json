@@ -1,0 +1,50 @@
+{
+  "id": "MsciKlarifikasiReview",
+  "results": [
+    {
+      "frame": 75,
+      "missingImages": []
+    },
+    {
+      "frame": 610,
+      "missingImages": []
+    },
+    {
+      "frame": 1110,
+      "missingImages": []
+    },
+    {
+      "frame": 1310,
+      "missingImages": []
+    },
+    {
+      "frame": 1550,
+      "missingImages": []
+    },
+    {
+      "frame": 1800,
+      "missingImages": []
+    },
+    {
+      "frame": 2660,
+      "missingImages": []
+    },
+    {
+      "frame": 2990,
+      "missingImages": []
+    },
+    {
+      "frame": 3300,
+      "missingImages": []
+    },
+    {
+      "frame": 3520,
+      "missingImages": []
+    },
+    {
+      "frame": 4100,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

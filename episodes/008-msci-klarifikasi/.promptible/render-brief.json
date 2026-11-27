@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "status": "BUILD_AUTHORIZED",
+  "createdAt": "2026-11-25T04:12:25.115Z",
+  "format": "9:16",
+  "dimensions": {
+    "width": 1080,
+    "height": 1920
+  },
+  "background": "clean-dark",
+  "referenceId": "openmontage-claude-pipeline",
+  "referenceVideo": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline.mp4",
+  "referenceSheet": "C:\\veril\\project\\dukun-bursa-reels-engine\\.agents\\skills\\motion-graphics\\assets\\references\\openmontage-claude-pipeline-contact-sheet.jpg",
+  "referenceVideoSha": "3af51afa723465e1a074cacdb6a1a21fcce8d35d769d0d70ddb5e4d102f60a3b",
+  "referenceSheetSha": "6f74e579e0f64c134b546e28c92bcbad9c3c68fa6094055dc4b50fa700a5d7de",
+  "researchManifest": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\008-msci-klarifikasi\\.promptible\\research-manifest.json",
+  "researchManifestSha": "fd232276a23211d615c43b92d619579c996ec59142efc817f682f4fd36c6bad2",
+  "researchMode": "authentic",
+  "visualMode": "logo-system",
+  "product": "MSCI conditional portfolio mechanism",
+  "claimSource": "User narration and verified MSCI proposal",
+  "beat": "Conditional index membership change causes passive portfolio adjustment and may lead to IDR conversion",
+  "requestedDuration": 15,
+  "referenceObservations": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\008-msci-klarifikasi\\.promptible\\reference-observations.md",
+  "referenceObservationsSha": "3507db0e9263bf99922f7bdd218570563a322f8726ca15036890e3dd81e2f7fa",
+  "referenceInspectedAt": "2026-11-25T05:16:58.837Z"
+}

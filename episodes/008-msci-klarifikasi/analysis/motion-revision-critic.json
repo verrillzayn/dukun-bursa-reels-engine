@@ -1,0 +1,56 @@
+﻿{
+    "critic":  "independent",
+    "referenceId":  "openmontage-claude-pipeline",
+    "verdict":  "scoped_review_complete",
+    "deliveryAuthorized":  false,
+    "scope":  "Independent inspection of two 31-frame contact sheets, seven superseding corrected Studio captures, Choreography.tsx timing and Episode.tsx sequence boundaries. No rendered video or continuous playback inspected.",
+    "evidence":  [
+                     "motion-revision-frames/opening-contact.jpg",
+                     "motion-revision-frames/ending-contact.jpg",
+                     "motion-revision-fixes/frame-315.png",
+                     "motion-revision-fixes/frame-480.png",
+                     "motion-revision-fixes/frame-1320.png",
+                     "motion-revision-fixes/frame-1380.png",
+                     "motion-revision-fixes/frame-2805.png",
+                     "motion-revision-fixes/frame-2870.png",
+                     "motion-revision-fixes/frame-3045.png",
+                     "motion-revision-final/frame-1380.png",
+                     "motion-revision-final/frame-3045.png"
+                 ],
+    "scores":  {
+                   "mobile_readability":  8,
+                   "composition":  8,
+                   "motion_causality":  8,
+                   "material_restraint":  9
+               },
+    "hardFailures":  [
+
+                     ],
+    "findings":  [
+                     {
+                         "severity":  "minor",
+                         "issue":  "Mojibake source/date separator visible as Ã‚Â· in corrected captures.",
+                         "frames":  [
+                                        315,
+                                        1320,
+                                        1380,
+                                        2805,
+                                        2870,
+                                        3045
+                                    ],
+                         "action":  "Confirmed plain ASCII | in final Studio frames 1380 and 3045. No mojibake visible in those labels.",
+                         "status":  "resolved"
+                     }
+                 ],
+    "notes":  [
+                  "Corrected frame 315 separates the IHSG heading from the date. Corrected frame 480 removes the obsolete heading while the question takes focus.",
+                  "Corrected primary proposal captures show its complete horizontal title area. Body copy is evidence context, not readable mobile body text; the separate date and proposal-status labels carry the point.",
+                  "Corrected market close captures separate the intraday low from its holding block. Corrected FX capture separates currency cutout, numeric value and currency unit.",
+                  "Sampled visual progression now includes rising and falling holdings, a clarification interrupt, index replication, focus handoffs between low and close, a moving consultation timeline, ownership-to-governance transformation and a closing hope-to-evidence sequence. This materially exceeds an entrance-hold-exit-only design.",
+                  "Source timings contain ongoing meaningful actions spaced roughly every one to two seconds through most reviewed scenes. Short reading holds and the final payoff hold remain appropriate.",
+                  "No material collision or essential text crop observed in the reviewed corrected evidence. Mascot edge cropping reads as intentional framing; full identity logo remains visible.",
+                  "The reform checkmark and \u0027Aturan ditegakkan\u0027 occur in a scene headed \u0027Bukti perbaikan\u0027, within a narration about required evidence. Preserve that context; do not describe this as verified completion of reform.",
+                  "These stills and source timings do not establish motion smoothness, narration alignment, audio continuity or absence of every transient collision. No export approval or user approval is inferred.",
+                  "Existing research/render briefs describe the preserved mechanism sample, not the entire revised episode. No new full-episode research fidelity score or delivery-gate pass is asserted."
+              ]
+}

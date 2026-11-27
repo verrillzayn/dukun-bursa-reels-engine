@@ -1,0 +1,28 @@
+{
+  "audio": {
+    "durationSeconds": 139.52,
+    "durationInFrames": 4186,
+    "fps": 30.0,
+    "sampleRate": 44100,
+    "channels": 1,
+    "sampleWidth": 2,
+    "samples": 6152832
+  },
+  "files": [
+    {
+      "path": "input/01a20dc2-917e-7000-b7cc-d1f935b2d3e8-1795527331470-e7a924ff-e033-41d7-9e43-4de812fe759d-mono.wav",
+      "bytes": 12305708,
+      "sha256": "e48335d26b396cf5df2f976f3e693313d4ab61dcf213ee30cd4c8c7ed0130edf"
+    },
+    {
+      "path": "input/dukun_bursa_msci_klarifikasi_24_november_2026_120detik_alur_materi_dan_sumber.md",
+      "bytes": 15642,
+      "sha256": "3dde2eb3ce214e573ec1d0fe0be507404b846fd14b774ede39aee871b6cee4f8"
+    },
+    {
+      "path": "input/dukun_bursa_msci_klarifikasi_24_november_2026_120detik_transkrip_tanpa_timestamp.txt",
+      "bytes": 1870,
+      "sha256": "deb540132dd4adc3e940dd83ab4c6860b0ca62a8b72c61f5a44790f890ec9b07"
+    }
+  ]
+}

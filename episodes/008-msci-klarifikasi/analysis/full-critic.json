@@ -1,0 +1,23 @@
+{
+  "critic": "independent",
+  "referenceId": "openmontage-claude-pipeline",
+  "scope": "Eleven full-episode Studio sampled stills, approved sample comparison, source notes and composition inspection only",
+  "verdict": "pass",
+  "hardFailures": [],
+  "inspectedFrames": [75, 610, 1110, 1310, 1550, 1800, 2660, 2990, 3300, 3520, 4100],
+  "notes": [
+    "No material text crop, caption collision, missing identity or unreadable dominant value in the inspected frames.",
+    "Frame 1800 retains the conditional membership qualification in neutral paper white. Composition source contains no illustration footer label. The older approved sample comparison still contains the old footer and is not evidence of the revised state.",
+    "Market frames distinguish intraday reversal from the positive closing value. The FX observation retains its date, 11:49 WIB timestamp and intraday qualification. Calendar separates the decision deadline from implementation.",
+    "The editorial insert attributes the MSCI clarification to Bloomberg Technoz. Visible text agrees with the acquired-source notes and does not present a completed downgrade.",
+    "Official MSCI identity, Dukun Bursa logo, supplied rupiah and mascot remain visually intact. No fabricated prices, named issuer holdings or guaranteed outflow are visible.",
+    "The restrained paper, texture, serif hierarchy and physical holding blocks remain consistent with the approved sample. The reference route mechanism is relevant to the retained membership, portfolio and FX section; other scenes use direct editorial explanations.",
+    "Minor optional polish: at frame 4100, the supporting line 'Kepercayaan perlu' crosses the mascot's open hand. It remains readable and does not collide with the dominant BUKTI payoff. No composition change required for this scoped still review."
+  ],
+  "limitations": [
+    "This is a scoped still review, not a scored Stage 7 delivery approval.",
+    "No continuous playback, camera smoothness, transition completeness or audio synchronization was reviewed.",
+    "No candidate MP4 or final export was inspected. Full motion_causality cannot be graded from these stills.",
+    "The retained portfolio and currency mechanism was compared with an older sample still; all revised mechanism end states were not recaptured in this set."
+  ]
+}

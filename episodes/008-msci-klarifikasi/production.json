@@ -1,0 +1,54 @@
+{
+  "stage": "motion-revision-preview",
+  "notes": [
+    "Intake and audio analysis complete (139.52s at 1x). Classified assets and recorded manual_required evidence in assets/asset-plan.md. No implementation or export authorized; waiting on source materials/review.",
+    "Acquired relevant Technoz/official MSCI/OJK evidence plus brand, seven SVGs, currency and paper/grain textures with provenance. Storyboard draft ready for review; surface confirmation and 23 Nov dialogue evidence pending. Audio remains 139.52s at 1x. No implementation/export authorization. See storyboard.md and assets/asset-plan.md.",
+    "Second creative asset audit: acquired official MSCI SVG, high-resolution Technoz identity PNG and small OJK header PNG, recorded uses/resolution limits. Custom membership/portfolio/FX/ownership artwork and marker masks remain planned. 23 Nov dialogue proof still manual_required. No implementation/export approval.",
+    "Revised 13-shot storyboard with confirmed episode 7 background reference, charcoal-to-black tonal falloff and story-related folded paper edge replacing its right strip. Shot staging and transition/hold plan recorded. 23 Nov dialogue proof remains manual_required. Await storyboard review; no implementation/export approval.",
+    "MsciMechanismSample registered, full original audio 139.52s at 1x; active sample 55.4-86.2s. Studio running --no-open at localhost:3000. Build gate passed; targeted lint/editor diagnostics passed. Cached ASR alignment/captions structurally validated, perceptual sync unverified. Relevant scene/transition Studio captures checked. Global tsc blocked by existing episode 6 TextAlign value. Independent scoped still review pending; no export.",
+    "Independent scoped still critic passed with no remaining material issue in inspected frames. Continuous playback and perceptual sync remain unverified. User review pending; Studio remains running, no export.",
+    "Full MsciKlarifikasiReview implemented across original 139.52s audio at 1x. Removed illustration footer, neutral paper qualifier. Eleven Studio stills and independent scoped critic pass; targeted lint and editor diagnostics clean. Global tsc still blocked by existing episode 6 TextAlign. Short opening playback functions; full perceptual sync/motion unverified. Nov 23 original report remains manual_required; no fabricated evidence shown. No export.",
+    "USER REJECTED full-preview motion outside approved sample: repetitive reveal/static long narration/exit feels like PowerPoint. Requests dense evolving object and text choreography across meaningful spoken beats, not literal every word. Preserve 55.4?86.2s sample. Recorded in analysis/motion-revision.md; revision not yet implemented. Prior still review is not motion acceptance.",
+    "Implemented major choreography revision: replaced generic reveal/static chapters with evolving causal object/text scenes, timed to aligned spoken anchors. Approved mechanism unchanged. Targeted lint/editor checks pass, 31 Studio frames plus focused correction captures, independent scoped critic and two technical playback traces reviewed. Full perceptual smoothness/audio sync and user approval remain pending. See analysis/motion-revision-review.md; no export.",
+    "Opening revision: user dislikes ambiguous Indonesia holding-block illustration and its label font/color. Replaced only opening block with sourced IHSG intraday level 5.314,73, bold Arial in paper white, explicit intraday/source labels, rise and fade before clarification. No fabricated chart/ticking values. Other scenes and approved sample unchanged. Four Studio frames, targeted ESLint and editor diagnostics checked; full perceptual playback not repeated. User approval pending.",
+    "User requested carrying the MSCI clarification element from around 9s into the MERAH scene and placing it in the empty lower area. Same element now travels down 370px during 10.8-12.15s, holds below MERAH, and fades 14.25-14.85s before the question. Existing user edits to opening labels/positions preserved. Targeted lint and five Studio captures pass; no full playback or export.",
+    "01:16 user-circled mandate text was crossed by the lingering index-to-fund world connector, not clipped text. Added fade to that connector after camera arrival at local 10.1-10.8s (episode 65.5-66.2s), keeping its travel drawing intact and clearing the later mandate text. Shared Mechanism fixes both full and sample. Targeted ESLint and four Studio captures around arrival and 76-78s pass; no full playback repeated."
+  ],
+  "approvals": [
+    {
+      "scope": "episode-8 background and overall direction; storyboard creation",
+      "userWording": "untuk latar utama, referensi utamanya, itu di episode 7. Dan sisanya, gue setuju aja sih. Coba bikinin storyboard-nya.",
+      "details": "Episode 7 texture/color preferred; explore gradient with black and replace right-side background element. Authorizes storyboard work, not implementation/export."
+    },
+    {
+      "scope": "representative Studio sample implementation only",
+      "userWording": "Oke, coba generate sampelnya. Enggak usah dibuka studio sih, jalanin aja studionya. Nanti gue buka browser sendiri.",
+      "details": "Implement storyboard 6-8; run Studio without opening visible browser. No full episode continuation or export approval."
+    },
+    {
+      "scope": "sample liked; two revisions and full Studio continuation",
+      "userWording": "Untuk sampelnya, tuh gue udah suka. Yang gue kurang suka tuh cuma dua hal: Label ilustrasi tuh gak usah ada; kurang suka warna aksen dari tulisan jika disetujui dan berlaku efektif (warna amber). Gue pengen lo patching kedua hal tersebut dan generate keseluruhan video.",
+      "details": "Authorizes full implementation and the two patches. No explicit render/export wording, following existing project interpretation of generate keseluruhan video."
+    },
+    {
+      "scope": "implement major motion revision outside approved sample",
+      "userWording": "Oke, langsung implementasi.",
+      "details": "Authorizes the revision described in analysis/motion-revision.md. Preserve 55.4-86.2s approved sample. No render/export approval."
+    }
+  ],
+  "feedback": [
+    {
+      "scope": "all full episode visuals except approved 55.4?86.2s sample",
+      "status": "requested_change",
+      "userWording": "Revisi besar-besaran ... selain preview. Banyak animasi diam dan banyak kata-kata yang tidak dianimasikan. Gue pengen animasinya dan elemennya padat, jadi hampir tiap kata ada animasinya, nggak literally tiap kata juga. Animasi reveal lalu ngomong panjang, sedangkan elemen teks dan lain-lainnya diam, lalu exit animation dan reveal animation begitu terus diulang-ulang kayak PowerPoint!! jelek.",
+      "direction": "Dense evolving animation and elements following meaningful spoken anchors; animate important text and causal relationships throughout narration; eliminate repeated reveal-long static hold-exit pattern.",
+      "evidence": "analysis/motion-revision.md"
+    },
+    {
+      "scope": "opening Indonesia holding illustration and its text styling",
+      "status": "requested_change",
+      "userWording": "Gue kurang suka ilustrasi ... yang ada tulisan Indonesia di scene pertama. Gue juga kurang suka font serta warnanya dari text Indonesia nya.",
+      "implementation": "Opening revision: user dislikes ambiguous Indonesia holding-block illustration and its label font/color. Replaced only opening block with sourced IHSG intraday level 5.314,73, bold Arial in paper white, explicit intraday/source labels, rise and fade before clarification. No fabricated chart/ticking values. Other scenes and approved sample unchanged. Four Studio frames, targeted ESLint and editor diagnostics checked; full perceptual playback not repeated. User approval pending."
+    }
+  ]
+}

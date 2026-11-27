@@ -1,0 +1,14 @@
+{
+  "id": "MsciMechanismSample",
+  "results": [
+    {
+      "frame": 1914,
+      "missingImages": []
+    },
+    {
+      "frame": 2400,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

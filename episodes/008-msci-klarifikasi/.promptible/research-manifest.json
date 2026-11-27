@@ -1,0 +1,31 @@
+{
+  "version": 3,
+  "status": "RESEARCH_READY",
+  "createdAt": "2026-11-25T04:12:25.004Z",
+  "cacheKey": "b4cc1880ecbd9d88d43c84b985a35f5cf202a4c08aedbcfb876110908fad6767",
+  "researchMode": "authentic",
+  "visualMode": "logo-system",
+  "product": "MSCI conditional portfolio mechanism",
+  "referenceId": "openmontage-claude-pipeline",
+  "brief": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\008-msci-klarifikasi\\.promptible\\research-brief.md",
+  "briefSha": "e674a0111cad9a1a557c20e6306fb80991d2f97a049dd64bfe2ca4ca1b649d41",
+  "sources": [
+    "https://app2.msci.com/webapp/index_ann/DocGet?format=html&lang=en&pub_key=cOQ9FiTsR0g%3D"
+  ],
+  "logos": [
+    {
+      "kind": "logo",
+      "path": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\008-msci-klarifikasi\\assets\\source\\identity\\msci-official-white.svg",
+      "sha256": "c260c14717ab93c27b01e2a641144faf675290328f3475b6cc3bbdca0e1c59d1",
+      "bytes": 12184
+    }
+  ],
+  "surfaces": [
+    {
+      "kind": "surface",
+      "path": "C:\\veril\\project\\dukun-bursa-reels-engine\\episodes\\008-msci-klarifikasi\\assets\\source\\textures\\Paper003_1K-JPG_Color.jpg",
+      "sha256": "78a89e7a1f0da87ec00bfcd846d9cb9cb84af2180518186d25e9988015b77f9a",
+      "bytes": 116443
+    }
+  ]
+}

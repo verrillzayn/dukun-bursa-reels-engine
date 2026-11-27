@@ -2,6 +2,8 @@
 
 This is a standalone financial education video workspace, not a website project.
 
+- For asset planning/acquisition, use the definition of **aset** in [GLOSSARY.md](GLOSSARY.md) and account for every visual layer in the storyboard.
+
 - For production or video revision, read [.agents/skills/dukun-bursa-production/SKILL.md](.agents/skills/dukun-bursa-production/SKILL.md). Read only relevant references. For engine development, inspect the affected tools/code and use the development skills as needed.
 - Episodes live in `episodes/<slug>/`. Inputs are immutable. The original final narration determines duration and takes precedence over duration limits or timestamps in outlines and other documents. Keep the audio untrimmed at 1x unless the user explicitly requests a change.
 - Save each episode's rendered video under `episodes/<slug>/out/`, beside its `input/` folder. Create `out/` when needed and use the folder for the matching episode.

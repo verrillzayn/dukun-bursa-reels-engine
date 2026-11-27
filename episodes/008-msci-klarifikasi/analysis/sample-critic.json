@@ -1,0 +1,17 @@
+{
+  "critic": "independent",
+  "scope": "Studio sampled stills only",
+  "verdict": "pass",
+  "hardFailures": [],
+  "notes": [
+    "Membership to matching fund adjustment to optional USD conversion reads clearly.",
+    "Conditional footer visible; retained IDR and conditional USD destinations avoid guaranteed outflow.",
+    "Final FX frames have no material title/connector, logo, caption or crop collisions.",
+    "Requested texture and restrained charcoal-to-black background visible without glow.",
+    "Dim outgoing context in transition frame 2400 does not obscure incoming heading."
+  ],
+  "limitations": [
+    "No continuous playback, motion smoothness or audio synchronization check.",
+    "No MP4 candidate or final render delivery approval."
+  ]
+}

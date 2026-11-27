@@ -1,0 +1,22 @@
+{
+  "id": "MsciKlarifikasiReview",
+  "results": [
+    {
+      "frame": 315,
+      "missingImages": []
+    },
+    {
+      "frame": 1380,
+      "missingImages": []
+    },
+    {
+      "frame": 2870,
+      "missingImages": []
+    },
+    {
+      "frame": 3045,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

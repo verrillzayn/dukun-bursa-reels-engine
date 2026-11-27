@@ -1,0 +1,130 @@
+{
+  "id": "MsciKlarifikasiReview",
+  "results": [
+    {
+      "frame": 90,
+      "missingImages": []
+    },
+    {
+      "frame": 210,
+      "missingImages": []
+    },
+    {
+      "frame": 315,
+      "missingImages": []
+    },
+    {
+      "frame": 405,
+      "missingImages": []
+    },
+    {
+      "frame": 480,
+      "missingImages": []
+    },
+    {
+      "frame": 570,
+      "missingImages": []
+    },
+    {
+      "frame": 690,
+      "missingImages": []
+    },
+    {
+      "frame": 810,
+      "missingImages": []
+    },
+    {
+      "frame": 960,
+      "missingImages": []
+    },
+    {
+      "frame": 1140,
+      "missingImages": []
+    },
+    {
+      "frame": 1200,
+      "missingImages": []
+    },
+    {
+      "frame": 1320,
+      "missingImages": []
+    },
+    {
+      "frame": 1380,
+      "missingImages": []
+    },
+    {
+      "frame": 1500,
+      "missingImages": []
+    },
+    {
+      "frame": 1590,
+      "missingImages": []
+    },
+    {
+      "frame": 1690,
+      "missingImages": []
+    },
+    {
+      "frame": 2670,
+      "missingImages": []
+    },
+    {
+      "frame": 2805,
+      "missingImages": []
+    },
+    {
+      "frame": 2870,
+      "missingImages": []
+    },
+    {
+      "frame": 2970,
+      "missingImages": []
+    },
+    {
+      "frame": 3045,
+      "missingImages": []
+    },
+    {
+      "frame": 3135,
+      "missingImages": []
+    },
+    {
+      "frame": 3270,
+      "missingImages": []
+    },
+    {
+      "frame": 3365,
+      "missingImages": []
+    },
+    {
+      "frame": 3500,
+      "missingImages": []
+    },
+    {
+      "frame": 3570,
+      "missingImages": []
+    },
+    {
+      "frame": 3630,
+      "missingImages": []
+    },
+    {
+      "frame": 3740,
+      "missingImages": []
+    },
+    {
+      "frame": 3880,
+      "missingImages": []
+    },
+    {
+      "frame": 4010,
+      "missingImages": []
+    },
+    {
+      "frame": 4110,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}
