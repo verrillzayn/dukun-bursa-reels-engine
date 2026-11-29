@@ -1,0 +1,70 @@
+{
+  "timeline": [
+    {
+      "name": "01 BI, Asia and JISDOR",
+      "start": 0,
+      "duration": 427
+    },
+    {
+      "name": "02 Two pressures",
+      "start": 427,
+      "duration": 251
+    },
+    {
+      "name": "03-05 Investor return and currency conversion",
+      "start": 678,
+      "duration": 1230
+    },
+    {
+      "name": "06 America PCE and growth",
+      "start": 1908,
+      "duration": 496
+    },
+    {
+      "name": "07 Conditional policy gap",
+      "start": 2404,
+      "duration": 323
+    },
+    {
+      "name": "08 Corporate dollar obligations",
+      "start": 2727,
+      "duration": 417
+    },
+    {
+      "name": "09 MSCI conditional conversion",
+      "start": 3144,
+      "duration": 296
+    },
+    {
+      "name": "10 Dollar demand and supply",
+      "start": 3440,
+      "duration": 164
+    },
+    {
+      "name": "11 Export receipts versus conversion",
+      "start": 3604,
+      "duration": 414
+    },
+    {
+      "name": "12 Wangsit",
+      "start": 4018,
+      "duration": 375
+    },
+    {
+      "name": "13 BI next episode",
+      "start": 4393,
+      "duration": 303
+    }
+  ],
+  "durationInFrames": 4696,
+  "assetReferencesChecked": 13,
+  "servedAssets": "byte-identical",
+  "originalInputHashes": "matched all four",
+  "narration": "untrimmed, default 1x",
+  "captionValidation": "317 words, transcript exact, ordered valid timestamps",
+  "previewGenerated": false,
+  "videoExported": false,
+  "layoutReviewed": false,
+  "motionReviewed": false,
+  "perceptualSpeechSync": false
+}

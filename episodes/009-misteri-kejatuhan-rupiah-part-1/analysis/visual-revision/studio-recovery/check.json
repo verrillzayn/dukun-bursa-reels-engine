@@ -1,0 +1,18 @@
+{
+  "id": "RupiahPart1",
+  "results": [
+    {
+      "frame": 60,
+      "missingImages": []
+    },
+    {
+      "frame": 1680,
+      "missingImages": []
+    },
+    {
+      "frame": 3390,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

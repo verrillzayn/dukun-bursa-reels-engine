@@ -1,0 +1,33 @@
+{
+  "audio": {
+    "durationSeconds": 156.52,
+    "durationInFrames": 4696,
+    "fps": 30.0,
+    "sampleRate": 44100,
+    "channels": 1,
+    "sampleWidth": 2,
+    "samples": 6902532
+  },
+  "files": [
+    {
+      "path": "input/01a21b8b-cda0-7001-a755-25f1a647f6d8-1795758640316-e24c3e89-08a8-4d74-b6a8-e6ad29f7d26d-mono.wav",
+      "bytes": 13805108,
+      "sha256": "3a36ed8fe26cb4c7d5af3d23163372d434df17c34cece10df2900c781fbf56c3"
+    },
+    {
+      "path": "input/Deep_Dive_BI_Rate_6_Persen_dan_Rupiah.pdf",
+      "bytes": 567061,
+      "sha256": "936501f24739ac14b265dd357fbea6bfe0633d7641dd1ab8dff17b8238b148cf"
+    },
+    {
+      "path": "input/dukun_bursa_misteri_kejatuhan_rupiah_part_1_120detik_alur_materi_dan_sumber.md",
+      "bytes": 14949,
+      "sha256": "31f168f92394b9f4c8cb8158e50fb5c0403d7c9135370cb7097433d69d98e73f"
+    },
+    {
+      "path": "input/dukun_bursa_misteri_kejatuhan_rupiah_part_1_120detik_transkrip_tanpa_timestamp.txt",
+      "bytes": 2320,
+      "sha256": "a7c872e26fc5f53e1727d3c902062967a224f9b45980d7383fdbb6a8fc6490ee"
+    }
+  ]
+}

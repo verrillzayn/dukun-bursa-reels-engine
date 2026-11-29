@@ -1,0 +1,20 @@
+[
+  {
+    "passage": "hook",
+    "requestedStartSeconds": 3.2,
+    "evidence": "live-hook.png",
+    "scope": "Technical live playback with temporal screenshot checkpoint; no full perceptual audio/motion claim"
+  },
+  {
+    "passage": "fx-camera",
+    "requestedStartSeconds": 48.7,
+    "evidence": "live-fx-camera.png",
+    "scope": "Technical live playback with temporal screenshot checkpoint; no full perceptual audio/motion claim"
+  },
+  {
+    "passage": "source-focus",
+    "requestedStartSeconds": 93.4,
+    "evidence": "live-source-focus.png",
+    "scope": "Technical live playback with temporal screenshot checkpoint; no full perceptual audio/motion claim"
+  }
+]

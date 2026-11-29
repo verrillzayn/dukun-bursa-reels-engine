@@ -1,0 +1,2024 @@
+DUKUN BURSA
+
+DEEP RESEARCH / MONETARY POLICY
+
+
+
+
+BI-Rate Sudah 6%,
+Kenapa Rupiah Justru Semakin
+Terpuruk?
+
+Riset makroekonomi dan pasar keuangan
+
+Rupiah, The Fed, emas, Wall Street, bursa Asia, dan dampaknya terhadap Indonesia
+
+
+
+
+21 bagian · 49 subtopik · grafik · tabel · simulasi · referensi
+
+
+Edisi dokumen dari pembahasan dalam percakapan. Elemen interaktif diadaptasi menjadi
+versi statis. Sitasi dinamis chat yang tidak menampilkan URL lengkap tidak dapat
+dipindahkan sebagai tautan; nama sumber dan URL eksplisit dipertahankan. Data dan klaim
+riset mengikuti naskah sebelumnya dan tidak diverifikasi ulang dalam proses konversi.
+
+
+
+
+27 November 2026 | Materi edukasi pasar keuangan
+DUKUN BURSA | RISET MAKROEKONOMI                              27 NOVEMBER 2026
+
+
+
+Daftar Isi
+
+DEEP DIVE — BI-Rate Sudah 6%, Kenapa Rupiah Justru Semakin Terpuruk?          2
+
+BAGIAN I — Apa yang sebenarnya terjadi pada rupiah setelah BI menaikkan
+  bunga?                                                                3
+
+BAGIAN II — Bagaimana sebenarnya harga rupiah ditentukan?                     5
+
+BAGIAN III — Kenapa bunga BI sebesar 6% ternyata belum cukup menarik?         6
+
+BAGIAN IV — Akar masalah eksternal: Amerika ternyata masih terlalu kuat      10
+
+BAGIAN V — Apakah dolar menguat karena semua investor sedang mencari per-
+  lindungan?                                                              13
+
+BAGIAN VI — Masalah domestik: mengapa rupiah tertinggal dari mata uang Asia? 14
+
+BAGIAN VII — Indonesia masih surplus perdagangan. Kenapa rupiah tetap lemah? 18
+
+BAGIAN VIII — Mengapa emas kembali jatuh ke bawah US$3.500?                  20
+
+BAGIAN IX — Mengapa Nasdaq dan S&P 500 kembali mengalami tekanan?            23
+
+BAGIAN X — Kenapa pasar sempat rebound, tetapi masalahnya belum selesai?     25
+
+BAGIAN XI — Mengapa bursa Asia ikut terseret Wall Street?                    27
+
+BAGIAN XII — Apakah investor sedang beralih ke obligasi dan cash equivalents? 28
+
+BAGIAN XIII — Apa saja yang sebenarnya dilakukan Bank Indonesia?             29
+
+BAGIAN XIV — Dilema Bank Indonesia: menyelamatkan rupiah atau menjaga per-
+  tumbuhan?                                                                32
+
+BAGIAN XV — Apakah rupiah sudah menuju krisis moneter seperti 1998?          34
+
+BAGIAN XVI — Apa dampaknya terhadap masyarakat dan perekonomian Indone-
+  sia?                                                                  35
+
+BAGIAN XVII — Apa dampaknya terhadap IHSG dan obligasi Indonesia?            36
+
+BAGIAN XVIII — Skenario rupiah dan pasar keuangan menuju Desember 2026       38
+
+BAGIAN XIX — Indikator yang harus dipantau untuk mengetahui apakah situasi
+  membaik                                                                  39
+
+BAGIAN XX — Bagaimana menjelaskan seluruh fenomena ini kepada orang awam? 40
+
+BAGIAN XXI — Kesimpulan akhir seluruh riset                                  41
+
+
+
+
+BI-Rate 6% dan Rupiah                                                         1
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+
+DEEP DIVE — BI-Rate Sudah 6%, Kenapa Rupiah Justru Se-
+makin Terpuruk?
+Riset makroekonomi dan pasar keuangan · Jumat, 27 November 2026 · Berdasarkan
+Bank Indonesia, BEA Amerika Serikat, Federal Reserve, IMF, BIS, Reuters, dan
+Bloomberg
+Bro, setelah gue membandingkan perkembangan pasar global dengan data resmi Bank
+Indonesia dan data ekonomi terbaru Amerika, ternyata persoalannya jauh lebih kom-
+pleks daripada sekadar dolar menguat karena The Fed.
+Indonesia sedang menghadapi tekanan dari dua arah sekaligus: kondisi
+moneter global yang semakin tidak bersahabat dan ketidakseimbangan
+permintaan serta penawaran valuta asing di dalam negeri.
+Yang paling menarik, pada Kamis, 26 November 2026, rupiah justru melemah ketika
+mayoritas mata uang Asia menguat. Ini memberikan petunjuk bahwa pelemahan ru-
+piah tidak bisa sepenuhnya dijelaskan oleh kekuatan dolar global.
+Pada saat yang sama, Amerika baru saja merilis data inflasi PCE dan pertumbuhan
+ekonomi yang memperkuat alasan The Fed untuk kembali menaikkan suku bunga.
+Jadi ketika BI menaikkan bunga menjadi 6%, lingkungan ekonomi yang dihadapi Indone-
+sia juga terus berubah.
+Ibarat BI sedang berusaha memperkuat pertahanan, tetapi tekanan dari luar dan dalam
+negeri belum berhenti.
+Kita bedah semuanya dari akar-akarnya, termasuk mengapa emas sempat jatuh men-
+embus US$3.500, Nasdaq dan S&P 500 mengalami koreksi, serta mengapa rebound
+pasar belum tentu menandakan masalah sudah selesai.
+
+Executive summary — Kondisi pasar terbaru
+
+Indikator                                            Nilai Keterangan
+
+BI-Rate                                            6,00% Naik 25 bps pada 18
+                                                         November
+Kurs JISDOR · 26 Nov                            Rp18.390 Rupiah semakin
+                                                         tertekan
+Rupiah spot · 26 Nov                            Rp18.353 Melemah 0,19%
+Titik terlemah intraday ·                       Rp18.397 Rekor terlemah menurut
+26 Nov                                                   Bloomberg
+Inflasi PCE AS · Oktober                            3,8% Tahunan (yoy)
+Core PCE AS · Oktober                               3,3% Target inflasi The Fed:
+                                                         2%
+Pertumbuhan PDB AS ·                                4,3% Annualized, estimasi
+Q3                                                       kedua
+Emas spot · 27 Nov,                         US$3.622,91 Rebound 1,6%
+09.47 WIB
+
+
+
+BI-Rate 6% dan Rupiah                                                              2
+DUKUN BURSA | RISET MAKROEKONOMI                                    27 NOVEMBER 2026
+
+
+Sumber: Bank Indonesia, Bloomberg Technoz, BEA dan Reuters. Waktu pengamatan
+setiap instrumen berbeda; angka tersebut bukan snapshot simultan.
+Ada satu koreksi penting mengenai kronologi pasar: emas memang sempat jatuh di
+bawah US$3.500 pada Rabu, 25 November, tetapi pada Jumat pagi sudah kembali men-
+galami rebound.
+Wall Street sendiri libur pada Kamis, 26 November, karena Thanksgiving. Jadi jangan
+menganggap pergerakan Nasdaq dan S&P 500 pada Rabu sebagai penutupan Kamis
+malam.
+Perbedaan tanggal ini penting kalau nantinya lo menyampaikan analisis kepada audi-
+ens.
+
+
+BAGIAN I — Apa yang sebenarnya terjadi pada rupiah sete-
+lah BI menaikkan bunga?
+1. Data menunjukkan kenaikan BI-Rate belum berhasil membalikkan
+tren rupiah secara berkelanjutan
+Mari kita lihat kurs referensi resmi JISDOR Bank Indonesia.
+Pergerakan USD/IDR sebelum dan sesudah kenaikan BI-Rate
+Semakin tinggi grafik, semakin lemah nilai rupiah terhadap dolar.
+
+
+
+
+                                        JISDOR
+
+18 November — BI menaikkan suku bunga dari 5,75% menjadi 6,00%.
+Sumber: Data resmi JISDOR Bank Indonesia.
+Perhatikan urutannya.
+
+             Tanggal         USD/IDR JISDOR Peristiwa
+
+             17 November           Rp18.264 Sebelum keputusan BI
+             18 November           Rp18.252 BI-Rate naik menjadi 6%
+             20 November           Rp18.278 Tekanan pasar global
+
+
+
+BI-Rate 6% dan Rupiah                                                             3
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+
+               Tanggal       USD/IDR JISDOR Peristiwa
+
+               23 November        Rp18.223 Rupiah sempat pulih
+               24 November        Rp18.204 Pemulihan berlanjut
+               25 November        Rp18.303 Rupiah kembali melemah
+               26 November        Rp18.390 Tekanan semakin berat
+
+
+Dibandingkan dengan tanggal keputusan BI, kurs USD/IDR meningkat sekitar 0,76%
+hingga 26 November.
+Jadi benar, bro. Setelah BI menaikkan bunga, rupiah sempat menguat, tetapi
+penguatan tersebut tidak bertahan.
+Namun, apakah itu membuktikan kebijakan BI gagal?
+Belum tentu.
+Untuk menjawabnya, kita harus memahami bagaimana nilai tukar dan kebijakan mon-
+eter bekerja.
+
+2. Rupiah yang melemah bukan berarti BI tidak melakukan apa-apa
+Bayangkan sebuah mobil sedang melaju menuruni jalan yang sangat curam.
+Pengemudinya menginjak rem.
+Mobil masih bergerak menurun, tetapi lajunya mungkin lebih lambat dibandingkan jika
+rem tidak diinjak.
+Apakah kita bisa langsung menyimpulkan remnya tidak berfungsi hanya karena mobil
+masih bergerak?
+Tidak.
+Analogi ini cukup tepat untuk memahami kenaikan BI-Rate.
+Ada dua situasi:
+Situasi yang benar-benar terjadi: BI menaikkan bunga menjadi 6%, kemudian ru-
+piah melemah.
+Situasi pembanding yang tidak bisa kita amati langsung: bagaimana rupiah
+akan bergerak jika BI tidak menaikkan bunga?
+Bisa saja tanpa kenaikan tersebut rupiah akan melemah lebih dalam. Bisa juga efek
+kebijakannya memang relatif kecil.
+Untuk mengetahuinya, ekonom membutuhkan analisis counterfactual, yaitu estimasi
+mengenai apa yang mungkin terjadi seandainya kebijakan tersebut tidak dilakukan.
+Jadi kesimpulan yang dapat kita ambil saat ini adalah kenaikan 25 bps belum cukup
+untuk mengimbangi seluruh tekanan yang terlihat di pasar valas, bukan bahwa
+kebijakan tersebut pasti tidak memberikan manfaat sama sekali.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                            4
+DUKUN BURSA | RISET MAKROEKONOMI                                   27 NOVEMBER 2026
+
+
+
+BAGIAN II — Bagaimana sebenarnya harga rupiah diten-
+tukan?
+3. Rupiah adalah barang yang memiliki harga di pasar valuta asing
+Kita mulai dari nol agar orang yang belum pernah belajar ekonomi bisa mengikuti.
+Bayangkan lo punya uang rupiah, tetapi ingin membeli barang dari Amerika yang harus
+dibayar menggunakan dolar.
+Lo perlu menukarkan rupiah menjadi dolar.
+Kalau banyak perusahaan dan investor melakukan hal serupa, permintaan dolar
+meningkat.
+Sementara itu, ada pihak lain yang memiliki dolar dan ingin menukarkannya menjadi
+rupiah.
+Contohnya eksportir Indonesia yang menerima pembayaran dari luar negeri atau in-
+vestor asing yang ingin membeli obligasi Indonesia.
+Dua kelompok tersebut bertemu di pasar valuta asing.
+Siapa yang membeli dan menjual dolar di Indonesia?
+
+Permintaan dolar                            Penawaran dolar
+
+Importir membayar barang luar negeri.       Eksportir menukarkan pendapatan
+                                            ekspor.
+Perusahaan melunasi utang USD.              Investor asing membeli aset Indonesia.
+Investor mengonversi hasil penjualan        Penerimaan valas dan intervensi spot BI.
+aset rupiah.
+
+
+↓
+Kurs USD/IDR
+Terbentuk melalui keseimbangan permintaan dan penawaran serta ekspektasi pelaku
+pasar.
+Ketika permintaan dolar meningkat lebih cepat dibandingkan penawarannya, harga
+dolar dalam rupiah cenderung naik.
+Misalnya dari Rp18.000 menjadi Rp18.400 per dolar.
+Artinya orang Indonesia membutuhkan lebih banyak rupiah untuk memperoleh satu
+dolar.
+Rupiah mengalami depresiasi.
+
+Apakah BI yang menentukan harga dolar?
+Tidak secara langsung seperti menetapkan harga suatu barang.
+Indonesia menggunakan sistem nilai tukar mengambang dengan kebijakan stabilisasi
+oleh bank sentral. BI dapat memengaruhi permintaan, penawaran, dan ekspektasi di
+
+
+BI-Rate 6% dan Rupiah                                                                  5
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+pasar valas, tetapi tidak menetapkan bahwa setiap hari satu dolar wajib berharga pada
+angka tertentu.
+Inilah mengapa BI-Rate dan USD/IDR merupakan dua variabel berbeda.
+BI memiliki kendali lebih langsung terhadap suku bunga kebijakannya daripada ter-
+hadap harga rupiah di pasar global.
+
+4. Lalu kenapa menaikkan suku bunga biasanya membantu mata
+uang?
+Karena kenaikan bunga dapat meningkatkan daya tarik relatif menyimpan atau meng-
+investasikan dana dalam mata uang tersebut.
+Bayangkan investor memiliki Rp1 miliar.
+Dia mempunyai pilihan menyimpan uang di bank, membeli obligasi pemerintah, mem-
+beli saham, atau menukarkan uangnya menjadi dolar untuk berinvestasi di Amerika.
+Kalau imbal hasil instrumen rupiah meningkat, dengan faktor lain tetap, dia memiliki
+insentif lebih besar untuk mempertahankan rupiah.
+Investor asing juga bisa tertarik menukarkan dolar menjadi rupiah untuk membeli aset
+Indonesia.
+Selain itu, suku bunga yang lebih tinggi dapat memperlambat permintaan kredit dan
+konsumsi, termasuk sebagian permintaan terhadap barang impor.
+Dengan demikian, tekanan permintaan valas dapat berkurang melalui jalur ekonomi
+riil.
+    Visualisasi kebijakan moneter kontraktif (versi statis): Pengetatan
+    moneter → kondisi pasar uang lebih ketat dan suku bunga naik → per-
+    mintaan investasi berkurang → permintaan agregat bergeser turun → output
+    dan tekanan harga jangka pendek berpotensi menurun.
+Visualisasi di atas menggambarkan pengetatan moneter dan pengaruhnya terhadap
+investasi serta permintaan agregat dalam model ekonomi sederhana. Dalam praktik
+BI, kebijakan dijalankan melalui pengelolaan suku bunga dan likuiditas, bukan semata-
+mata mengurangi jumlah uang beredar secara mekanis.
+Masalahnya adalah semua mekanisme tersebut membutuhkan kondisi pen-
+dukung.
+Kalau pada saat yang sama investor memperkirakan rupiah akan terus melemah, ke-
+naikan bunga saja belum tentu cukup menarik mereka untuk membeli rupiah.
+
+
+BAGIAN III — Kenapa bunga BI sebesar 6% ternyata belum
+cukup menarik?
+5. Investor asing tidak hanya melihat besarnya bunga
+Ini menurut gue konsep paling penting dalam seluruh pembahasan kita.
+Bagi investor Indonesia, obligasi pemerintah dengan yield 7–8% mungkin terlihat
+menarik.
+
+BI-Rate 6% dan Rupiah                                                              6
+DUKUN BURSA | RISET MAKROEKONOMI                                         27 NOVEMBER 2026
+
+
+Tetapi bagi investor Amerika, ada pertanyaan tambahan:
+Berapa keuntungan yang akan gue peroleh setelah seluruh rupiah tersebut
+ditukarkan kembali menjadi dolar?
+Bayangkan seorang fund manager Amerika mempunyai US$1 juta.
+Dia mempertimbangkan dua pilihan.
+
+Investasi di Amerika                            Investasi di Indonesia
+
+US Treasury 10 tahun                            SBN acuan 10 tahun
+4,85%                                           7,73%
+Berdenominasi USD, tanpa risiko konversi        Yield lebih tinggi, tetapi investor
+rupiah bagi investor Amerika.                   menghadapi risiko perubahan kurs
+                                                USD/IDR.
+
+
+Yield Treasury resmi 25 November dan yield SBN berdasarkan laporan Bloomberg 26
+November. Waktu pengamatan tidak identik.
+Selisih yield nominal kedua instrumen tersebut sekitar:
+
+
+                               7,73% − 4,85% = 2,88%
+
+Atau 288 basis poin.
+Selisih imbal hasil ini disebut yield spread.
+Sekilas, obligasi Indonesia terlihat lebih menarik.
+Tetapi sekarang kita masukkan risiko rupiah.
+
+Simulasi: bagaimana jika rupiah terus melemah?
+Misalnya investor tersebut benar-benar memperoleh total return 7,73% dalam rupiah
+selama satu tahun.
+Saat awal investasi, kurs USD/IDR adalah Rp18.000.
+Dia menukarkan US$1 juta dan memperoleh Rp18 miliar.
+Setelah satu tahun, nilai investasinya menjadi:
+
+
+                                  Rp18 miliar × 1,0773
+
+
+
+                                   = Rp19,3914 miliar
+
+Tetapi apabila kurs pada akhir periode menjadi Rp19.500 per dolar, nilai investasi sete-
+lah ditukar kembali ke USD adalah:
+
+                                   Rp19.391.400.000
+                                         19.500
+
+BI-Rate 6% dan Rupiah                                                                  7
+DUKUN BURSA | RISET MAKROEKONOMI                                   27 NOVEMBER 2026
+
+
+
+
+                                     ≈ US$994.431
+
+Investor tersebut malah mengalami kerugian sekitar 0,56% dalam USD, meskipun
+memperoleh return positif sebesar 7,73% dalam rupiah.
+Sekarang bandingkan dengan investasi Amerika yang diasumsikan memberikan return
+USD 4,85%.
+Perbedaannya sangat besar.
+Simulasi return investor asing di Indonesia
+Modal awal US$1 juta, kurs masuk Rp18.000, asumsi return rupiah 7,73% dan return
+alternatif USD 4,85% selama satu tahun.
+
+                Parameter / hasil                        Nilai default
+
+                Kurs USD/IDR saat investasi dicairkan      Rp19.500
+                Return investasi Indonesia dalam USD         −0,56%
+                Nilai akhir                              US$994.431
+                Return alternatif Amerika                    +4,85%
+                Nilai akhir alternatif                  US$1.048.500
+
+
+Selisih return Indonesia terhadap Amerika: −5,41 poin persentase.
+Simulasi mengabaikan pajak, hedging, biaya transaksi, dan perubahan harga obligasi.
+Yield obligasi 10 tahun tidak menjamin total return satu tahun sebesar angka yang
+sama.
+Dalam simulasi tersebut, USD/IDR hanya perlu naik sekitar 2,75% selama setahun agar
+keunggulan return nominal Indonesia terhadap Amerika hilang.
+Inilah alasan kenapa investor asing belum tentu tertarik hanya karena bunga Indonesia
+naik.
+Imbal hasil tinggi tidak selalu berarti investasi lebih menarik jika risiko mata
+uangnya juga tinggi.
+
+6. Investor melihat suku bunga relatif, bukan suku bunga Indonesia
+sendirian
+Sekarang kita bandingkan kebijakan moneter BI dan The Fed.
+Per 27 November 2026:
+  • BI-Rate: 6,00%.
+  • Fed Funds Target: 3,75–4,00%.
+The Fed masih mempertahankan target tersebut berdasarkan keputusan FOMC Okto-
+ber.
+Dengan menggunakan titik tengah Fed Funds Target, yaitu 3,875%, selisih suku bunga
+kebijakan saat ini adalah 212,5 bps.
+
+
+BI-Rate 6% dan Rupiah                                                              8
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+Tetapi bagaimana jika The Fed kembali menaikkan bunga?
+
+           Skenario                     Target bunga Fed Selisih BI–Fed*
+
+           Kondisi sekarang                  3,75–4,00%        212,5 bps
+           Fed naik 25 bps                   4,00–4,25%        187,5 bps
+           Fed naik 50 bps                   4,25–4,50%        162,5 bps
+           Fed naik kumulatif 75 bps         4,50–4,75%        137,5 bps
+           Fed naik kumulatif 100 bps        4,75–5,00%        112,5 bps
+
+
+Asumsi BI-Rate tetap 6%, menggunakan titik tengah target Fed. Seluruh kenaikan Fed
+di tabel merupakan simulasi, bukan keputusan resmi.
+
+
+
+
+                              Selisih suku bunga BI–Fed
+
+Ada fakta matematis yang sangat menarik.
+Kalau The Fed menaikkan bunga 25 bps pada Desember dan BI mempertahankan 6%,
+selisih suku bunga kembali menjadi 187,5 bps.
+Itu persis sama dengan selisih sebelum BI menaikkan bunga pada 18 Novem-
+ber.
+Artinya, dalam skenario tersebut, tambahan selisih suku bunga yang diciptakan BI bisa
+segera tergerus kembali.
+Namun selisih suku bunga kebijakan ini bukan keuntungan investasi yang bisa langsung
+diperoleh. Investor membandingkan instrumen yang benar-benar dapat mereka beli,
+termasuk yield, tenor, risiko, serta biaya hedging.
+
+7. Pasar keuangan bergerak berdasarkan masa depan
+Ini alasan berikutnya mengapa kenaikan BI-Rate tidak otomatis membuat rupiah men-
+guat.
+Investor tidak hanya bertanya berapa bunga hari ini.
+Mereka juga memperkirakan:
+Berapa bunga tiga bulan lagi? Enam bulan lagi? Apakah The Fed masih akan
+menaikkan bunga? Apakah rupiah akan kembali melemah? Apakah BI mampu
+
+BI-Rate 6% dan Rupiah                                                              9
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+mempertahankan stabilitas nilai tukar?
+Karena itu, pasar bisa mulai membeli dolar sebelum The Fed benar-benar
+menaikkan suku bunganya.
+Kita menyebut proses tersebut sebagai pricing in, yakni memasukkan ekspektasi atas
+peristiwa masa depan ke dalam harga saat ini.
+Kalau pasar sudah mengantisipasi BI akan naik 25 bps, maka ketika keputusan itu
+diumumkan, efek positifnya bisa relatif terbatas.
+Sebaliknya, munculnya data inflasi Amerika yang lebih tinggi setelah keputusan BI da-
+pat membuat pasar kembali mengubah ekspektasi.
+BI menaikkan bunga pada 18 November, tetapi data ekonomi Amerika terus
+berubah setelahnya.
+Dan kita baru mendapatkan salah satu data paling penting pada 25 November.
+
+
+BAGIAN IV — Akar masalah eksternal: Amerika ternyata
+masih terlalu kuat
+8. Data inflasi terbaru Amerika memperkuat posisi hawkish The Fed
+Pada Rabu, 25 November 2026, Bureau of Economic Analysis (BEA) merilis data Per-
+sonal Consumption Expenditures atau PCE untuk Oktober.
+PCE penting karena merupakan ukuran inflasi yang menjadi acuan target jangka pan-
+jang Federal Reserve.
+Berikut hasilnya.
+Inflasi Amerika · Oktober 2026
+
+                        Indikator          Oktober September
+
+                        Headline PCE yoy     3,8%        3,6%
+                        Core PCE yoy         3,3%        3,1%
+                        Target Fed            2%          2%
+
+
+Sumber: data resmi BEA dan pidato pejabat Fed yang membahas data September.
+Target 2% berlaku untuk headline PCE; core PCE digunakan untuk membaca tekanan
+inflasi mendasar.
+Kenaikan PCE tahunan dari 3,6% menjadi 3,8% menunjukkan proses pengembalian
+inflasi menuju target 2% belum berjalan sesuai harapan.
+Core PCE juga meningkat menjadi 3,3%.
+Core PCE adalah ukuran inflasi yang tidak memasukkan makanan dan energi, karena
+kedua komponen tersebut sering mengalami perubahan harga yang sangat volatil.
+Kalau inflasi inti tetap tinggi, bank sentral perlu mempertimbangkan apakah tekanan
+harga sudah lebih persisten.
+
+
+BI-Rate 6% dan Rupiah                                                             10
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+
+
+                                      Inflasi PCE
+
+
+Tetapi ada detail yang perlu diperhatikan
+Secara bulanan, headline PCE Oktober naik 0,3%, lebih rendah daripada September
+yang naik 0,5%.
+Core PCE Oktober juga naik 0,3%.
+Artinya momentum headline PCE bulanan melambat, tetapi angka tahunannya masih
+meningkat.
+Kedua hal itu bisa terjadi bersamaan karena perhitungan bulanan dan tahunan meng-
+gunakan periode pembanding berbeda.
+Jadi kurang tepat kalau kita mengatakan seluruh indikator inflasi terus mengalami ak-
+selerasi tanpa pengecualian.
+Kesimpulan yang lebih akurat adalah inflasi Amerika masih persisten dan
+belum kembali mendekati target The Fed secara meyakinkan.
+
+9. Ekonomi Amerika juga tumbuh jauh lebih kuat daripada estimasi
+awal
+Pada hari yang sama, BEA merilis estimasi kedua pertumbuhan ekonomi AS untuk kuar-
+tal III 2026.
+Pertumbuhan PDB riil Amerika — annualized
+
+
+
+
+                                   Pertumbuhan PDB
+
+
+
+BI-Rate 6% dan Rupiah                                                             11
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+Sumber: BEA, rilis 25 November 2026.
+Pertumbuhan Q3 direvisi dari 3,4% menjadi 4,3% annualized.
+Apa artinya annualized?
+Amerika mengukur pertumbuhan kuartalan dengan mengannualisasi lajunya. Angka
+4,3% tersebut menggambarkan pertumbuhan tahunan seandainya laju pertumbuhan
+kuartal itu terus berlangsung selama empat kuartal.
+Jadi kita tidak boleh langsung membandingkan 4,3% tersebut dengan pertumbuhan
+Indonesia 5,47% yoy, karena basis perhitungannya berbeda.
+Mengapa data ini penting bagi The Fed?
+Karena ekonomi yang masih kuat memberikan ruang bagi bank sentral untuk menge-
+tatkan kebijakan tanpa langsung menghadapi tekanan resesi yang besar.
+Tetapi tetap ada nuansa: data BEA menunjukkan konsumsi riil Oktober relatif stagnan
+dibandingkan September. Jadi pertumbuhan Q3 yang tinggi bukan jaminan ekonomi
+AS akan terus tumbuh sama kuatnya pada Q4.
+
+10. Mengapa berita ekonomi Amerika yang bagus justru bisa menjadi
+berita buruk bagi saham?
+Ini fenomena yang sering disebut:
+Good news is bad news.
+Bayangkan investor sebelumnya berharap The Fed segera berhenti menaikkan suku
+bunga.
+Kemudian muncul data:
+Pertumbuhan ekonomi lebih tinggi daripada estimasi, inflasi masih berada di atas tar-
+get, dan kebutuhan pengetatan belum hilang.
+Investor mungkin menyimpulkan The Fed mempunyai alasan untuk mempertahankan
+bunga tinggi lebih lama.
+Akibatnya, mereka harus mengevaluasi ulang harga saham, emas, obligasi, dan mata
+uang.
+    Inflasi AS persisten + ekonomi relatif kuat
+    ↓
+    Ekspektasi kenaikan bunga The Fed menguat
+    ↓
+    Biaya pendanaan dan tingkat diskonto berpotensi meningkat / Daya tarik
+    relatif aset berbunga USD berpotensi meningkat
+    ↓
+    Tekanan terhadap saham, emas, dan mata uang emerging markets
+Alur transmisi yang mungkin terjadi, bukan aturan bahwa seluruh aset pasti bergerak
+searah.
+
+
+BI-Rate 6% dan Rupiah                                                             12
+DUKUN BURSA | RISET MAKROEKONOMI                                27 NOVEMBER 2026
+
+
+Penelitian IMF tahun 2023 menemukan bahwa berita mengenai aktivitas ekonomi serta
+kebijakan moneter AS dapat menimbulkan dampak signifikan terhadap pasar negara
+berkembang, baik melalui perubahan ekspektasi suku bunga maupun perubahan sel-
+era risiko investor.
+Dengan kata lain, Indonesia tidak harus menunggu The Fed menaikkan bunga secara
+resmi untuk mulai merasakan dampaknya.
+
+
+BAGIAN V — Apakah dolar menguat karena semua investor
+sedang mencari perlindungan?
+11. Kenapa dolar mempunyai posisi yang sangat istimewa?
+Amerika berbeda dari banyak negara lain karena mata uangnya digunakan secara luas
+di seluruh dunia.
+Dolar digunakan untuk perdagangan internasional, pembayaran komoditas, pinjaman
+lintas negara, cadangan devisa, serta berbagai transaksi pasar keuangan.
+Bahkan ketika dua perusahaan bukan berasal dari Amerika, mereka tetap bisa meng-
+gunakan USD untuk menyelesaikan transaksi.
+Karena itu, ketika terjadi ketidakpastian global, permintaan dolar dapat meningkat
+melalui dua mekanisme berbeda.
+Pertama, dolar sebagai aset perlindungan. Investor mencari instrumen seperti
+Treasury dan surat utang jangka pendek pemerintah AS.
+Kedua, dolar sebagai kebutuhan pembayaran. Perusahaan dan lembaga keuan-
+gan membutuhkan dolar untuk melunasi utang, memenuhi margin, melakukan hedg-
+ing, serta membiayai perdagangan.
+Jadi orang membeli dolar bukan hanya karena berharap kurs dolar naik.
+Sebagian memang membutuhkannya untuk memenuhi kewajiban.
+
+12. Apa yang ditunjukkan Dollar Index sekarang?
+Dollar Index atau DXY merupakan indeks yang mengukur kekuatan dolar terhadap sek-
+eranjang enam mata uang utama, termasuk euro, yen Jepang, dan pound sterling.
+DXY tidak memasukkan rupiah. Namun indeks tersebut berguna untuk mengetahui
+apakah dolar sedang mengalami penguatan secara luas terhadap mata uang utama
+dunia.
+Menurut laporan pasar Reuters yang diterbitkan pada 27 November, DXY berada di
+sekitar 103,8 dan telah naik sekitar 1,8% sepanjang November, menuju penguatan
+bulanan ketiga secara berturut-turut.
+Tetapi reli dolar sempat tertahan menjelang Thanksgiving pada 26 November, antara
+lain karena penurunan yield Treasury.
+Nah, justru di sini muncul temuan yang menurut gue paling penting.
+Dolar tidak sedang menguat terhadap semua mata uang setiap saat, tetapi
+rupiah tetap mencatat pelemahan.
+
+
+BI-Rate 6% dan Rupiah                                                          13
+DUKUN BURSA | RISET MAKROEKONOMI                                27 NOVEMBER 2026
+
+
+Ini mengindikasikan bahwa kita harus mencari faktor domestik tambahan, bukan
+berhenti pada narasi DXY.
+
+13. Kenapa negara berkembang lebih rentan terhadap dolar kuat?
+IMF dalam riset mengenai dampak penguatan dolar menemukan bahwa kenaikan nilai
+dolar AS sebesar 10%, yang berkaitan dengan faktor pasar keuangan global, diasosi-
+asikan dengan penurunan output ekonomi negara berkembang sekitar 1,9% setelah
+satu tahun.
+Dampaknya juga cenderung bertahan lebih lama dibandingkan pada negara maju.
+Jangan langsung menggunakan angka itu untuk memprediksi pertumbuhan Indonesia.
+Itu hasil estimasi lintas negara dengan asumsi tertentu.
+Namun mekanismenya penting.
+Negara berkembang sering menghadapi keterbatasan pembiayaan dalam mata
+uangnya sendiri. Sebagian perusahaan memperoleh pendanaan dari luar negeri
+dalam USD.
+Ketika dolar menguat, beban kewajiban dalam mata uang domestik meningkat jika
+tidak terlindung nilai.
+Selain itu, investor internasional yang mengukur kekayaannya dalam dolar dapat men-
+galami penurunan nilai portofolio emerging markets akibat perubahan kurs.
+Kondisi tersebut dapat memperburuk selera risiko dan memperketat pembiayaan.
+BIS menyebut mekanisme yang berkaitan dengan neraca investor dan peminjam ini
+sebagai bagian dari financial channel of exchange rates.
+Jadi penguatan dolar bukan hanya masalah harga barang impor. Ia juga merupakan
+persoalan stabilitas neraca keuangan dan akses terhadap modal.
+
+
+BAGIAN VI — Masalah domestik: mengapa rupiah terting-
+gal dari mata uang Asia?
+Sekarang kita masuk ke inti persoalan Indonesia.
+Gue menemukan keterangan dari BI pada 26 November yang secara langsung mem-
+bahas tekanan terhadap rupiah.
+Menurut Kepala Departemen Pengelolaan Moneter dan Aset Sekuritas BI, Erwin Gu-
+nawan Hutapea, pelemahan rupiah dipengaruhi oleh risiko global, meningkatnya ek-
+spektasi kenaikan bunga AS, kekhawatiran terhadap potensi reklasifikasi pasar saham
+Indonesia, serta meningkatnya kebutuhan valas korporasi menjelang akhir bulan.
+Gubernur BI Destry Damayanti juga menyoroti faktor-faktor tersebut dalam keteran-
+gannya pada hari yang sama.
+Kita bedah satu per satu.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                           14
+DUKUN BURSA | RISET MAKROEKONOMI                                    27 NOVEMBER 2026
+
+
+14. Faktor domestik pertama: perusahaan sedang membutuhkan
+dolar menjelang akhir bulan
+Ini faktor yang sering tidak diperhatikan investor retail.
+Bayangkan perusahaan Indonesia yang mengimpor mesin dari Amerika.
+Kontrak pembeliannya mengharuskan pembayaran US$10 juta pada akhir November.
+Perusahaan memperoleh pendapatannya dalam rupiah.
+Maka perusahaan harus memperoleh dolar untuk memenuhi kewajiban tersebut.
+Sekarang bayangkan ribuan perusahaan mempunyai jadwal pembayaran yang
+berdekatan.
+Sebagian harus membayar impor bahan baku.
+Sebagian membayar bunga pinjaman luar negeri.
+Sebagian menyelesaikan kontrak dagang, pembayaran jasa, dan kewajiban lainnya.
+Permintaan terhadap valas bisa meningkat secara bersamaan.
+Fenomena ini sering disebut month-end dollar demand.
+
+Apakah perusahaan tersebut akan berhenti membeli dolar karena BI menaikkan
+bunga?
+Belum tentu.
+Kalau perusahaan wajib membayar pemasok US$10 juta besok, ia tetap perlu
+memenuhi pembayaran tersebut.
+Kenaikan BI-Rate 25 bps tidak menghapus kewajiban kepada pemasok.
+Inilah perbedaan dua jenis permintaan dolar.
+
+Permintaan investasi                          Permintaan kebutuhan riil
+
+Didorong keputusan alokasi modal              Didorong kewajiban pembayaran
+Bisa relatif sensitif terhadap yield          Bisa kurang sensitif terhadap bunga
+                                              dalam jangka pendek
+Investor bisa memilih menunggu                Pembayaran kontraktual belum tentu bisa
+                                              ditunda
+Dipengaruhi selera risiko                     Dipengaruhi impor, utang, dan kebutuhan
+                                              bisnis
+
+
+BI bisa meningkatkan daya tarik aset rupiah, tetapi belum tentu dapat langsung men-
+gurangi kebutuhan dolar perusahaan yang sudah jatuh tempo.
+Menurut gue, inilah salah satu penjelasan paling masuk akal mengenai kenapa rupiah
+masih melemah meskipun BI sudah menaikkan bunga.
+Dan yang membedakan faktor ini dengan dugaan lain adalah BI sendiri mengonfir-
+masi meningkatnya kebutuhan valas korporasi menjelang akhir November.
+
+
+
+BI-Rate 6% dan Rupiah                                                               15
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+Meski demikian, belum tersedia data transaksi terperinci yang memungkinkan kita
+menghitung berapa rupiah pelemahan kurs disebabkan khusus oleh kebutuhan akhir
+bulan.
+
+15. Faktor domestik kedua: arus keluar investasi saham
+Bayangkan sebuah fund manager asing memiliki saham perusahaan Indonesia senilai
+Rp1 triliun.
+Karena ingin mengurangi risiko, dia menjual sebagian sahamnya.
+Dana hasil penjualan awalnya berupa rupiah.
+Kalau fund tersebut kemudian ingin memindahkan modalnya ke Amerika, ia akan men-
+jual rupiah dan membeli dolar.
+Proses ini dapat menambah tekanan terhadap USD/IDR.
+    Investor asing menjual saham Indonesia
+    ↓
+    Menerima dana hasil penjualan dalam rupiah
+    ↓
+    Tetap di Indonesia — Kas rupiah, SBN, SRBI, atau saham lain
+    Konversi ke dolar — Dapat menambah tekanan terhadap rupiah
+Perhatikan percabangan terakhir.
+Net sell asing di pasar saham tidak otomatis berarti seluruh uang hasil pen-
+jualan langsung keluar dari Indonesia.
+Sebagian dana bisa tetap disimpan dalam rupiah atau dialihkan ke obligasi pemerintah
+dan instrumen pasar uang.
+Tetapi jika hasil penjualan dikonversi menjadi USD, tekanan terhadap rupiah dapat
+meningkat.
+
+Bagaimana dengan faktor MSCI?
+Gue perlu memasukkannya secara singkat karena dalam kasus pelemahan rupiah kali
+ini, BI secara eksplisit menyebutnya sebagai salah satu faktor.
+MSCI telah membuka konsultasi mengenai kemungkinan perubahan klasifikasi Indone-
+sia dari Emerging Market menjadi Standalone Market. Keputusan akhirnya belum
+dibuat dan dijadwalkan paling lambat 30 Juni 2027.
+Ketidakpastian tersebut dapat menyebabkan sebagian investor mengurangi exposure
+terhadap saham Indonesia lebih awal.
+Namun kekhawatiran tersebut tidak boleh disamakan dengan kepastian seluruh dana
+asing akan keluar.
+Dan masalah kepercayaan investor terhadap kualitas pasar modal juga tidak bisa dis-
+elesaikan hanya dengan menaikkan BI-Rate.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                            16
+DUKUN BURSA | RISET MAKROEKONOMI                                    27 NOVEMBER 2026
+
+
+16. Faktor domestik ketiga: premi risiko Indonesia
+Nah, ini temuan yang sangat menarik dari perdagangan 26 November.
+Berdasarkan Bloomberg:
+Pasar obligasi Indonesia · 26 November 2026
+
+            Indikator                         Nilai Perubahan
+
+            Yield SUN 2 tahun               6,97% Naik 6,2 bps
+            Yield SUN 5 tahun               7,61% Naik 7 bps
+            Yield SUN acuan 10 tahun        7,73% Naik 1,2 bps
+            CDS Indonesia 5 tahun       107,9 bps Premi CDS meningkat
+
+
+Sumber: Bloomberg Technoz, 26 November.
+Yield obligasi domestik naik bersamaan dengan pelemahan rupiah dan meningkatnya
+premi CDS.
+Ini menunjukkan investor tidak hanya mengevaluasi suku bunga acuan, tetapi juga
+kompensasi atas risiko memegang aset Indonesia.
+
+Apa itu risk premium?
+Risk premium adalah tambahan imbal hasil yang diminta investor untuk menanggung
+risiko tertentu.
+Misalnya:
+Obligasi yang dianggap relatif aman memberikan yield 4,85%.
+Investor menilai obligasi lain mempunyai risiko tambahan.
+Dia meminta kompensasi lebih tinggi, misalnya 7,73%.
+Tambahan tersebut dapat berkaitan dengan risiko kredit, mata uang, inflasi, likuiditas,
+dan berbagai faktor lain.
+Kalau persepsi risiko memburuk, investor dapat meminta yield lebih tinggi lagi.
+Kenaikan bunga BI mungkin membantu daya tarik instrumen rupiah. Tetapi kalau premi
+risiko yang diminta investor meningkat lebih cepat, keuntungan relatif dari kenaikan
+tersebut dapat tergerus.
+
+Apa itu CDS?
+CDS merupakan singkatan dari Credit Default Swap.
+Secara sederhana, CDS adalah kontrak perlindungan terhadap peristiwa kredit tertentu,
+termasuk gagal bayar, sesuai ketentuan kontrak.
+Bayangkan investor memiliki obligasi negara senilai US$10 juta dan ingin melindungi
+dirinya terhadap risiko kredit tertentu.
+Dia membeli proteksi CDS dari pihak lain dengan membayar premi.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                               17
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+Jika spread CDS sebesar 107,9 bps, ekuivalen premi tahunannya secara sederhana
+sekitar 1,079% dari nilai nosional.
+Untuk US$10 juta:
+
+
+                            US$10.000.000 × 1,079%
+
+
+
+                                  = US$107.900
+
+Ini hanya ilustrasi ekuivalen premi. Kontrak CDS aktual dapat menggunakan kupon
+standar, pembayaran di muka, serta ketentuan lain.
+Ketika spread CDS meningkat, pasar pada umumnya meminta kompensasi lebih tinggi
+atas risiko kredit dan faktor terkait.
+Tetapi CDS 107,9 bps bukan berarti probabilitas gagal bayar Indonesia sebe-
+sar 1,079%. Untuk mengestimasi probabilitas gagal bayar dibutuhkan model, asumsi
+recovery rate, dan faktor lain.
+Kenaikan CDS merupakan indikator yang perlu diperhatikan, tetapi bukan bukti otoma-
+tis Indonesia akan mengalami gagal bayar.
+
+
+BAGIAN VII — Indonesia masih surplus perdagangan. Ke-
+napa rupiah tetap lemah?
+17. Surplus perdagangan tidak sama dengan surplus seluruh kebu-
+tuhan dolar
+Banyak investor berpikir:
+    Kalau Indonesia lebih banyak ekspor daripada impor, bukankah jumlah dolar
+    yang masuk seharusnya lebih besar sehingga rupiah menguat?
+Pertanyaan ini bagus.
+Tetapi perdagangan barang hanya merupakan satu bagian dari transaksi Indonesia den-
+gan dunia.
+Untuk memahami keseluruhannya, kita harus mempelajari Neraca Pembayaran In-
+donesia (NPI) atau Balance of Payments.
+Neraca pembayaran mencatat berbagai transaksi ekonomi antara penduduk Indonesia
+dan luar negeri.
+Ada dua komponen besar yang penting dalam pembahasan ini.
+Transaksi berjalan (current account): perdagangan barang, jasa, pendapatan
+primer seperti bunga dan dividen investasi, serta pendapatan sekunder seperti trans-
+fer tertentu.
+Transaksi modal dan finansial: investasi langsung, investasi portofolio, pinjaman,
+serta berbagai transaksi finansial lainnya.
+
+
+
+BI-Rate 6% dan Rupiah                                                            18
+DUKUN BURSA | RISET MAKROEKONOMI                                   27 NOVEMBER 2026
+
+
+Jadi sebuah negara bisa mencatat surplus perdagangan barang, tetapi masih men-
+galami defisit transaksi berjalan karena pembayaran jasa, bunga, atau pendapatan
+investasi kepada luar negeri cukup besar.
+
+18. Apa yang ditunjukkan data Indonesia terbaru?
+Pada 20 November 2026, BI merilis data Neraca Pembayaran Indonesia untuk Q3.
+Neraca Pembayaran Indonesia
+Satuan: US$ miliar
+
+
+
+
+                            Neraca Pembayaran Indonesia
+
+
+              Indikator                                            Nilai
+
+              Defisit transaksi berjalan Q3                     US$2 M
+                                                          0,5% dari PDB
+              Surplus transaksi modal dan finansial Q3        US$2,1 M
+
+
+M = miliar. Sumber: Bank Indonesia, laporan NPI Q3 2026.
+Data tersebut memberikan kabar yang relatif positif.
+Defisit transaksi berjalan menyempit drastis dari US$12,6 miliar pada Q2 menjadi US$2
+miliar pada Q3.
+Neraca pembayaran keseluruhan juga kembali mencatat surplus kecil.
+Tetapi ada catatan penting: investasi portofolio pada Q3 masih mencatat defisit.
+Jadi meskipun fundamental eksternal secara keseluruhan membaik, arus investasi fi-
+nansial tetap menghadapi tekanan.
+Selain itu, angka neraca pembayaran Q3 menggambarkan kondisi sampai September.
+Angka tersebut belum mencakup seluruh dinamika pasar November.
+
+19. Eksportir menerima dolar belum tentu langsung menjual dolar
+Misalnya perusahaan Indonesia mengekspor batu bara senilai US$100 juta.
+Secara ekonomi, perusahaan memperoleh pendapatan valuta asing.
+
+
+BI-Rate 6% dan Rupiah                                                              19
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+Namun perusahaan belum tentu langsung menukarkan seluruh US$100 juta tersebut
+menjadi rupiah.
+Sebagian mungkin dibutuhkan untuk membayar pinjaman USD, membeli mesin impor,
+memenuhi kewajiban operasional, atau disimpan sesuai ketentuan pengelolaan devisa
+yang berlaku.
+Karena itu, surplus ekspor tidak selalu menghasilkan penawaran dolar spot
+dalam jumlah dan waktu yang identik.
+Inilah perbedaan antara:
+  • Penerimaan devisa.
+  • Kepemilikan devisa.
+  • Konversi devisa menjadi rupiah.
+Surplus perdagangan membantu ketahanan eksternal, tetapi pergerakan kurs harian
+juga bergantung pada kapan transaksi valas dilakukan.
+
+20. Kenapa ada inflow asing tetapi rupiah masih melemah?
+Ini juga benar-benar terjadi dalam data Indonesia.
+Menurut laporan BI pada 18 November, aliran investasi portofolio Q4 hingga 16 Novem-
+ber mencatat net inflow sekitar US$4,8 miliar, meskipun saham mengalami arus keluar
+sekitar US$900 juta. Pemasukan antara lain ditopang penerbitan surat utang global pe-
+merintah dan investasi SBN.
+Gubernur BI juga melaporkan adanya lebih dari US$1 miliar arus masuk yang dikaitkan
+dengan kebijakan insentif lindung nilai selama November.
+Angka tersebut tidak boleh langsung dijumlahkan karena periode dan cakupannya
+berbeda, serta mungkin bertumpang tindih.
+Kenapa rupiah masih lemah?
+Karena arus modal masuk hanyalah salah satu sumber penawaran valas.
+Pada saat yang sama, terdapat kebutuhan impor, pembayaran utang, transaksi korpo-
+rasi, serta kemungkinan konversi dana hasil penjualan aset.
+Kalau permintaan dolar meningkat lebih besar daripada tambahan penawarannya pada
+saat tertentu, kurs tetap dapat melemah.
+Adanya inflow tidak sama dengan tidak adanya tekanan terhadap rupiah.
+
+
+BAGIAN VIII — Mengapa emas kembali jatuh ke bawah
+US$3.500?
+Bro, ini juga perlu dibahas secara mendalam karena banyak orang beranggapan bahwa
+ketika inflasi tinggi, emas seharusnya otomatis naik.
+Padahal hubungan emas dengan inflasi tidak sesederhana itu.
+
+21. Apa yang sebenarnya terjadi pada emas pekan ini?
+Perjalanan emas internasional
+
+BI-Rate 6% dan Rupiah                                                             20
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+
+Tanggal                     Harga                       Keterangan
+
+25 Nov — Rabu               Di bawah US$3.500           Sempat jatuh menembus
+                                                        level psikologis tersebut,
+                                                        mencapai titik terendah
+                                                        dalam lebih dari setahun.
+26 Nov — Kamis              US$3.566,99                 Emas spot masih
+                                                        menghadapi tekanan
+                                                        ekspektasi kenaikan
+                                                        bunga.
+27 Nov — Jumat              US$3.622,91                 Rebound 1,6%. Snapshot
+                                                        pukul 09.47 WIB.
+
+
+Sumber: Reuters, laporan emas 25–27 November 2026. Angka merupakan snapshot
+pada waktu berbeda.
+Jadi emas memang mengalami tekanan signifikan, tetapi juga memperlihatkan pemuli-
+han sementara.
+
+22. Masalah pertama: emas tidak memberikan bunga
+Bayangkan lo mempunyai US$100.000.
+Lo dapat menggunakan uang tersebut untuk membeli emas atau surat utang pemerin-
+tah Amerika.
+Emas tidak membayarkan kupon.
+Sementara instrumen pemerintah AS jangka pendek saat ini menawarkan yield yang
+cukup menarik.
+Data resmi US Treasury menunjukkan yield tenor tiga bulan pada 25 November sebesar
+4,34% secara tahunan.
+Kalau investor memegang emas, dia mengandalkan kenaikan harga emas untuk mem-
+peroleh keuntungan, setelah memperhitungkan biaya.
+Kalau investor memegang Treasury Bill, dia dapat memperoleh imbal hasil berdasarkan
+ketentuan instrumen tanpa harus berharap harga emas naik.
+Keuntungan alternatif yang dikorbankan ketika memilih emas disebut opportunity cost.
+Ketika suku bunga tinggi, opportunity cost memegang emas dapat meningkat.
+Itulah sebabnya emas bisa mendapat tekanan meskipun inflasi masih tinggi.
+
+23. Masalah kedua: yang penting bukan hanya suku bunga nominal,
+tetapi suku bunga riil
+Suku bunga riil merupakan suku bunga yang memperhitungkan inflasi.
+Secara sederhana:
+
+
+             Suku bunga riil ≈ Suku bunga nominal − Ekspektasi inflasi
+
+BI-Rate 6% dan Rupiah                                                            21
+DUKUN BURSA | RISET MAKROEKONOMI                                       27 NOVEMBER 2026
+
+
+Misalnya investor memperoleh bunga nominal 5%.
+Jika inflasi yang diharapkan sebesar 3%, bunga riilnya kira-kira 2%.
+Tetapi jika inflasi yang diharapkan sebesar 6%, bunga riilnya menjadi sekitar negatif
+1%.
+Emas sering menjadi lebih menarik ketika investor mengkhawatirkan penurunan daya
+beli uang dan imbal hasil riil instrumen berbunga rendah.
+Sebaliknya, ketika imbal hasil riil meningkat, emas dapat kehilangan sebagian daya
+tarik relatifnya.
+World Gold Council menggunakan faktor suku bunga dan kurs sebagai bagian dari
+model untuk menjelaskan perubahan harga emas, bersama faktor risiko, pertumbuhan
+ekonomi, dan momentum pasar.
+Namun satu hal penting: gue tidak menemukan bukti bahwa seluruh penurunan
+emas pada 25 November disebabkan kenaikan real yield pada sesi tersebut.
+Harga emas juga dipengaruhi penyesuaian posisi, ekspektasi kebijakan berikutnya, per-
+mintaan fisik, serta arus investasi.
+Jadi penjelasan opportunity cost merupakan mekanisme ekonomi yang relevan, bukan
+atribusi tunggal seluruh koreksi.
+
+24. Masalah ketiga: harga emas internasional dihitung dalam dolar
+Ketika dolar menguat, emas yang dihargai dalam USD dapat menjadi lebih mahal bagi
+investor yang menggunakan mata uang lain.
+Misalnya investor Indonesia ingin membeli satu troy ounce emas.
+Kalau kurs USD/IDR meningkat, dia membutuhkan lebih banyak rupiah meskipun harga
+emas dalam USD tidak berubah.
+Ini juga menjelaskan mengapa harga emas di Indonesia bisa tidak turun sebesar emas
+internasional.
+
+Simulasi harga emas dalam rupiah
+Kita gunakan harga emas murni internasional tanpa memasukkan premium produk,
+biaya produksi, pajak, dan spread.
+Kalkulator harga dasar emas dalam rupiah
+
+                  Parameter                             Nilai default
+
+                  Harga emas dunia per troy ounce         US$3.500
+                  Kurs USD/IDR                            Rp18.390
+                  Estimasi nilai dasar emas per gram Rp2.069.383
+
+
+Harga dunia × kurs ÷ 31,1034768 gram
+Ini bukan harga jual atau buyback Antam, UBS, maupun merek emas lainnya.
+Misalnya harga emas internasional turun 5%, tetapi USD/IDR naik 5%.
+
+BI-Rate 6% dan Rupiah                                                               22
+DUKUN BURSA | RISET MAKROEKONOMI                                    27 NOVEMBER 2026
+
+
+Perubahan harga dasar emas dalam rupiah:
+
+
+                               (1 − 0,05)(1 + 0,05) − 1
+
+
+                                     = −0,25%
+
+Emas dunia turun 5%, tetapi nilai dasarnya dalam rupiah hanya turun sekitar 0,25%.
+Jadi bagi investor Indonesia, analisis emas harus memperhitungkan dua variabel
+sekaligus: harga emas internasional dan nilai tukar rupiah.
+
+
+BAGIAN IX — Mengapa Nasdaq dan S&P 500 kembali men-
+galami tekanan?
+25. Ada tiga guncangan yang sedang dihadapi Wall Street
+Berdasarkan laporan Reuters sepanjang 24–26 November, pasar saham Amerika meng-
+hadapi kombinasi ketidakpastian suku bunga, kekhawatiran terhadap sektor AI, serta
+perkembangan usulan tarif perdagangan AS.
+Ketiganya mempunyai mekanisme berbeda.
+
+Guncangan pertama: suku bunga tinggi
+Ketika membeli saham, investor pada dasarnya membeli hak atas manfaat ekonomi
+perusahaan pada masa mendatang.
+Namun uang yang akan diterima sepuluh tahun lagi tidak mempunyai nilai yang sama
+dengan uang yang tersedia sekarang.
+Karena itu investor menggunakan tingkat diskonto.
+Semakin tinggi tingkat diskonto, semakin kecil nilai sekarang dari arus kas masa depan,
+dengan asumsi arus kasnya tetap.
+Misalnya sebuah perusahaan diperkirakan menghasilkan keuntungan Rp1 triliun sepu-
+luh tahun lagi.
+
+                          Tingkat diskonto   Nilai sekarang
+
+                          6%                 Rp558,4 miliar
+                          8%                 Rp463,2 miliar
+                          10%                Rp385,5 miliar
+                          12%                Rp322,0 miliar
+
+
+Simulasi satu arus kas pada tahun kesepuluh. Bukan estimasi valuasi perusahaan ter-
+tentu.
+Perusahaan tersebut masih diperkirakan menghasilkan uang dalam jumlah sama.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                               23
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+
+
+                                     Nilai sekarang
+
+
+Tetapi nilainya hari ini berubah karena investor meminta tingkat pengembalian lebih
+tinggi.
+Inilah alasan saham pertumbuhan yang mengandalkan laba besar di masa depan relatif
+sensitif terhadap kenaikan tingkat diskonto.
+
+Guncangan kedua: ketidakpastian bisnis AI
+Selama beberapa tahun terakhir, banyak investor mengalokasikan modal besar pada
+perusahaan yang berkaitan dengan kecerdasan buatan.
+Mereka mengharapkan pertumbuhan pendapatan yang signifikan dari GPU, data cen-
+ter, cloud computing, semikonduktor, serta infrastruktur pendukung.
+Tetapi ketika biaya investasi semakin besar, pasar mulai mempertanyakan apakah pen-
+dapatan yang dihasilkan akan cukup untuk menutup seluruh biaya tersebut.
+Bayangkan perusahaan menghabiskan US$100 miliar untuk membangun infrastruktur
+AI.
+Perusahaan masih harus menanggung biaya listrik, pemeliharaan, depresiasi perangkat,
+bunga pinjaman, dan pembaruan teknologi.
+Kalau pendapatan aktual tidak tumbuh secepat proyeksi, keuntungan ekonominya bisa
+jauh di bawah ekspektasi.
+Ini tidak berarti AI merupakan teknologi yang gagal.
+Teknologinya bisa berhasil, sementara harga saham perusahaan terkait se-
+belumnya sudah terlalu mahal.
+Dua hal tersebut harus dipisahkan.
+
+Guncangan ketiga: ketidakpastian tarif perdagangan
+Reuters melaporkan usulan tarif baru Amerika turut menekan pasar pada 25 November.
+Tarif adalah pungutan atas barang impor.
+Kalau biaya barang impor meningkat, perusahaan dapat menyerap biaya tambahan
+tersebut atau meneruskannya kepada konsumen.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                           24
+DUKUN BURSA | RISET MAKROEKONOMI                                      27 NOVEMBER 2026
+
+
+Akibatnya bisa muncul kombinasi tekanan terhadap margin perusahaan, daya beli
+masyarakat, dan inflasi.
+Bagi The Fed, situasi ini menjadi rumit. Jika inflasi akibat tarif semakin persisten, bank
+sentral mungkin memiliki alasan tambahan untuk mempertahankan kebijakan ketat.
+Namun tarif juga dapat mengurangi aktivitas perdagangan serta pertumbuhan
+ekonomi.
+Jadi dampaknya tidak hanya melalui inflasi, tetapi juga melalui ketidakpastian laba
+perusahaan dan aktivitas ekonomi.
+Perlu diingat bahwa usulan tarif yang diberitakan belum otomatis berarti selu-
+ruh tarif sudah berlaku efektif dengan besaran yang sama.
+
+26. Kenapa Nasdaq lebih rentan dibandingkan Dow Jones?
+Komposisi indeks menjadi jawabannya.
+Nasdaq Composite mempunyai eksposur yang besar terhadap perusahaan teknologi
+dan perusahaan pertumbuhan.
+Dow Jones Industrial Average mempunyai komposisi berbeda dan menggunakan
+metode pembobotan berdasarkan harga saham.
+Sementara S&P 500 mencakup perusahaan besar Amerika dari berbagai sektor, den-
+gan pembobotan yang terutama berdasarkan kapitalisasi pasar yang disesuaikan den-
+gan saham free float.
+Artinya, ketika saham teknologi besar turun, dampaknya terhadap Nasdaq dan S&P
+500 bisa signifikan.
+Pada 25 November, Reuters melaporkan:
+
+                                 Indeks      Perubahan
+
+                                 Nasdaq          −0,6%
+                                 S&P 500         −0,3%
+                                 Dow Jones       +0,3%
+
+
+Perubahan penutupan 25 November 2026, dibulatkan.
+Yang menarik, Nasdaq sempat jatuh lebih dari 4% pada awal sesi, tetapi berhasil me-
+mangkas sebagian besar penurunannya menjelang penutupan.
+Ini membawa kita pada pembahasan berikutnya.
+
+
+BAGIAN X — Kenapa pasar sempat rebound, tetapi masalah-
+nya belum selesai?
+27. Apa yang dimaksud rebound?
+Rebound adalah pemulihan harga setelah sebelumnya mengalami penurunan.
+Namun rebound bisa terjadi karena berbagai alasan.
+
+BI-Rate 6% dan Rupiah                                                                  25
+DUKUN BURSA | RISET MAKROEKONOMI                                     27 NOVEMBER 2026
+
+
+Investor mungkin kembali membeli karena valuasi dianggap lebih menarik.
+Trader yang sebelumnya mengambil posisi short mungkin menutup posisinya.
+Sebagian investor bisa melakukan rebalancing.
+Atau tekanan jual sementara berkurang.
+Semua mekanisme itu bisa mendorong harga naik tanpa mengharuskan persoalan fun-
+damental selesai sepenuhnya.
+
+Rebound dan recovery berbeda
+
+Rebound                                       Fundamental recovery
+
+Harga pulih setelah jatuh                     Prospek ekonomi atau bisnis benar-benar
+                                              membaik
+Bisa berlangsung singkat                      Berpotensi lebih berkelanjutan
+Dapat berasal dari bargain hunting            Didukung perbaikan laba, risiko, atau
+                                              kebijakan
+Belum membuktikan tren berubah                Memerlukan konfirmasi dari
+                                              perkembangan fundamental
+
+
+Sebagai contoh, bayangkan saham turun dari Rp1.000 menjadi Rp600.
+Kemudian naik menjadi Rp660.
+Harga memang rebound 10%.
+Tetapi saham tersebut masih berada 34% di bawah harga awal.
+
+
+
+
+                                     Ilustrasi rebound
+
+Ilustrasi harga aset: rebound 10% setelah penurunan 40% masih menyisakan kerugian
+34% terhadap harga awal.
+Dalam kondisi November sekarang, aktivitas pembelian setelah koreksi dapat terjadi
+bersamaan dengan inflasi yang masih tinggi, kebijakan moneter ketat, serta ketidak-
+pastian bisnis AI.
+Karena itu, kenaikan harga sementara belum menjadi bukti bahwa seluruh faktor terse-
+but sudah terselesaikan.
+
+BI-Rate 6% dan Rupiah                                                                 26
+DUKUN BURSA | RISET MAKROEKONOMI                                    27 NOVEMBER 2026
+
+
+Namun kita juga tidak boleh langsung menyebut setiap rebound sebagai dead cat
+bounce. Untuk menyatakan bahwa pemulihan pasti gagal, dibutuhkan perkembangan
+harga dan fundamental berikutnya.
+
+
+BAGIAN XI — Mengapa bursa Asia ikut terseret Wall Street?
+28. Pasar saham global saling terhubung
+Bayangkan sebuah manajer investasi internasional memiliki portofolio saham Amerika,
+Jepang, Korea Selatan, Taiwan, dan Indonesia.
+Jika saham Amerika turun tajam, total risiko portofolionya bisa meningkat.
+Manajer investasi tersebut mungkin mengurangi eksposur di beberapa negara sekali-
+gus untuk menyesuaikan batas risiko.
+Jadi saham Indonesia bisa mengalami tekanan walaupun perusahaan-perusahaan In-
+donesia tersebut tidak memiliki hubungan bisnis langsung dengan penyebab kejatuhan
+awal di Amerika.
+Mekanisme penularan ini disebut financial contagion.
+Ada juga jalur fundamental.
+Perusahaan semikonduktor Korea Selatan, Taiwan, dan Jepang merupakan bagian dari
+rantai pasok teknologi global.
+Kalau investor mengurangi ekspektasi terhadap kebutuhan chip dan pembangunan
+data center, prospek perusahaan dalam rantai pasok tersebut juga dapat ikut dievalu-
+asi ulang.
+Karena itu, koreksi saham AI Amerika bisa menjalar ke Asia melalui jalur perdagangan,
+ekspektasi laba, dan alokasi portofolio.
+
+29. Tetapi sekarang bursa Asia juga mulai menunjukkan rebound
+Pada perdagangan pagi Jumat, 27 November, Associated Press melaporkan:
+
+                    Indeks                  Perubahan       Level
+
+                    Nikkei 225 · Jepang        +0,7% 57.919,30
+                    KOSPI · Korea Selatan      +2,2%    4.812,65
+
+
+Snapshot perdagangan pagi 27 November, bukan penutupan.
+Namun indeks saham Asia-Pasifik di luar Jepang masih mengalami penurunan sekitar
+8,2% sepanjang November berdasarkan laporan Reuters pada Jumat pagi, meskipun
+mulai pulih secara mingguan.
+Jadi gambaran yang lebih tepat adalah pasar Asia mengalami tekanan signifikan sepa-
+njang November, kemudian mulai menunjukkan pemulihan menjelang akhir pekan.
+Bukan seluruh bursa Asia masih jatuh tanpa henti pada hari ini.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                             27
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+Kenapa IHSG bisa naik sementara rupiah melemah?
+Ini juga menarik.
+IHSG pada Kamis, 26 November, ditutup menguat sekitar 0,86% menjadi 5.242,17,
+berdasarkan laporan riset pasar yang dipublikasikan pada Jumat.
+Namun pada hari yang sama rupiah tetap melemah.
+Tidak ada kontradiksi di sini.
+IHSG dibentuk oleh transaksi saham, sedangkan USD/IDR dibentuk oleh transaksi val-
+uta asing.
+Investor domestik bisa membeli saham sehingga IHSG naik, sementara importir dan
+perusahaan meningkatkan pembelian USD sehingga rupiah melemah.
+Kenaikan IHSG bukan bukti otomatis bahwa arus dolar masuk ke Indonesia.
+Begitu juga pelemahan rupiah tidak otomatis membuat IHSG harus turun setiap hari.
+
+
+BAGIAN XII — Apakah investor sedang beralih ke obligasi
+dan cash equivalents?
+30. Kita harus melihat data Treasury, bukan sekadar berasumsi
+Ini berkaitan dengan pembahasan kita sebelumnya tentang kejatuhan berbagai aset
+secara bersamaan.
+Perhatikan data resmi US Treasury berikut.
+
+                    Tanggal       Treasury 2 tahun Treasury 10 tahun
+
+                    19 November              4,76%            5,04%
+                    20 November              4,63%            4,92%
+                    23 November              4,63%            4,92%
+                    24 November              4,63%            4,91%
+                    25 November              4,61%            4,85%
+
+
+
+
+                                  US Treasury 2Y dan 10Y
+
+
+
+BI-Rate 6% dan Rupiah                                                          28
+DUKUN BURSA | RISET MAKROEKONOMI                                    27 NOVEMBER 2026
+
+
+Sumber: US Department of the Treasury, Daily Treasury Par Yield Curve Rates.
+Nah, ada temuan yang sangat menarik.
+Yield Treasury justru turun selama periode aksi jual saham tersebut.
+Kalau yield turun, harga obligasi kupon tetap secara umum naik.
+Ini menunjukkan bahwa meskipun The Fed diperkirakan hawkish, pasar obligasi juga
+sedang mempertimbangkan risiko perlambatan pertumbuhan dan kebutuhan perlin-
+dungan.
+Artinya, terlalu sederhana mengatakan seluruh koreksi terjadi karena yield Treasury
+selalu naik.
+Ada perbedaan antara:
+Tingkat yield yang masih tinggi secara absolut: Treasury 10 tahun masih sekitar
+4,85%.
+Perubahan yield dalam beberapa hari terakhir: turun dari 5,04% menjadi 4,85%.
+Kedua kondisi tersebut dapat terjadi bersamaan.
+Yield yang masih tinggi mempertahankan daya tarik relatif aset berbunga, sementara
+penurunannya menunjukkan adanya perubahan permintaan dan ekspektasi pasar.
+
+31. Apakah semua investor berarti sedang memegang kas?
+Belum bisa disimpulkan.
+Penguatan Treasury menunjukkan adanya repricing pada aset pemerintah Amerika.
+Tetapi Treasury 10 tahun bukan cash equivalent karena memiliki risiko perubahan harga
+yang cukup signifikan.
+Untuk membuktikan perpindahan dana ke kas, kita perlu melihat data money market
+funds, saldo kas portofolio, instrumen Treasury Bills, serta redemption berbagai produk
+investasi.
+Dalam riset ini, gue belum memperoleh data arus dana lintas aset yang cukup
+lengkap dan seragam waktunya untuk menyimpulkan bahwa seluruh investor sedang
+memindahkan uang ke kas.
+Interpretasi yang lebih tepat adalah:
+Pasar sedang mengurangi sebagian eksposur risiko, sementara investor
+memiliki pilihan instrumen berbunga yang relatif menarik untuk menunggu
+perkembangan berikutnya.
+
+
+BAGIAN XIII — Apa saja yang sebenarnya dilakukan Bank
+Indonesia?
+BI tidak hanya mengandalkan kenaikan suku bunga.
+Dalam keputusan RDG 18 November, BI mengumumkan bauran berbagai kebijakan
+untuk memperkuat stabilitas rupiah sekaligus menjaga penyaluran kredit ke sektor riil.
+
+
+
+BI-Rate 6% dan Rupiah                                                               29
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+Mari kita bedah instrumennya.
+
+32. BI-Rate, Deposit Facility, dan Lending Facility
+Struktur suku bunga kebijakan BI
+
+
+
+
+                          Struktur suku bunga kebijakan BI
+
+Ketiganya naik 25 bps berdasarkan keputusan RDG 18 November 2026.
+BI-Rate 6% adalah suku bunga kebijakan yang menjadi sinyal arah moneter.
+Deposit Facility 5,25% berkaitan dengan fasilitas penempatan dana jangka pendek
+perbankan di BI.
+Lending Facility 6,75% berkaitan dengan fasilitas pendanaan jangka pendek dari BI
+kepada bank yang memenuhi ketentuan.
+Kenaikan ketiganya membantu mengarahkan kondisi pasar uang menjadi lebih ketat.
+Namun transmisi ke bunga deposito dan kredit perbankan tidak selalu langsung atau
+satu banding satu.
+Penelitian BI Institute juga menemukan bahwa transmisi suku bunga kebijakan ke suku
+bunga komersial Indonesia cenderung lambat dan asimetris.
+Karena itu, keputusan bunga pada 18 November belum tentu langsung mengubah selu-
+ruh perilaku kredit, konsumsi, dan investasi hanya dalam sembilan hari.
+Pasar valas memang dapat bereaksi sangat cepat terhadap pengumuman, tetapi
+dampak ekonomi riil biasanya membutuhkan waktu lebih panjang.
+
+33. Intervensi pasar spot
+Pasar spot merupakan pasar pertukaran mata uang dengan penyelesaian sesuai kon-
+vensi transaksi spot.
+Jika permintaan dolar sangat besar, BI dapat menjual dolar dan membeli rupiah untuk
+membantu menjaga keteraturan pasar.
+Contohnya secara sederhana:
+    Permintaan dolar meningkat tajam
+    ↓
+    BI melakukan intervensi dengan menjual USD
+
+
+
+BI-Rate 6% dan Rupiah                                                           30
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+    ↓
+    Penawaran USD bertambah, tekanan kurs berpotensi berkurang
+Namun intervensi spot dapat menggunakan cadangan devisa dan memengaruhi likuid-
+itas rupiah.
+BI harus mempertimbangkan efektivitas dan keberlanjutannya.
+Tidak masuk akal jika sebuah bank sentral terus menjual cadangan devisa tanpa batas
+hanya untuk mempertahankan satu angka kurs tertentu.
+
+34. Intervensi NDF
+NDF adalah Non-Deliverable Forward.
+Instrumen ini memungkinkan pihak-pihak membuat kontrak berdasarkan kurs masa
+depan, dengan penyelesaian berupa selisih nilai kontrak tanpa pertukaran penuh kedua
+mata uang yang mendasarinya.
+Untuk NDF USD/IDR di pasar offshore, penyelesaian umumnya dilakukan dalam USD.
+Misalnya kontrak menggunakan kurs Rp18.300 per dolar.
+Saat jatuh tempo, kurs referensi berbeda dari angka kontrak.
+Pihak-pihak kemudian menyelesaikan selisih berdasarkan formula dan nilai nosional
+yang disepakati.
+NDF dapat digunakan untuk hedging atau pengambilan eksposur terhadap perubahan
+kurs.
+BI menggunakan operasi NDF offshore untuk membantu stabilisasi dan mengelola
+tekanan pasar di luar negeri.
+Namun kontrak NDF tidak otomatis memenuhi kebutuhan dolar fisik perusahaan yang
+harus membayar barang impor.
+
+35. Intervensi DNDF
+DNDF merupakan singkatan dari Domestic Non-Deliverable Forward.
+Prinsipnya serupa dengan NDF, tetapi instrumen ini diselenggarakan di pasar domestik
+dan penyelesaian selisih kontraknya menggunakan rupiah sesuai ketentuan.
+Tujuannya membantu pelaku pasar mengelola risiko nilai tukar.
+Bayangkan investor asing membeli obligasi Indonesia dan khawatir rupiah melemah.
+Dia bisa menggunakan instrumen hedging untuk mengurangi risiko tersebut.
+Jika biaya hedging lebih terjangkau, investasi Indonesia berpotensi menjadi lebih
+menarik.
+Dalam RDG November, BI meningkatkan insentif pengurangan premi DNDF tertentu
+dari 40% menjadi 45% untuk tenor enam bulan, dan dari 45% menjadi 50% untuk
+tenor 12 bulan, melalui skema yang ditetapkan BI.
+Ini menunjukkan BI mencoba menarik dan mempertahankan modal bukan hanya den-
+gan meningkatkan yield, tetapi juga dengan mengurangi hambatan lindung nilai.
+
+BI-Rate 6% dan Rupiah                                                            31
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+36. Pembelian SBN di pasar sekunder
+Ketika pasar obligasi menghadapi tekanan jual yang besar, BI juga dapat melakukan
+transaksi SBN di pasar sekunder sesuai kebijakan dan mandatnya.
+Pembelian obligasi dapat membantu likuiditas pasar dan mengurangi tekanan kenaikan
+yield yang berlebihan.
+Tetapi ada trade-off.
+Kenaikan BI-Rate bertujuan memperketat kondisi moneter, sementara pembelian SBN
+dapat menambah likuiditas rupiah.
+Keduanya dapat tetap dijalankan bersama apabila target dan pengelolaan likuiditasnya
+dibedakan.
+BI dapat melakukan operasi moneter untuk mengelola dampak likuiditas dari berbagai
+transaksi tersebut.
+Inilah alasan kebijakan bank sentral disebut policy mix atau bauran kebijakan, bukan
+satu instrumen tunggal.
+
+37. Mengapa BI tetap memberikan insentif likuiditas ketika sedang
+menaikkan bunga?
+Ini kelihatannya bertentangan, tetapi sebenarnya mempunyai tujuan yang berbeda.
+BI memperketat kebijakan moneter untuk stabilitas rupiah dan inflasi.
+Pada saat yang sama, BI berusaha menjaga agar kredit kepada sektor produktif tidak
+mengalami hambatan berlebihan.
+Salah satu instrumennya adalah Kebijakan Insentif Likuiditas Makroprudensial
+(KLM).
+Dalam keputusan November, BI mempersiapkan optimalisasi financing channel KLM
+dengan batas insentif paling tinggi 3% dari DPK, berlaku mulai 1 Desember 2026, untuk
+mendukung pembiayaan sektor yang ditetapkan.
+Intinya, bank yang memenuhi kriteria penyaluran pembiayaan dapat memperoleh in-
+sentif likuiditas sesuai ketentuan.
+Ini bukan berarti BI membatalkan kenaikan bunga.
+BI sedang mencoba melakukan dua pekerjaan sekaligus:
+Menjaga stabilitas moneter dengan kebijakan suku bunga, sambil menjaga
+intermediasi perbankan melalui kebijakan makroprudensial.
+Tantangannya adalah memastikan kedua kebijakan tersebut saling mendukung dan
+tidak menimbulkan ketidakseimbangan baru.
+
+
+BAGIAN XIV — Dilema Bank Indonesia: menyelamatkan ru-
+piah atau menjaga pertumbuhan?
+
+
+
+
+BI-Rate 6% dan Rupiah                                                             32
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+38. Kenapa BI tidak langsung menaikkan bunga menjadi 8% atau 10%?
+Kalau menaikkan bunga bisa membantu memperkuat rupiah, kenapa BI tidak
+menaikkan bunga setinggi mungkin?
+Karena suku bunga mempunyai konsekuensi terhadap seluruh perekonomian.
+Misalnya BI menaikkan bunga secara agresif.
+Perbankan bisa meningkatkan bunga deposito untuk mempertahankan dana nasabah.
+Biaya pendanaan bank meningkat.
+Sebagian bunga kredit dapat ikut naik.
+Perusahaan harus menanggung biaya pinjaman yang lebih besar.
+Rumah tangga mungkin menunda pembelian rumah, kendaraan, atau barang lain yang
+menggunakan kredit.
+Investasi dan ekspansi bisnis berpotensi melambat.
+BI menaikkan suku bunga secara agresif
+↓
+
+Potensi manfaat                            Potensi biaya
+
+Daya tarik aset rupiah meningkat.          Pembiayaan menjadi lebih mahal.
+Ekspektasi inflasi lebih terkendali.       Konsumsi dan investasi melambat.
+Tekanan kurs berpotensi berkurang.         Risiko kredit bermasalah meningkat.
+
+
+Suku bunga yang terlalu tinggi bahkan dapat menciptakan kekhawatiran baru terhadap
+pertumbuhan dan kesehatan sektor korporasi.
+Kalau investor melihat risiko ekonomi domestik meningkat, efek positif bunga terhadap
+mata uang bisa berkurang.
+Jadi BI harus mencari tingkat pengetatan yang cukup untuk menjaga stabilitas tanpa
+menciptakan kerusakan ekonomi yang berlebihan.
+
+39. Apa yang terjadi kalau BI menahan bunga sementara The Fed terus
+naik?
+Dalam skenario itu, selisih nominal suku bunga berpotensi menyempit.
+Sebagian investor dapat menilai aset Indonesia kurang menarik secara relatif.
+Kalau kondisi kurs juga tidak stabil, tekanan tambahan dapat muncul.
+Namun BI tidak wajib mengikuti The Fed pada setiap pertemuan.
+BI bisa menggunakan cadangan devisa, instrumen pasar uang, hedging, intervensi,
+dan komunikasi kebijakan.
+Keputusan akhirnya harus mempertimbangkan inflasi Indonesia, kondisi eksternal, ke-
+sehatan sistem keuangan, serta pertumbuhan ekonomi.
+Tidak ada aturan bahwa Fed naik 25 bps, BI juga harus otomatis naik 25 bps.
+
+BI-Rate 6% dan Rupiah                                                             33
+DUKUN BURSA | RISET MAKROEKONOMI                                   27 NOVEMBER 2026
+
+
+
+BAGIAN XV — Apakah rupiah sudah menuju krisis moneter
+seperti 1998?
+Ini pertanyaan yang wajar muncul ketika masyarakat melihat rupiah mencetak rekor
+terlemah secara nominal.
+Namun kita harus membedakan rekor kurs nominal dengan krisis moneter sis-
+temik.
+
+40. Harga rupiah tidak bisa menjadi satu-satunya indikator krisis
+Misalnya suatu negara mempunyai mata uang yang bernilai 20.000 unit per dolar.
+Negara lain mempunyai mata uang bernilai 1.000 unit per dolar.
+Apakah negara pertama otomatis memiliki ekonomi 20 kali lebih buruk?
+Tidak.
+Level nominal mata uang dipengaruhi sejarah denominasi, inflasi kumulatif, struktur
+ekonomi, dan kebijakan.
+Yang perlu dianalisis adalah kecepatan depresiasi, besarnya kewajiban valuta asing, ke-
+mampuan pembayaran, cadangan devisa, inflasi, serta ketahanan sistem perbankan.
+Jadi rupiah yang mencapai Rp18.390 memang menjadi sinyal tekanan serius, tetapi
+angka tersebut sendirian belum membuktikan terjadinya krisis seperti 1998.
+
+41. Bagaimana ketahanan Indonesia saat ini?
+Indikator ketahanan ekonomi Indonesia
+
+ Indikator                                            Nilai Keterangan
+
+ Cadangan devisa · Oktober                    US$146,8 M Setara 5,3 bulan impor
+ Pertumbuhan ekonomi · Q3                           5,47% Year-on-year
+ CAR perbankan · September                        24,30% Rasio kecukupan modal
+ NPL bruto · September                              2,07% Rasio kredit bermasalah
+ Rasio utang luar negeri terhadap PDB · Q3          30,9%
+ Porsi ULN jangka panjang · Q3                      84,3%
+
+
+M = miliar. Sumber: Bank Indonesia, laporan RDG November dan utang luar negeri Q3
+2026.
+Data ini menunjukkan Indonesia masih memiliki bantalan ekonomi.
+Cadangan devisa masih signifikan.
+Pertumbuhan ekonomi tetap positif.
+Permodalan perbankan secara agregat relatif kuat.
+Sebagian besar utang luar negeri juga mempunyai tenor jangka panjang.
+Tetapi angka tersebut tidak boleh digunakan untuk menyepelekan pelemahan rupiah.
+
+
+BI-Rate 6% dan Rupiah                                                               34
+DUKUN BURSA | RISET MAKROEKONOMI                                   27 NOVEMBER 2026
+
+
+Cadangan devisa memiliki keterbatasan. Rasio kesehatan bank merupakan data agre-
+gat yang bisa menutupi risiko pada institusi tertentu. Utang jangka panjang juga tetap
+menimbulkan risiko apabila tidak dikelola dengan baik.
+Kesimpulan gue: Indonesia sedang menghadapi tekanan nilai tukar yang
+serius, tetapi bukti yang tersedia belum cukup untuk menyatakan telah ter-
+jadi krisis moneter sistemik.
+
+
+BAGIAN XVI — Apa dampaknya terhadap masyarakat dan
+perekonomian Indonesia?
+42. Barang impor berpotensi menjadi lebih mahal
+Misalnya perusahaan Indonesia mengimpor bahan baku senilai US$1 juta.
+
+                              USD/IDR      Biaya impor
+
+                              Rp16.000      Rp16 miliar
+                              Rp17.000      Rp17 miliar
+                              Rp18.000      Rp18 miliar
+                              Rp18.390 Rp18,39 miliar
+                              Rp19.000      Rp19 miliar
+                              Rp20.000      Rp20 miliar
+
+
+Kalau dibandingkan dengan kurs Rp16.000, biaya pembelian barang tersebut pada kurs
+Rp18.390 meningkat sekitar 14,94%, meskipun harga dalam USD tetap sama.
+Perusahaan harus memilih apakah akan menaikkan harga jual, mengurangi margin
+keuntungan, atau mencari sumber bahan baku alternatif.
+Kalau tekanan tersebut diteruskan ke konsumen, inflasi domestik dapat meningkat.
+Inilah yang disebut imported inflation.
+
+43. Pelemahan rupiah dan harga minyak menjadi kombinasi berba-
+haya
+Indonesia masih membutuhkan impor minyak dan produk energi tertentu.
+Kalau harga minyak dunia naik dan rupiah melemah bersamaan, biaya impor energi
+dalam rupiah dapat meningkat lebih besar.
+Bayangkan harga minyak awalnya US$80 per barel dan kurs Rp17.000.
+Biaya dasarnya:
+
+
+                             80 × 17.000 = Rp1.360.000
+
+Sekarang harga minyak naik menjadi US$96 dan kurs menjadi Rp18.390.
+
+
+                             96 × 18.390 = Rp1.765.440
+
+BI-Rate 6% dan Rupiah                                                              35
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+
+
+                             Perbandingan biaya minyak
+
++29,81%
+Simulasi biaya dasar minyak, bukan harga BBM eceran atau perhitungan subsidi aktual.
+Kombinasi tersebut dapat meningkatkan tekanan biaya impor energi, kebutuhan sub-
+sidi, serta biaya produksi perusahaan.
+Kalau pemerintah mempertahankan harga energi tertentu melalui subsidi atau kom-
+pensasi, sebagian tekanan dapat berpindah ke anggaran pemerintah.
+Kalau harga disesuaikan, sebagian tekanan dapat berpindah kepada konsumen.
+Jadi kenaikan minyak dan pelemahan rupiah bisa menciptakan dilema fiskal sekaligus
+moneter.
+
+44. Perusahaan berutang dolar bisa menghadapi tekanan tambahan
+Misalnya sebuah perusahaan mempunyai kewajiban USD sebesar US$100 juta.
+Ketika kurs Rp16.000, ekuivalen kewajibannya:
+Rp1,6 triliun.
+Ketika kurs Rp18.390:
+Rp1,839 triliun.
+Selisihnya mencapai Rp239 miliar.
+Namun tidak seluruh perubahan tersebut otomatis menjadi kerugian kas langsung.
+Dampaknya bergantung pada mata uang fungsional perusahaan, perlakuan akuntansi,
+jadwal pembayaran, dan lindung nilai.
+Perusahaan yang memiliki pendapatan dolar dapat memiliki natural hedge, yaitu per-
+lindungan alami karena pendapatan dan kewajibannya menggunakan mata uang yang
+sama.
+Sebaliknya, perusahaan dengan pendapatan rupiah tetapi kewajiban USD besar lebih
+rentan jika tidak mempunyai perlindungan memadai.
+
+
+BAGIAN XVII — Apa dampaknya terhadap IHSG dan obligasi
+Indonesia?
+45. Dampak terhadap berbagai sektor saham
+Tidak semua perusahaan akan dirugikan dengan cara yang sama.
+
+
+BI-Rate 6% dan Rupiah                                                            36
+DUKUN BURSA | RISET MAKROEKONOMI                                     27 NOVEMBER 2026
+
+
+
+Sektor                      Potensi dampak                  Hal yang harus diperiksa
+
+Perbankan                   Biaya dana, kualitas kredit,    NIM, NPL, CASA,
+                            arus asing                      pertumbuhan kredit
+Properti                    Kredit dan pembiayaan           KPR, utang, penjualan
+                            lebih mahal                     properti
+Konsumer                    Biaya bahan baku dan            Margin, pricing power
+                            tekanan daya beli
+Farmasi                     Potensi kenaikan biaya          Ketergantungan impor dan
+                            bahan baku impor                hedging
+Telekomunikasi              Biaya capex dan                 Perangkat impor, utang
+                            pembiayaan                      USD, arus kas
+Infrastruktur               Risiko refinancing              Jatuh tempo dan tipe
+                                                            bunga utang
+Eksportir komoditas         Potensi keuntungan dari         Harga komoditas, biaya
+                            pendapatan USD                  produksi, utang
+Teknologi                   Sensitivitas valuasi dan        Profitabilitas, kebutuhan
+                            pendanaan                       modal, cash runway
+
+
+Sektor eksportir tidak otomatis selalu untung ketika rupiah melemah.
+Kalau harga jual komoditas dunia jatuh, biaya produksinya dalam USD tinggi, atau
+perusahaan mempunyai banyak utang dolar, keuntungan dari kurs dapat tergerus.
+Karena itu, seorang equity analyst harus menghitung eksposur bersih perusahaan
+terhadap valuta asing, bukan hanya melihat apakah perusahaan melakukan ekspor
+atau impor.
+
+46. Dampak terhadap obligasi FR
+Obligasi FR memberikan kupon tetap, tetapi harga pasarnya berubah mengikuti yield
+yang diminta investor.
+Kalau BI terus menaikkan bunga atau premi risiko Indonesia meningkat, yield FR
+berpotensi naik.
+Dengan faktor lain tetap, harga FR yang beredar akan turun.
+Misalnya sebuah FR mempunyai modified duration 6 tahun.
+Jika yield pasar FR naik 50 bps, pendekatan perubahan harga adalah:
+
+
+                               −6 × 0,005 = −3%
+
+Harga obligasi diperkirakan turun sekitar 3%, sebelum memperhitungkan convexity.
+Bagi investor yang sedang mengakumulasi FR, kondisi ini mempunyai dua sisi.
+Nilai pasar FR yang sudah dimiliki bisa menurun.           Tetapi pembelian baru bisa
+menawarkan YTM lebih tinggi apabila harga turun.
+
+
+
+BI-Rate 6% dan Rupiah                                                                   37
+DUKUN BURSA | RISET MAKROEKONOMI                                   27 NOVEMBER 2026
+
+
+Kalau obligasi dipegang sampai jatuh tempo, pembayaran pokok nominal dan kupon
+mengikuti ketentuan kontrak, sepanjang kewajiban pemerintah dipenuhi.
+Namun tetap terdapat risiko inflasi, opportunity cost, serta kebutuhan likuiditas jika
+investor harus menjual sebelum jatuh tempo.
+
+
+BAGIAN XVIII — Skenario rupiah dan pasar keuangan
+menuju Desember 2026
+Sekarang kita gabungkan seluruh variabel.
+
+47. Apa saja skenario yang mungkin terjadi?
+Skenario A — The Fed naik 25 bps sesuai ekspektasi
+Apabila keputusan tersebut sudah diperhitungkan pasar dan tidak disertai sinyal penge-
+tatan tambahan yang agresif, tekanan baru terhadap rupiah mungkin relatif terbatas.
+Rupiah masih bergantung pada arus dana dan kebutuhan valas domestik.
+Skenario B — The Fed mengejutkan pasar dengan kenaikan 50 bps
+Ekspektasi bunga USD dapat bergeser lebih tinggi. Dolar berpotensi mendapat dukun-
+gan dan aset berisiko menghadapi repricing.
+BI mungkin menghadapi tekanan untuk kembali memperkuat kebijakan stabilisasi.
+Skenario C — The Fed mempertahankan bunga tinggi sepanjang 2027
+Tekanan tidak berhenti pada satu keputusan. Biaya pendanaan, refinancing, valuasi,
+dan daya tarik relatif aset Indonesia bisa terus dipengaruhi dalam jangka menengah.
+Skenario D — Inflasi AS melandai dan pasar global stabil
+Ekspektasi pengetatan dapat berkurang. Tekanan eksternal terhadap rupiah berpotensi
+mereda, terutama jika arus modal dan kebutuhan valas domestik membaik.
+Skenario E — BI kembali memperketat kebijakan
+Tambahan pengetatan dapat membantu stabilitas moneter, tetapi berpotensi menam-
+bah tekanan biaya pembiayaan dan pertumbuhan ekonomi domestik.
+Gue tidak memberikan prediksi bahwa rupiah pasti menuju Rp19.000 atau Rp20.000.
+Untuk menghasilkan proyeksi angka yang kredibel, dibutuhkan model nilai tukar,
+asumsi arus modal, harga komoditas, kebijakan bank sentral, dan berbagai faktor lain.
+
+48. Mana skenario yang paling mengkhawatirkan?
+Menurut analisis gue, risiko paling besar bukan semata-mata rupiah melewati angka
+psikologis tertentu.
+Yang lebih mengkhawatirkan adalah kombinasi:
+Rupiah terus terdepresiasi + inflasi impor meningkat + The Fed memperta-
+hankan bunga tinggi + BI terpaksa terus memperketat kebijakan.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                              38
+DUKUN BURSA | RISET MAKROEKONOMI                                     27 NOVEMBER 2026
+
+
+Kombinasi ini berpotensi mengurangi ruang kebijakan dan membebani pertumbuhan
+ekonomi Indonesia.
+Sebaliknya, jika kebutuhan dolar akhir bulan mereda, kepercayaan investor membaik,
+serta tekanan inflasi AS mulai berkurang, rupiah memiliki peluang untuk stabil tanpa
+harus selalu mengandalkan kenaikan BI-Rate yang agresif.
+
+
+BAGIAN XIX — Indikator yang harus dipantau untuk menge-
+tahui apakah situasi membaik
+Kalau lo mau membaca kondisi makro ini seperti seorang analis, jangan hanya melihat
+IHSG dan kurs rupiah setiap pagi.
+Perhatikan hubungan antarindikator.
+
+Indikator                                  Yang perlu diperhatikan
+
+PCE dan Core PCE AS                        Apakah inflasi kembali menuju 2%?
+CPI dan data tenaga kerja AS               Apakah tekanan harga dan aktivitas
+                                           ekonomi berubah?
+CME FedWatch                               Bagaimana ekspektasi pasar terhadap
+                                           kenaikan Fed?
+US Treasury 2Y                             Apakah ekspektasi suku bunga jangka
+                                           pendek naik?
+US Treasury 10Y                            Bagaimana ekspektasi pertumbuhan,
+                                           inflasi, dan premi tenor?
+US real yield                              Apakah opportunity cost memegang
+                                           emas berubah?
+Dollar Index (DXY)                         Apakah dolar menguat secara luas?
+USD/IDR dan JISDOR                         Apakah rupiah melemah lebih besar
+                                           daripada mata uang Asia?
+NDF dan DNDF                               Bagaimana harga lindung nilai dan
+                                           ekspektasi kurs?
+CDS Indonesia                              Apakah premi risiko kredit meningkat?
+Yield SBN dan SRBI                         Apakah imbal hasil relatif aset rupiah
+                                           masih menarik?
+Foreign net flow                           Apakah asing menjual saham saja atau
+                                           juga instrumen utang?
+Cadangan devisa                            Bagaimana perkembangan bantalan
+                                           eksternal?
+Harga minyak Brent                         Apakah tekanan impor energi meningkat?
+Inflasi dan pertumbuhan kredit             Apakah tekanan kurs sudah menjalar ke
+Indonesia                                  ekonomi riil?
+
+
+49. Bagaimana membaca beberapa indikator secara bersamaan?
+Ini contoh framework analisis sederhana.
+
+BI-Rate 6% dan Rupiah                                                               39
+DUKUN BURSA | RISET MAKROEKONOMI                                   27 NOVEMBER 2026
+
+
+
+Kondisi                                     Kemungkinan interpretasi
+
+DXY naik, mayoritas mata uang Asia          Tekanan global kemungkinan berperan
+turun, rupiah turun                         besar
+DXY turun, mata uang Asia menguat,          Perlu memeriksa faktor spesifik Indonesia
+rupiah tetap turun
+Rupiah turun, CDS naik, yield SBN naik      Peningkatan premi risiko domestik layak
+                                            diperiksa
+Rupiah turun tetapi CDS dan yield relatif   Bisa berkaitan dengan kebutuhan valas
+stabil                                      temporer atau faktor teknis
+Saham AS turun dan Treasury menguat         Kekhawatiran pertumbuhan atau flight to
+                                            quality
+Saham dan obligasi AS sama-sama turun       Inflasi, suku bunga, atau tekanan
+                                            likuiditas dapat mendominasi
+
+
+Framework ini bukan mesin diagnosis otomatis. Setiap hipotesis harus diuji dengan
+berita, data transaksi, serta perkembangan fundamental yang relevan.
+
+
+BAGIAN XX — Bagaimana menjelaskan seluruh fenomena
+ini kepada orang awam?
+Kalau nanti lo ingin menjelaskannya kepada audiens Dukun Bursa yang sama sekali
+belum memahami ekonomi, menurut gue gunakan analogi persaingan imbal hasil.
+Bayangkan Indonesia dan Amerika sedang bersaing menarik uang investor.
+Indonesia menawarkan bunga lebih tinggi.
+Tetapi Amerika mempunyai dolar, pasar keuangan yang besar, dan instrumen pemer-
+intah yang sangat likuid.
+Ketika risiko dunia meningkat, investor tidak lagi hanya mencari keuntungan terbesar.
+Mereka juga mencari tempat yang dianggap relatif aman untuk menyimpan uangnya.
+Indonesia kemudian menaikkan bunga agar investor lebih tertarik memegang rupiah.
+Namun pada saat yang sama, Amerika juga diperkirakan menaikkan bunga, perusa-
+haan Indonesia membutuhkan lebih banyak dolar, dan investor masih mempertim-
+bangkan risiko domestik.
+Akibatnya, kenaikan bunga Indonesia belum tentu cukup untuk membalikkan seluruh
+tekanan.
+Peta besar seluruh fenomena November 2026
+     Inflasi Amerika masih tinggi dan ekonomi relatif kuat
+     ↓
+     Ekspektasi suku bunga USD tinggi lebih lama
+     ↓
+
+
+BI-Rate 6% dan Rupiah                                                               40
+DUKUN BURSA | RISET MAKROEKONOMI                                  27 NOVEMBER 2026
+
+
+    Pasar global — Koreksi valuasi saham AI, tekanan emas, dan penyesuaian
+    risiko portofolio.
+    Pasar Indonesia — Tekanan modal global ditambah kebutuhan dolar korpo-
+    rasi dan risiko domestik.
+    ↓
+    Rupiah menghadapi tekanan tambahan
+    ↓
+    BI menghadapi trade-off antara stabilitas nilai tukar, inflasi, dan pertum-
+    buhan ekonomi
+Kerangka analisis yang menyatukan faktor global dan domestik. Hubungan ini bersifat
+kondisional, bukan rantai peristiwa yang pasti.
+
+
+BAGIAN XXI — Kesimpulan akhir seluruh riset
+Bro, setelah semua mekanisme, data, dan sumber tadi kita hubungkan, gue menarik
+tujuh kesimpulan utama.
+
+1. Kenaikan BI-Rate menjadi 6% memang bertujuan memperkuat stabilitas
+rupiah
+Namun kenaikan bunga tidak menentukan kurs secara langsung. Nilai tukar tetap
+dibentuk oleh permintaan dan penawaran valuta asing serta ekspektasi pelaku pasar.
+
+2. The Fed menjadi sumber tekanan eksternal yang sangat penting
+Inflasi PCE Amerika mencapai 3,8% dan Core PCE 3,3%, sementara pertumbuhan
+ekonomi Q3 direvisi menjadi 4,3% annualized.
+Kombinasi tersebut memperkuat kemungkinan suku bunga USD bertahan tinggi lebih
+lama, meskipun keputusan kenaikan berikutnya belum dibuat.
+
+3. Rupiah menghadapi masalah tambahan dari dalam negeri
+BI secara langsung mengakui adanya peningkatan kebutuhan valuta asing korporasi
+menjelang akhir bulan serta kekhawatiran investor terhadap kondisi pasar modal In-
+donesia.
+Karena itu, tekanan rupiah tidak sepenuhnya dapat dijelaskan oleh dolar global.
+
+4. Investor asing memperhitungkan keuntungan setelah dikonversi ke dolar
+Yield Indonesia yang lebih tinggi bisa kehilangan daya tariknya apabila rupiah terus
+melemah.
+Tambahan bunga harus dinilai bersama risiko mata uang, biaya hedging, dan premi
+risiko.
+
+5. Emas dan saham dapat jatuh secara bersamaan
+Suku bunga tinggi dapat meningkatkan opportunity cost memegang emas dan tingkat
+diskonto saham.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                             41
+DUKUN BURSA | RISET MAKROEKONOMI                                   27 NOVEMBER 2026
+
+
+Sementara ketidakpastian AI, tarif, dan pengurangan risiko portofolio dapat memper-
+buruk tekanan pasar.
+
+6. Rebound belum membuktikan seluruh masalah selesai
+Pemulihan harga bisa terjadi karena bargain hunting, penutupan posisi short, atau
+berkurangnya tekanan jual.
+Untuk menilai apakah pemulihan berkelanjutan, kita harus melihat perubahan funda-
+mental yang mendasarinya.
+
+7. Indonesia menghadapi tekanan serius, tetapi belum terbukti mengalami
+krisis sistemik
+Cadangan devisa, pertumbuhan ekonomi, dan kesehatan agregat perbankan masih
+memberikan bantalan.
+Namun tekanan yang berkepanjangan tetap dapat menambah biaya pembiayaan, im-
+ported inflation, serta risiko terhadap sektor riil.
+
+Tesis utama gue
+Menurut gue, inti persoalan sekarang dapat dirangkum dalam satu kalimat:
+    Bank Indonesia sudah menaikkan suku bunga, tetapi risiko yang
+    harus dikompensasi oleh bunga tersebut juga sedang meningkat.
+Kenaikan BI-Rate 25 bps merupakan tambahan insentif untuk memegang rupiah.
+Namun apabila pada saat yang sama ekspektasi kenaikan bunga The Fed meningkat,
+kebutuhan dolar domestik bertambah, dan investor meminta premi risiko lebih tinggi,
+tambahan insentif tersebut belum tentu cukup.
+Ini bukan sekadar pertarungan antara bunga BI 6% dan bunga The Fed 4%. Ini
+juga merupakan pertarungan antara imbal hasil, risiko, likuiditas, kebutuhan
+valuta asing, dan kepercayaan investor.
+Dan menurut gue, itulah bagian paling penting yang harus dipahami oleh investor retail
+ketika melihat rupiah terus melemah.
+
+Daftar sumber primer dan referensi riset
+
+Sumber                                     Materi yang dirujuk
+
+Bank Indonesia — RDG November 2026         BI-Rate 6%, instrumen intervensi,
+                                           kesehatan perbankan
+Bank Indonesia — Tinjauan Kebijakan        Bauran kebijakan moneter dan kondisi
+Moneter November                           ekonomi
+Bank Indonesia — JISDOR                    Perkembangan resmi kurs rupiah
+Bank Indonesia — Neraca Pembayaran Q3 Transaksi berjalan dan arus modal
+2026
+BEA — Personal Income and Outlays          Inflasi PCE dan konsumsi AS
+Oktober 2026
+BEA — GDP Q3 2026 Second Estimate          Revisi pertumbuhan ekonomi AS
+
+
+BI-Rate 6% dan Rupiah                                                              42
+DUKUN BURSA | RISET MAKROEKONOMI                                 27 NOVEMBER 2026
+
+
+
+Sumber                                    Materi yang dirujuk
+
+Federal Reserve — Risalah FOMC Oktober    Arah kebijakan moneter Amerika
+2026
+US Treasury — Daily Treasury Yields       Perkembangan yield obligasi pemerintah
+                                          AS
+IMF — Emerging Market Economies Bear      Dampak dolar kuat terhadap emerging
+the Brunt of a Stronger Dollar            markets
+IMF — Spillovers from US Economic News    Transmisi ekonomi dan moneter Amerika
+and Monetary Policy
+BIS — Financial Channel of Exchange       Hubungan kurs dan kondisi pembiayaan
+Rates                                     negara berkembang
+World Gold Council — A Historical         Hubungan emas, suku bunga, dan dolar
+Perspective on Gold
+
+
+Pemberitaan pasar aktual:
+  • Bloomberg Technoz — Rupiah Melemah Kala Mata Uang Asia Menguat, 26 Novem-
+    ber.
+  • ANTARA — Penjelasan BI Mengenai Tekanan Rupiah, 26 November.
+  • Reuters — Koreksi Nasdaq dan S&P 500, 25 November.
+  • Reuters — Emas Jatuh ke Titik Terendah Lebih dari Setahun.
+  • Reuters — Rebound Emas, 27 November.
+Catatan metodologi: analisis ini menggunakan data yang tersedia sampai Jumat
+pagi, 27 November 2026. Pergerakan pasar hari ini belum merupakan penutupan fi-
+nal. Simulasi kurs, yield, valuasi dan pembiayaan menggunakan asumsi ilustratif. Gue
+juga belum memiliki data transaksi valas individual yang memungkinkan pengukuran
+kontribusi persentase masing-masing penyebab pelemahan rupiah secara tepat.
+Untuk materi edukasi, penting membedakan fakta yang sudah dikonfirmasi BI,
+mekanisme yang didukung penelitian ekonomi, dan interpretasi atas perilaku pasar.
+Dengan begitu, pembahasan ini tetap mudah dipahami orang awam tanpa mengor-
+bankan ketepatan analisis.
+
+
+
+
+BI-Rate 6% dan Rupiah                                                            43
+

@@ -1,0 +1,38 @@
+{
+  "id": "RupiahPart1Redesign",
+  "results": [
+    {
+      "frame": 960,
+      "missingImages": []
+    },
+    {
+      "frame": 1395,
+      "missingImages": []
+    },
+    {
+      "frame": 1485,
+      "missingImages": []
+    },
+    {
+      "frame": 1605,
+      "missingImages": []
+    },
+    {
+      "frame": 2190,
+      "missingImages": []
+    },
+    {
+      "frame": 3540,
+      "missingImages": []
+    },
+    {
+      "frame": 3780,
+      "missingImages": []
+    },
+    {
+      "frame": 3960,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

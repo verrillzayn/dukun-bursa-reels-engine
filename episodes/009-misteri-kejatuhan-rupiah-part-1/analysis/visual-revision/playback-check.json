@@ -1,0 +1,20 @@
+[
+  {
+    "passage": "investor-us",
+    "requestedStartSeconds": 62.5,
+    "evidence": "live-investor-us.png",
+    "scope": "Live Studio playback and screenshot checkpoint, not perceptual full audio/motion approval"
+  },
+  {
+    "passage": "rates-source",
+    "requestedStartSeconds": 90.6,
+    "evidence": "live-rates-source.png",
+    "scope": "Live Studio playback and screenshot checkpoint, not perceptual full audio/motion approval"
+  },
+  {
+    "passage": "corporate-msci",
+    "requestedStartSeconds": 104.5,
+    "evidence": "live-corporate-msci.png",
+    "scope": "Live Studio playback and screenshot checkpoint, not perceptual full audio/motion approval"
+  }
+]

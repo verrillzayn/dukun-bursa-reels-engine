@@ -13,3 +13,11 @@ temp
 
 episodes/*/analysis/**/*.png
 episodes/*/analysis/**/*.jpg
+
+# Codex session utilities and data
+codex-sessions/
+cleaned-sessions/
+collect_sessions.py
+audit_sessions.py
+clean_sessions.py
+session-audit.json

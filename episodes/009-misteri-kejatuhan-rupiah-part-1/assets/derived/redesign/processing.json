@@ -1,0 +1,25 @@
+{
+  "source": "assets/derived/antara-corporate-excerpt.png",
+  "sourceSha256": "c580f7ee3821db2284cfbcb906654f152d307380de2db75f8e1ce04306351860",
+  "derivatives": [
+    {
+      "path": "assets/derived/redesign/corporate-need.png",
+      "crop": [
+        505,
+        0,
+        730,
+        32
+      ]
+    },
+    {
+      "path": "assets/derived/redesign/corporate-period.png",
+      "crop": [
+        0,
+        28,
+        430,
+        68
+      ]
+    }
+  ],
+  "method": "Exact raster crops for large readable source focus; source glyphs unchanged."
+}

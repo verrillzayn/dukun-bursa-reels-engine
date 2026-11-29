@@ -1,0 +1,57 @@
+{
+  "episodeId": "009-misteri-kejatuhan-rupiah-part-1",
+  "sequence": 9,
+  "productionState": "full-redesign-preview",
+  "finalApproval": null,
+  "summary": "Prior website-like visual language explicitly rejected. Full reference-led redesign implemented separately as RupiahPart1Redesign, preserving old code and original audio. Targeted checks, selected frames and technical playback recorded. Aesthetic approval and full perceptual sync pending; no export.",
+  "findings": [
+    {
+      "scope": "episode 9 storyboard and implementation workflow",
+      "status": "documented_approval",
+      "summary": "Bro, gue pengen lo lanjut episode 9. Storyboard gue setujui. Coba nggak usah generate preview, tapi langsung aja implementasi satu video full. Scope is storyboard and direct full implementation; no export or final-result approval. Do not generalize preview skipping to other episodes.",
+      "evidence": "../../../episodes/009-misteri-kejatuhan-rupiah-part-1/production.json"
+    },
+    {
+      "scope": "full implementation",
+      "status": "reported_fixed",
+      "summary": "All storyboard passages authored with continuous investor transaction, authentic article crops, conditional dollar branches, original mascot close, word highlights and local cues. Layout/motion/speech sync are unverified because preview was skipped.",
+      "evidence": "../../../episodes/009-misteri-kejatuhan-rupiah-part-1/analysis/implementation-review.md"
+    },
+    {
+      "scope": "episode 9 main background",
+      "status": "requested_change",
+      "summary": "User: untuk background itu, sebenarnya gue udah suka, cuman masih terlihat polos. Preserve the liked direction while reviewing richness/depth; not full-result approval.",
+      "evidence": "../../../episodes/009-misteri-kejatuhan-rupiah-part-1/production.json"
+    },
+    {
+      "scope": "current full-episode visual audit",
+      "status": "hypothesis",
+      "summary": "Representative stills and live screenshot checkpoints indicate spatial staging/scale contribute to plainness more than absence of texture. Investor exit crop and rail remnants documented. Review findings are not implemented fixes or user preferences.",
+      "evidence": "../../../episodes/009-misteri-kejatuhan-rupiah-part-1/analysis/visual-audit/review.md"
+    },
+    {
+      "scope": "visual audit revision implementation",
+      "status": "reported_fixed",
+      "summary": "User instructed oke gas implementasi. Implemented material/depth, investor reframe and selected handoffs. Revised aesthetics not yet approved. No export.",
+      "evidence": "../../../episodes/009-misteri-kejatuhan-rupiah-part-1/analysis/visual-revision/revision.md"
+    },
+    {
+      "scope": "delivered visual revision and Studio preview",
+      "status": "requested_change",
+      "summary": "User: serius udah? ini kok malah acak acakan bgt? Preview superposition reproduced on port 3000, then cleared by restart. Do not interpret technical recovery as acceptance of the design.",
+      "evidence": "../../../episodes/009-misteri-kejatuhan-rupiah-part-1/analysis/visual-revision/revision.md"
+    },
+    {
+      "scope": "episode 9 composition, motion and production workflow",
+      "status": "requested_change",
+      "summary": "User rejects current visual design: website-like left-aligned templates, uniform/sluggish animation, weak reveals/exits/camera and uninteresting composition. This is aesthetic feedback separate from the earlier Studio state failure. Code audit finds one shared inOut(cubic) helper across motions and a mainly horizontal investor camera. Reference comparison points to framing/scale/overlap/focus and varied action rhythm not translated into the implementation. No new video or skill edits made during diagnosis.",
+      "evidence": "../../../episodes/009-misteri-kejatuhan-rupiah-part-1/production.json"
+    },
+    {
+      "scope": "full reference-led redesign implementation",
+      "status": "reported_fixed",
+      "summary": "Current instruction implements redesign, with prior direct-full authorization retained. New composition changes staging, cutout/source treatment, camera journey and motion profiles across all narration. Technical/sample evidence is not user approval.",
+      "evidence": "../../../episodes/009-misteri-kejatuhan-rupiah-part-1/analysis/redesign/review.md"
+    }
+  ]
+}

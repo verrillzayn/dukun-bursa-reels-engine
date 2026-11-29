@@ -1,0 +1,197 @@
+{
+  "acquiredAt": "2026-11-27",
+  "records": [
+    {
+      "path": "assets/source/brand/logo-dukun-bursa-white.png",
+      "origin": "public/brand/logo-dukun-bursa-white.png",
+      "kind": "brand",
+      "sha256": "fc9e72d1ddf68295be80aa676d3c511365322a5c91f82be2dd4cfbf9c995060b",
+      "note": "Existing fixed identity; grain optional material."
+    },
+    {
+      "path": "assets/source/brand/mascot-pointing.png",
+      "origin": "public/brand/mascot-pointing.png",
+      "kind": "brand",
+      "sha256": "837472c5bcec8768bb088e422e7bdd3712ce3f65dd285faf76975fc39d273cf7",
+      "note": "Existing fixed identity; grain optional material."
+    },
+    {
+      "path": "assets/source/brand/mascot-open.png",
+      "origin": "public/brand/mascot-open.png",
+      "kind": "brand",
+      "sha256": "e21938f10a09b9627b43142af6623f512edb70211e3041500e25e4f5cfb4f36f",
+      "note": "Existing fixed identity; grain optional material."
+    },
+    {
+      "path": "assets/source/brand/dark-grain.png",
+      "origin": "public/brand/dark-grain.png",
+      "kind": "brand",
+      "sha256": "6914b0fb5295f3c9ab32802dce14d609db76f9ca010147a20815950835ea638d",
+      "note": "Existing fixed identity; grain optional material."
+    },
+    {
+      "path": "assets/source/currency/Rupiah_100000.png",
+      "origin": "episodes/003-kasta-uang-likuiditas/assets/source/8_Ilustrasi_Uang_Rupiah_PNG/Rupiah_100000.png",
+      "kind": "conceptual artwork",
+      "sha256": "f326461a4bee1e3906db07deb7c765db4a451f143daf125b31b99232051f7b37",
+      "note": "User supplied in episode 3; illustrated rupiah, not a factual banknote photo. Limited raster size, no extreme zoom."
+    },
+    {
+      "path": "assets/source/currency/Rupiah_50000.png",
+      "origin": "episodes/003-kasta-uang-likuiditas/assets/source/8_Ilustrasi_Uang_Rupiah_PNG/Rupiah_50000.png",
+      "kind": "conceptual artwork",
+      "sha256": "662f25030adef3e09ac3981ab7c0001b8d0034763f89c540f7d590563fdaceab",
+      "note": "User supplied in episode 3; illustrated rupiah, not a factual banknote photo. Limited raster size, no extreme zoom."
+    },
+    {
+      "path": "assets/source/currency/Rupiah_10000.png",
+      "origin": "episodes/003-kasta-uang-likuiditas/assets/source/8_Ilustrasi_Uang_Rupiah_PNG/Rupiah_10000.png",
+      "kind": "conceptual artwork",
+      "sha256": "34d54c5e1bd7fc5fb1d1009c3020dfcba16809340fb1b86fabc002f79b64de17",
+      "note": "User supplied in episode 3; illustrated rupiah, not a factual banknote photo. Limited raster size, no extreme zoom."
+    },
+    {
+      "path": "assets/source/elements/the-fed.png",
+      "origin": "episodes/006-global-selloff-part-2/assets/sources/elements/the-fed.png",
+      "kind": "conceptual artwork",
+      "sha256": "2b00a309176eda48e86c4376352c008fabccc64b074ff86581744b26a7fb1aa4",
+      "note": "User-supplied architectural artwork from episode 6, not a current event photo."
+    },
+    {
+      "path": "assets/source/elements/icons8-bonds.svg",
+      "origin": "episodes/007-global-selloff-part-3/assets/sources/manual-assets/icons8-bonds.svg",
+      "kind": "conceptual artwork",
+      "sha256": "ea0553e43f61f13865fdcdf2433c39af971c2d9c7f34a13fce8fedb9d5f279ce",
+      "note": "Existing user-supplied artwork; original license evidence remains in prior episode/session. SVG screened for executable/external content."
+    },
+    {
+      "path": "assets/source/elements/icons8-dollar-bag.svg",
+      "origin": "episodes/007-global-selloff-part-3/assets/sources/manual-assets/icons8-dollar-bag.svg",
+      "kind": "conceptual artwork",
+      "sha256": "2e7108716ec0235d2c56eb84810b9dfb627332c75e13b73866cd777aa7f33b02",
+      "note": "Existing user-supplied artwork; original license evidence remains in prior episode/session. SVG screened for executable/external content."
+    },
+    {
+      "path": "assets/source/elements/icons8-man-holding-bags-with-money.svg",
+      "origin": "episodes/007-global-selloff-part-3/assets/sources/manual-assets/icons8-man-holding-bags-with-money.svg",
+      "kind": "conceptual artwork",
+      "sha256": "16cf0379c2344849da0afcf3ae4236050bb3087a7f46a66de665f18f053497b1",
+      "note": "Existing user-supplied artwork; original license evidence remains in prior episode/session. SVG screened for executable/external content."
+    },
+    {
+      "path": "assets/source/elements/icons8-stack-of-money.svg",
+      "origin": "episodes/007-global-selloff-part-3/assets/sources/manual-assets/icons8-stack-of-money.svg",
+      "kind": "conceptual artwork",
+      "sha256": "66671cd4851532b1b828909e565738c5f38407bf41c6c9dba5f558d37c8da5eb",
+      "note": "Existing user-supplied artwork; original license evidence remains in prior episode/session. SVG screened for executable/external content."
+    },
+    {
+      "path": "assets/source/identity/msci-official-white.svg",
+      "origin": "episodes/008-msci-klarifikasi/assets/source/identity/msci-official-white.svg",
+      "kind": "identity",
+      "sha256": "c260c14717ab93c27b01e2a641144faf675290328f3475b6cc3bbdca0e1c59d1",
+      "note": "Official SVG acquired previously; origin/provenance remains with episode 8. No new classification decision implied."
+    },
+    {
+      "path": "assets/source/textures/Paper001_1K-JPG_Color.jpg",
+      "origin": "episodes/004-bi-rate-6-persen/assets/source/textures/Paper001_1K-JPG_Color.jpg",
+      "kind": "material",
+      "sha256": "e8db6f5b91f7882f4711ab5b2dc5c2e91f822d4f80a7d0081991532cf5cd9b9a",
+      "note": "Local ambientCG maps; original provenance in episode 4. Candidates, not an approved preset."
+    },
+    {
+      "path": "assets/source/textures/Paper003_1K-JPG_Color.jpg",
+      "origin": "episodes/004-bi-rate-6-persen/assets/source/textures/Paper003_1K-JPG_Color.jpg",
+      "kind": "material",
+      "sha256": "78a89e7a1f0da87ec00bfcd846d9cb9cb84af2180518186d25e9988015b77f9a",
+      "note": "Local ambientCG maps; original provenance in episode 4. Candidates, not an approved preset."
+    },
+    {
+      "path": "assets/source/elements/container-loading.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/df/2012_06_04_Santa_Cruz_DSCI0190.JPG",
+      "kind": "context photograph",
+      "sha256": "6412ce046019a3680a60172452bb0760f1cf9d867b98f3351628952e98c46347",
+      "note": "Dr. Karl-Heinz Hochhaus, 4 June 2012; Wikimedia Commons File:2012_06_04_Santa_Cruz_DSCI0190.JPG. CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ . Include attribution and note crop/grade if used. Not Indonesian or November 2026 event evidence."
+    },
+    {
+      "path": "assets/source/articles/antara-heading.png",
+      "origin": "https://www.antaranews.com/berita/5879747/bi-tekanan-rupiah-turut-dipengaruhi-kekhawatiran-penilaian-msci",
+      "kind": "authentic article",
+      "sha256": "63f4db3612f04048137ed3a83b06138e17aad8194783d4eecc56615161502162",
+      "note": "Acquired through browser 27 Nov 2026. Copyright ANTARA; limited readable excerpt planned, not full article display."
+    },
+    {
+      "path": "assets/source/articles/antara-body.png",
+      "origin": "https://www.antaranews.com/berita/5879747/bi-tekanan-rupiah-turut-dipengaruhi-kekhawatiran-penilaian-msci",
+      "kind": "authentic article",
+      "sha256": "f2ad47994f0f65e17189734515b15283be37cf251bb2e5dda23f74729563ae64",
+      "note": "Acquired through browser 27 Nov 2026. Copyright ANTARA; limited readable excerpt planned, not full article display."
+    },
+    {
+      "path": "assets/source/articles/antara-2026-11-26.html",
+      "origin": "https://www.antaranews.com/berita/5879747/bi-tekanan-rupiah-turut-dipengaruhi-kekhawatiran-penilaian-msci",
+      "kind": "authentic article",
+      "sha256": "1f378ffd7f444fe0253104386da86a2dead885072b18e8ffed6631eaff4fcc46",
+      "note": "Acquired through browser 27 Nov 2026. Copyright ANTARA; limited readable excerpt planned, not full article display."
+    },
+    {
+      "path": "assets/source/articles/antara-2026-11-26.txt",
+      "origin": "https://www.antaranews.com/berita/5879747/bi-tekanan-rupiah-turut-dipengaruhi-kekhawatiran-penilaian-msci",
+      "kind": "authentic article",
+      "sha256": "8d5611aa144d1828a837895a99ff62dc66d96c82848942accd4396d8f1f9bcd7",
+      "note": "Acquired through browser 27 Nov 2026. Copyright ANTARA; limited readable excerpt planned, not full article display."
+    },
+    {
+      "path": "assets/source/articles/technoz-heading.png",
+      "origin": "https://www.bloombergtechnoz.com/detail-news/129022/rupiah-ditutup-melemah-kala-mata-uang-asia-kuat",
+      "kind": "authentic article",
+      "sha256": "82dcb0760bd280080ae6c718b44b7e3ca73830191594750cfac6d225debcb53d",
+      "note": "26 Nov 2026 15:44. Spot close/intraday context, NOT JISDOR observation. Copyright publisher; use brief source excerpt. Original capture retained; floating advert occluded heading, superseded by clean capture."
+    },
+    {
+      "path": "assets/source/articles/technoz-body.png",
+      "origin": "https://www.bloombergtechnoz.com/detail-news/129022/rupiah-ditutup-melemah-kala-mata-uang-asia-kuat",
+      "kind": "authentic article",
+      "sha256": "984c500b39b9f9405974e0a59bf8278c471d8a4d070d36b972dab27ceadd1a16",
+      "note": "26 Nov 2026 15:44. Spot close/intraday context, NOT JISDOR observation. Copyright publisher; use brief source excerpt. Original capture retained; floating advert occluded heading, superseded by clean capture."
+    },
+    {
+      "path": "assets/source/articles/technoz-2026-11-26.txt",
+      "origin": "https://www.bloombergtechnoz.com/detail-news/129022/rupiah-ditutup-melemah-kala-mata-uang-asia-kuat",
+      "kind": "authentic article",
+      "sha256": "08b8cb9c302a8175333f7a6cfdd15933a449ae47884ecaa183f7d7a699d08552",
+      "note": "26 Nov 2026 15:44. Spot close/intraday context, NOT JISDOR observation. Copyright publisher; use brief source excerpt."
+    },
+    {
+      "path": "assets/source/articles/technoz-dom.json",
+      "origin": "https://www.bloombergtechnoz.com/detail-news/129022/rupiah-ditutup-melemah-kala-mata-uang-asia-kuat",
+      "kind": "authentic article",
+      "sha256": "4af658f8da733816f58dcc68f2aab78763a54ea86368dd624a26a5239bb46566",
+      "note": "26 Nov 2026 15:44. Spot close/intraday context, NOT JISDOR observation. Copyright publisher; use brief source excerpt."
+    },
+    {
+      "path": "assets/source/articles/technoz-heading-clean.png",
+      "origin": "https://www.bloombergtechnoz.com/detail-news/129022/rupiah-ditutup-melemah-kala-mata-uang-asia-kuat",
+      "kind": "authentic article capture",
+      "sha256": "9d880bb239379510f4a223d009a397dcc0a96041a2886e8a72550d8e7bc27707",
+      "note": "Captured actual page after hiding iframe adverts/fixed floating UI. Article wording/layout unchanged, not a reconstructed source. Original capture retained."
+    },
+    {
+      "path": "assets/source/articles/technoz-body-clean.png",
+      "origin": "https://www.bloombergtechnoz.com/detail-news/129022/rupiah-ditutup-melemah-kala-mata-uang-asia-kuat",
+      "kind": "authentic article capture",
+      "sha256": "5e7dd022106e6d519e27cbc9def8f0d5ff67fc7c1f7d16cd257ef868ba189544",
+      "note": "Captured actual page after hiding iframe adverts/fixed floating UI. Article wording/layout unchanged, not a reconstructed source. Original capture retained."
+    },
+    {
+      "path": "assets/derived/antara-corporate-excerpt.png",
+      "origin": "assets/source/articles/antara-body.png",
+      "kind": "authentic article crop",
+      "note": "Unchanged screenshot pixels cropped to x=0, y=130, width=730, height=68. Marker is a separate runtime overlay. Copyright ANTARA."
+    }
+  ],
+  "notes": [
+    "Final user material trusted; this is visual acquisition, not independent fact checking.",
+    "Article screenshots are source captures; markers and crops will be separate derivatives."
+  ]
+}

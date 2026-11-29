@@ -1,110 +1,32 @@
 ---
-name: "article-highlights"
-description: "Editorial Remotion article inserts with mandatory format/background intake, layered highlights, zero neon/glow, and mobile QA."
+name: article-highlights
+description: Build readable authentic article and document inserts with layered animated highlights for Dukun Bursa scenes.
 ---
 
-# Article Highlights
+# Article highlights
 
-Use with `remotion-best-practices`, `motion-graphics`, and `cinematic-camera` for news, release, trend, and article-proof moments where a terminal would feel forced.
+Use [Dukun Bursa production](../dukun-bursa-production/SKILL.md) for context, acquisition, approvals and verification. Use this technique when an authentic source excerpt helps the story. It does not require finding a separate article for every claim or fact-checking the final script again.
 
-## Mandatory intake
+## Source and staging
 
-Before coding, ask for any missing decision:
+Use the actual supplied/acquired article or document, preserving publication identity, dates, text and necessary qualifications. Choose the relevant crop and retain sufficient attribution. Report a mismatch with narration rather than fabricating a headline or altering a quote. Missing evidence is manual_required, never a realistic fake source placeholder.
 
-> Which format do you want: 4:3 half-screen Instagram insert or 9:16 full-screen Instagram? And which background: warm light, clean dark, light grid, or dark grid?
+A light article surface can sit inside the dark/green episode. Type, paper, crop and camera respond to the source and destination size. Do not require one serif headline layout, fixed line count or repeated centered card. Avoid duplicate narration headings and unnecessary metadata that competes with the excerpt.
 
-- 4:3 insert: 1440×1080, designed to remain readable at roughly half of a 9:16 frame.
-- 9:16 full-screen: 1080×1920, respecting caption/interface zones.
-- Use 16:9 only when explicitly requested.
-- If the user delegates the background, use warm light.
+## Compose the source as part of the scene
 
-The article paper can remain light on a clean-dark or dark-grid scene. Do not silently change the whole composition to dark.
+Choose whether to enter through a cropped headline, an angled paper edge, a detail closeup or a wider source view. A source can be large and partially outside the frame while the necessary identity/excerpt stays readable. Use paper thickness, image cutouts, contact shadows, selective focus and moving foreground where they support the adopted composition. Give the actual highlighted passage a readable destination instead of leaving it tiny inside a generic centered card.
 
-## Absolute visual ban
+Use crop/mask/compositing tools under the [asset workflow](../dukun-bursa-production/references/asset-planning.md); preserve the original source and separate derivatives. Connect the source reveal and exit to adjacent imagery or attention rather than assigning every insert the same slide/fade.
 
-Zero neon, glow, bloom, luminous edges, colored shadows, cyan-purple gradients, gradient orbs, radial color washes, glassmorphism, cyberpunk lighting, or vibe-coded AI decoration. Highlights must look like physical marker/paper treatment—not emitted light.
+## Layered highlight
 
-Reject any prohibited treatment before delivery.
+Separate the source/paper, marker and readable text. Place the marker behind the words and above the paper. When using a screenshot, use a blend/mask treatment that preserves the original glyphs; do not invent replacement source typography or wording to solve layering.
 
-## Approved reference
+Anchor marker coordinates to the source crop so zoom and perspective move text and strokes together. Use an irregular SVG shape or a suitable existing tool. Rough.js is optional, not a dependency requirement. Animate a mask/wipe through meaningful phrases after they become readable, then retain enough time to understand the highlighted text.
 
-Inspect `assets/examples/article-highlight.mp4` and contact/reference frames before coding. Continue its editorial hierarchy, generous paper spacing, restrained marker treatment, slow camera, and legibility. Use the canonical repository gallery when local assets are unavailable: `https://github.com/Liamrjohnston/remotion-motion-graphics-skill`.
+Choose marker color and opacity for contrast and the current scene. Use physical ink/marker treatment rather than emitted light. Focus changes, perspective and a slow push are options, not compulsory moves. Read [cinematic camera](../cinematic-camera/SKILL.md) only if a camera mechanism is needed.
 
-## When to use
+## Verify in Studio
 
-Use for:
-
-- Informative/news/release/trend beats.
-- “Something changed or launched” proof.
-- Real article excerpts with meaningful highlighted phrases.
-- Non-terminal evidence where editorial material clarifies the point.
-
-Use `terminal-inserts` for CLI/setup/agent-run stories. Use authentic product footage/UI when the beat is a product demo.
-
-## Core architecture
-
-Do not flatten the article when marker strokes must sit behind text. Build layered Remotion DOM/SVG:
-
-1. Selected scene surface.
-2. Editorial paper/card with generous safe padding.
-3. Rough.js/SVG marker layer above paper.
-4. DOM/SVG text above marker.
-
-The marker must sit visibly behind words and above paper.
-
-## Material and layout
-
-- Paper: warm white/off-white with neutral border and soft neutral shadow; never colored glow.
-- Typography: editorial/news hierarchy—small section label, large serif/editorial headline, muted byline/date, and at most 2–3 short body lines.
-- Highlights: restrained semi-transparent physical marker color such as muted yellow; never fluorescent.
-- Use real article/source identity and supplied copy. Do not invent publications, dates, claims, or quotes.
-- Hard-wrap intentionally and keep text inside transformed safe margins.
-- Do not center like a title slide; it should feel like an authentic article excerpt.
-- Remove nonessential pills/buttons/source clutter if unreadable at destination size.
-
-## Animation
-
-- Begin with a brief restrained blur-to-focus only when it supports the approved reference; blur is optical focus, not glow.
-- No marker visible during the early focus phase.
-- Use a slow subtle camera push and restrained perspective rotation.
-- Start marker strokes after focus settles.
-- Draw each highlight left-to-right using a mask/wipe.
-- Sequence highlights; never reveal all at once.
-- End with all key phrases readable and a stable hold.
-- Drive animation with `useCurrentFrame()`, `spring()`, and `interpolate()`; no CSS animation.
-
-## Highlighter rules
-
-- Use rough.js or an irregular SVG marker shape.
-- Marker remains behind text.
-- Slight imperfection is good; a perfect gradient rectangle is not.
-- Highlight only meaningful verified phrases, not whole paragraphs.
-- Marker opacity must preserve text contrast.
-- No fluorescent yellow, light emission, blur halo, or glowing edge.
-
-## No redundant narration
-
-Article/source text may appear when it is the actual evidence. Do not add a separate headline that merely repeats the spoken VO. Use only the authentic excerpt and minimal structural metadata.
-
-## First-pass rejection gate
-
-Do not deliver until every answer is “no”:
-
-1. Was format or background unconfirmed?
-2. Is there neon, glow, luminous marker treatment, colored shadow, gradient wash, or glassmorphism?
-3. Is the source/article identity or claim invented?
-4. Is the card a generic centered title slide instead of an editorial surface?
-5. Is any key text unreadable at the selected Instagram placement?
-6. Does marker sit above/obscure text or appear too early?
-7. Does the camera crop the paper or create empty travel?
-8. Does the result miss the approved reference’s restraint and polish?
-
-Revise privately until the gate passes.
-
-## QA and delivery
-
-1. Typecheck or run the smallest meaningful validation.
-2. Render an early no-highlight still, a mid-stroke still, a final-highlight still, and the end hold.
-3. Confirm the marker is invisible early, behind text, and complete at the end.
-4. Inspect for clipping, unreadable copy, invented source details, neon/glow, and weak framing.
-5. Deliver MP4 with dimensions, duration, exact render command, and editor placement note.
+Inspect a pre-highlight state, a mid-stroke state and the completed excerpt when relevant. Play the reveal to check timing, source visibility and reading time. Check stroke alignment after transforms and ensure the highlight does not obscure glyphs. Follow production's bounded verification; no independent intake, candidate export, critic score or delivery gate is required.

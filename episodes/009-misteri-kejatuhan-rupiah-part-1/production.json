@@ -1,0 +1,97 @@
+{
+  "stage": "full-redesign-preview",
+  "notes": [
+    {
+      "stage": "storyboard",
+      "note": "Four originals bound and hashed; full audio 156.52s / 4696f. Visual acquisition and storyboard ready for chat review. Proposed investor FX sample 35.90-63.60s; no implementation/export approval."
+    },
+    {
+      "stage": "full-implementation-no-preview",
+      "note": "Approved storyboard and explicit direct full implementation, skipping sample/preview. Implemented all 4696 frames, original narration at 1x, authentic articles, investment calculation, conditional dollar flows, captions and selective SFX. No preview or export generated. Technical checks passed for episode; perceptual review remains pending."
+    },
+    {
+      "stage": "revision-review",
+      "note": "User authorizes visual review/screenshots of full episode. Likes background direction but finds it plain. Captured representative scenes and boundary pairs; sampled live playback. Audit identifies investor crop/rail remnants, sparse spatial staging and abrupt handoffs. No implementation edits or export."
+    },
+    {
+      "stage": "revision-preview",
+      "note": "Material fibers and scoped scene depth implemented; investor departure/reframe cleans crop and rail remnants; three overlapping handoffs added. Targeted code checks, final frames and sampled technical playback pass. Full perceptual sync/user approval pending, no export."
+    },
+    {
+      "stage": "revision-review",
+      "note": "User reports revised preview looks chaotic. Reproduced opening and MSCI superimposed at 2s on existing port 3000; port 3001 was no longer running. Restarted verified project Studio at port 3000 as hidden detached process. Fresh captures at 2s, 56s, 113s now show correctly separated scenes. No further visual code changes. User rejection is not superseded by this technical recovery."
+    },
+    {
+      "stage": "revision-review",
+      "note": "User rejects current visual design: website-like left-aligned templates, uniform/sluggish animation, weak reveals/exits/camera and uninteresting composition. This is aesthetic feedback separate from the earlier Studio state failure. Code audit finds one shared inOut(cubic) helper across motions and a mainly horizontal investor camera. Reference comparison points to framing/scale/overlap/focus and varied action rhythm not translated into the implementation. No new video or skill edits made during diagnosis."
+    },
+    {
+      "stage": "full-redesign-preview",
+      "note": "New full RupiahPart1Redesign composition covers the entire narration with new editorial staging, source crops, object-led camera and distinct motion profiles. Previous implementation preserved. Targeted checks and sampled visual/playback evidence recorded. User aesthetic approval and full perceptual sync pending; no export."
+    }
+  ],
+  "approvals": [
+    {
+      "date": "2026-11-27",
+      "scope": "storyboard approval and direct full episode implementation without sample or preview",
+      "userWording": "Bro, gue pengen lo lanjut episode 9. Storyboard gue setujui. Coba nggak usah generate preview, tapi langsung aja implementasi satu video full.",
+      "exportApproved": false
+    },
+    {
+      "date": "2026-11-27",
+      "scope": "Implement current visual-audit revisions",
+      "userWording": "oke gas implementasi",
+      "exportApproved": false
+    },
+    {
+      "date": "2026-11-27",
+      "scope": "Implement reference-led redesign; prior explicit direct-full instruction remains applicable to episode 9",
+      "userWording": "Sekarang, tolong implementasi redesign-nya.",
+      "exportApproved": false
+    }
+  ],
+  "decisions": {
+    "format": "1080x1920 at 30fps",
+    "durationSeconds": 156.52,
+    "durationInFrames": 4696,
+    "materialAuthority": "Final user transcript/outline; raw PDF is supporting research, no independent fact check",
+    "visualDirection": "Reference-led editorial cutout composition, central/diagonal framing, source focus and purpose-specific camera/animation; pending user review",
+    "sample": "Skipped by explicit user instruction; direct full implementation",
+    "compositionId": "RupiahPart1Redesign",
+    "implementation": "implementation/RedesignEpisode.tsx",
+    "narration": "Original WAV, full 156.52s, default 1x, no trimming",
+    "captions": "Retained transcript-aligned ASR JSON, per-word highlight; source-editable, not inline Caption-editor data",
+    "sound": "Five selective low-volume local foley/money cues; no background music selected",
+    "revisionPreviewUrl": "http://localhost:3000/RupiahPart1Redesign",
+    "previousCompositionId": "RupiahPart1"
+  },
+  "blockers": [],
+  "nextAction": "User reviews full RupiahPart1Redesign, especially pace and composition. No export permission.",
+  "verification": {
+    "inputHashes": "all four originals unchanged",
+    "asr": "317 words, 143 review flags; cached-raw numeric normalization used",
+    "perceptualSpeechSync": false,
+    "compositionImplemented": true,
+    "exported": false,
+    "targetedEslint": "passed for new redesign files and Root",
+    "episodeTypeScript": "passed with episode-only config",
+    "repositoryTypeScript": "blocked by existing TS2322 in episodes/006-global-selloff-part-2/implementation/Episode.tsx:191, not modified",
+    "portability": "passed",
+    "captionStructure": "317 words, exact transcript, valid timestamps",
+    "timeline": "11 contiguous sequence groups cover full 4696 frames, preserving narration anchors; source SFX retained with adjusted visual cue times.",
+    "assets": "13 referenced image assets available and served copies byte-identical; four original input hashes matched",
+    "layoutReviewed": true,
+    "motionReviewed": false,
+    "previewGenerated": true,
+    "evidence": "analysis/implementation-check.json",
+    "technicalPlaybackSampled": true,
+    "visualAudit": "analysis/visual-audit/review.md",
+    "visualAuditLimits": "15 representative scene stills, seven targeted boundary/destination stills, live screenshot checkpoints after playback started at 50s and 93s. Not full perceptual motion/audio review or approval.",
+    "editorDiagnostics": "no errors in four changed files",
+    "visualRevisionEvidence": "analysis/visual-revision/revision.md",
+    "studioRecovery": "analysis/visual-revision/studio-recovery/contact.jpg",
+    "previewUrl": "http://localhost:3000/RupiahPart1Redesign",
+    "redesignEvidence": "analysis/redesign/review.md",
+    "helperChecks": "actual motion helpers clamp, are monotonic and distinguish arrival/exit profiles"
+  }
+}

@@ -1,6 +1,6 @@
 # Approved reference mechanisms
 
-Select by story mechanism. Inspect the bundled MP4 and contact sheet before coding.
+Optional examples, selected by story mechanism. Inspect only useful media when this collection is relevant; local episode references may fit better. These examples do not govern production approval.
 
 ## `openmontage-hook`
 
@@ -63,4 +63,4 @@ For a product action causing a metric/system state consequence.
 - action inside real editor/tool: `kickbacks-same-run-editor`
 - product action → system consequence: `smartlead-prewarmed-burn`
 
-A new concept is allowed. Document why it fits the exact beat better, then inherit camera grammar, scale, restraint, and causal motion from the closest reference. Combine no more than two mechanisms. Novelty cannot become generic decoration.
+Choose or combine mechanisms when they explain the current story. No matching requirement, mechanism quota or fixed sequence applies. Production owns the episode workflow.

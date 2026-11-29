@@ -1,0 +1,90 @@
+{
+  "id": "RupiahPart1Redesign",
+  "results": [
+    {
+      "frame": 45,
+      "missingImages": []
+    },
+    {
+      "frame": 150,
+      "missingImages": []
+    },
+    {
+      "frame": 300,
+      "missingImages": []
+    },
+    {
+      "frame": 615,
+      "missingImages": []
+    },
+    {
+      "frame": 930,
+      "missingImages": []
+    },
+    {
+      "frame": 1260,
+      "missingImages": []
+    },
+    {
+      "frame": 1395,
+      "missingImages": []
+    },
+    {
+      "frame": 1605,
+      "missingImages": []
+    },
+    {
+      "frame": 1710,
+      "missingImages": []
+    },
+    {
+      "frame": 2190,
+      "missingImages": []
+    },
+    {
+      "frame": 2370,
+      "missingImages": []
+    },
+    {
+      "frame": 2580,
+      "missingImages": []
+    },
+    {
+      "frame": 2895,
+      "missingImages": []
+    },
+    {
+      "frame": 3060,
+      "missingImages": []
+    },
+    {
+      "frame": 3390,
+      "missingImages": []
+    },
+    {
+      "frame": 3540,
+      "missingImages": []
+    },
+    {
+      "frame": 3780,
+      "missingImages": []
+    },
+    {
+      "frame": 3930,
+      "missingImages": []
+    },
+    {
+      "frame": 4200,
+      "missingImages": []
+    },
+    {
+      "frame": 4530,
+      "missingImages": []
+    },
+    {
+      "frame": 4650,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

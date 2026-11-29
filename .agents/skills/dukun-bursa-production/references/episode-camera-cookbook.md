@@ -1,6 +1,6 @@
 # Episode-derived camera and transition cookbook
 
-Code-reading study of episode 2, The Fed/Rupiah. These are Markdown examples, not executable components to import. All relevant timing/easing is included locally; using this cookbook needs no source checkout. The user expressed liking transitions/camera movement in the currently active episode; its identity is awaiting confirmation, so these episode-2 patterns are candidates, not blanket approved defaults.
+Code-reading study of episode 2, The Fed/Rupiah. These are optional Markdown examples, not executable components or approved defaults for new episodes. All relevant timing/easing is included locally; no source checkout is needed.
 
 The examples describe 2D layer transforms and focus changes, not a physical camera track. Timing values come from that episode's implementation and narration. Adapt them to the next story and assets. This code study did not add playback verification or export a video.
 

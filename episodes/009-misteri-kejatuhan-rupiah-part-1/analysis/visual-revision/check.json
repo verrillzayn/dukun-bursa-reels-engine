@@ -1,0 +1,54 @@
+{
+  "id": "RupiahPart1",
+  "results": [
+    {
+      "frame": 60,
+      "missingImages": []
+    },
+    {
+      "frame": 570,
+      "missingImages": []
+    },
+    {
+      "frame": 1260,
+      "missingImages": []
+    },
+    {
+      "frame": 1530,
+      "missingImages": []
+    },
+    {
+      "frame": 1680,
+      "missingImages": []
+    },
+    {
+      "frame": 1830,
+      "missingImages": []
+    },
+    {
+      "frame": 1914,
+      "missingImages": []
+    },
+    {
+      "frame": 2580,
+      "missingImages": []
+    },
+    {
+      "frame": 2736,
+      "missingImages": []
+    },
+    {
+      "frame": 2940,
+      "missingImages": []
+    },
+    {
+      "frame": 3153,
+      "missingImages": []
+    },
+    {
+      "frame": 3390,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}
