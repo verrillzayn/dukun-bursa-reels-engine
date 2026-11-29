@@ -16,4 +16,4 @@ For example, the same investor capital could begin close in dollars, become a ru
 
 Plan enough spatial and temporal detail to evaluate the idea before full production. Leave precise coordinates, easing parameters and keyframes to implementation/audio alignment. Label unaligned times provisional. Do not reuse a fixed object count, alignment, shot duration, frame layout or effect sequence across the episode.
 
-Choose the representative moving scene for its remaining visual and motion uncertainty. Its review must test composition, image treatment, rhythm and handoff, not just whether the calculation or diagram works. Update the treatment when the implemented visual idea changes.
+At the consolidated pre-production review, surface the difficult passages, adopted visual direction, key asset candidates and missing artwork. After approval, group connected passages into implementation tickets; local choreography is refined by the assigned worker. No representative moving sample. Update the treatment when the implemented visual idea changes.

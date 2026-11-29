@@ -25,7 +25,7 @@ Use agent-browser for browser acquisition. Follow supplied links and suitable of
 
 For real product surfaces, use supplied or authentic public screenshots/recordings. Simplify density for readability without inventing controls, capabilities, metrics or state.
 
-When acquisition fails, group the requests: asset, shot/function, format or perspective, attempted source and useful alternatives. Placeholder illustrations may test layout and motion if identified clearly. Mark missing factual evidence manual_required; never imitate an unavailable article. Continue ready planning or authorized implementation. Replacing a temporary hero later needs a targeted visual check.
+When acquisition fails, group the requests: asset, shot/function, format or perspective, attempted source and useful alternatives. If required illustrative artwork is unavailable, use a simple plainly labeled box such as PLACEHOLDER — investor artwork at the intended scale/position. Record it in the asset plan and show the limitation during the consolidated pre-production review. It does not block independent production or create a new approval gate. Mark missing factual evidence manual_required; never imitate an unavailable article. Continue ready planning or authorized implementation. Replacing a temporary hero later needs a targeted visual check.
 
 ## Turn source files into composed visual assets
 
@@ -35,7 +35,7 @@ Use available tools such as Pillow, ImageMagick, FFmpeg or Remotion masks for cr
 
 Keep originals immutable. Save cutouts, crops and processed material under the episode's assets/derived with origin, relevant settings and attribution. Inspect alpha edges, unwanted halos, source resolution, material contrast and contact shadows. Separate foreground/background parts when independent depth or motion helps. Crop a large image deliberately instead of shrinking every object to an icon beside text.
 
-For factual screenshots, crop/highlight/grade for readability without rewriting words, inventing missing regions or presenting a composite as original evidence. Fixed brand identity retains its original geometry. For conceptual illustrations, richer compositing and transformed cutouts are welcome when their meaning remains clear. Use the imagegen skill for genuinely generative artwork when appropriate; do not generate replacement news evidence.
+For factual screenshots, crop/highlight/grade for readability without rewriting words, inventing missing regions or presenting a composite as original evidence. Fixed brand identity retains its original geometry. For conceptual illustrations, richer compositing and transformed cutouts are welcome when their meaning remains clear. Use image generation for genuinely generative artwork only if an appropriate capability is available; otherwise acquire suitable art or use a labeled placeholder; do not generate replacement news evidence.
 
 Create a rough assembled frame or useful asset-treatment preview when the planned crop/layer relationship is uncertain. It is design evidence for the existing review point, not a new approval ceremony. Make missing artwork and provisional treatment visible in the asset plan.
 

@@ -10,7 +10,8 @@ import wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STAGES = ['analysis', 'asset-planning', 'acquisition', 'storyboard', 'sample-preview', 'full-preview', 'revision', 'done']
+from production_state import STAGES, update_status, summary
+from tickets import validate_queue, update_ticket
 
 
 def inside(base, path):
@@ -107,7 +108,7 @@ def sync_assets(folder):
             'note': 'Regular copies. Unreferenced old copies are retained; no source is deleted.'}
 
 
-def recent_history(exclude=None):
+def recent_history(exclude=None, query=None):
     records = []
     sequences = set()
     for path in sorted((ROOT / 'production-memory' / 'episodes').glob('*/record.json')):
@@ -123,17 +124,38 @@ def recent_history(exclude=None):
         if record['episodeId'] == exclude:
             continue
         records.append({**record, 'record': path.relative_to(ROOT).as_posix()})
-    return {'episodes': sorted(records, key=lambda r: r['sequence'], reverse=True)[:3],
-            'note': 'Latest three recorded productions, not automatic user approval or global creative rules.'}
+    recent = sorted(records, key=lambda r: r['sequence'], reverse=True)[:3]
+    result = {'episodes': recent, 'note': 'Recent records are not automatic approval or global rules.'}
+    if query:
+        terms = set(re.findall(r'[\w-]+', query.casefold()))
+        candidates = []
+        recent_ids = {r['episodeId'] for r in recent}
+        for record in records:
+            if record['episodeId'] in recent_ids:
+                continue
+            for finding in record['findings']:
+                haystack = ' '.join(str(finding.get(k, '')) for k in ('scope', 'summary', 'tags')).casefold()
+                score = len(terms & set(re.findall(r'[\w-]+', haystack)))
+                if score:
+                    candidates.append((score, record['sequence'], record['episodeId'], finding, record['record']))
+        candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+        result['relevantFindings'] = [{'episodeId': eid, 'finding': f, 'record': path}
+                                      for _, _, eid, f, path in candidates[:3]]
+    return result
 
 
-def bind_inputs(folder, audio, transcript, outline):
+def bind_inputs(folder, audio, transcript, outline, supporting=()):
     input_folder = inside(folder, folder / 'input')
     paths = {key: inside(input_folder, folder / value)
              for key, value in [('audio', audio), ('transcript', transcript), ('outline', outline)]}
     if len(set(paths.values())) != 3 or not all(p.is_file() for p in paths.values()):
         raise ValueError('Provide three distinct existing input files: audio, transcript and outline')
     record = {key: p.relative_to(folder).as_posix() for key, p in paths.items()}
+    extras = [inside(input_folder, folder / value) for value in supporting]
+    if len(set(extras)) != len(extras) or set(extras) & set(paths.values()) or not all(p.is_file() for p in extras):
+        raise ValueError('Supporting materials must be distinct existing input files')
+    if extras:
+        record['supporting'] = [p.relative_to(folder).as_posix() for p in extras]
     save(folder / 'inputs.json', record)
     return record
 
@@ -150,6 +172,7 @@ def main():
         if name == 'status':
             item.add_argument('--stage', choices=STAGES, required=True)
             item.add_argument('--note', required=True)
+            item.add_argument('--next-action')
     item = commands.add_parser('validate-captions')
     item.add_argument('slug')
     item.add_argument('--captions', default='analysis/captions.json')
@@ -160,16 +183,28 @@ def main():
     item.add_argument('--audio', required=True)
     item.add_argument('--transcript', required=True)
     item.add_argument('--outline', required=True)
+    item.add_argument('--supporting', action='append', default=[])
+    item = commands.add_parser('ticket-check')
+    item.add_argument('slug')
+    item = commands.add_parser('ticket-status')
+    item.add_argument('slug')
+    item.add_argument('ticket')
+    item.add_argument('--status', required=True, choices=['pending','in_progress','implemented','accepted','needs_review','blocked'])
+    item.add_argument('--note', default='')
+    item.add_argument('--evidence', action='append', default=[])
+    item.add_argument('--retry', action='store_true')
+    item.add_argument('--reopen', action='store_true')
     item = commands.add_parser('history')
     item.add_argument('--exclude', help='Exclude the current episode ID')
+    item.add_argument('--query', help='Optional mechanism or issue keywords')
     args = parser.parse_args()
     if args.command == 'history':
-        print(json.dumps(recent_history(args.exclude), ensure_ascii=False, indent=2))
+        print(json.dumps(recent_history(args.exclude, args.query), ensure_ascii=False, indent=2))
         return
     folder = episode(args.slug)
     if args.command == 'init':
         folder.mkdir(parents=True, exist_ok=False)
-        for part in ['input', 'assets/source', 'assets/derived', 'analysis', 'implementation']:
+        for part in ['input', 'assets/source', 'assets/derived', 'analysis', 'implementation/sequences', 'implementation/shared']:
             (folder / part).mkdir(parents=True)
         save(folder / 'production.json', {'stage': 'analysis', 'notes': [], 'approvals': []})
         (folder / 'production.md').write_text('# Production\n\nCurrent stage: analysis. No implementation or render approval.\n', encoding='utf-8')
@@ -186,17 +221,25 @@ def main():
         elif args.command == 'sync-assets':
             result = sync_assets(folder)
         elif args.command == 'intake':
-            result = bind_inputs(folder, args.audio, args.transcript, args.outline)
+            result = bind_inputs(folder, args.audio, args.transcript, args.outline, args.supporting)
         elif args.command == 'status':
             path = folder / 'production.json'
             result = json.loads(path.read_text(encoding='utf-8-sig'))
-            result['stage'] = args.stage
-            result['notes'].append(args.note)
+            update_status(result, args.stage, args.note, args.next_action)
+            markdown = summary(result)  # Validate summary before writing canonical state.
             save(path, result)
-            (folder / 'production.md').write_text(
-                '# Production\n\nCurrent stage: ' + args.stage + '\n\n' +
-                '\n'.join('- ' + note for note in result['notes']) +
-                '\n\nSee production.json for recorded approvals. Stage changes do not grant permission.\n', encoding='utf-8')
+            (folder / 'production.md').write_text(markdown, encoding='utf-8')
+        elif args.command in {'ticket-check', 'ticket-status'}:
+            path = folder / 'tickets.json'
+            result = validate_queue(json.loads(path.read_text(encoding='utf-8-sig')))
+            inventory = folder / 'analysis/inventory.json'
+            if inventory.is_file():
+                expected = json.loads(inventory.read_text(encoding='utf-8-sig'))['audio']['durationInFrames']
+                if expected != result['durationInFrames']:
+                    raise ValueError('Ticket duration differs from measured narration')
+            if args.command == 'ticket-status':
+                update_ticket(result, args.ticket, args.status, args.note, args.evidence, args.retry, args.reopen)
+                save(path, result)
         else:
             rows = json.loads(inside(folder, folder / args.captions).read_text(encoding='utf-8-sig'))
             transcript = inside(folder, folder / args.transcript).read_text(encoding='utf-8-sig')

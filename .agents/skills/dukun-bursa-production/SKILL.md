@@ -1,56 +1,38 @@
 ---
 name: dukun-bursa-production
-description: Plan, acquire visual assets, storyboard, produce and revise Dukun Bursa episodes through one staged Studio workflow. Routes motion and camera techniques as needed.
+description: Produce and revise Dukun Bursa videos with one pre-production review followed by serial native-subagent ticket implementation and full Studio review.
 ---
 
 # Dukun Bursa production
 
-This is the single production entry point. Read the current episode's production.md/production.json and latest request first. [AGENTS.md](../../../AGENTS.md) owns workspace and authorization boundaries. Preserve existing scoped approvals and user code edits. For revisions, resume at the affected phase instead of repeating intake or acquisition.
+Single entry point. Follow [AGENTS.md](../../../AGENTS.md) for invariants and authorization. Read the episode's current production state and latest request; resume at the affected phase. Main Agent owns planning, shared files, queue, approvals and integration. Subagents read their assigned packet, not this entire workflow as a new job.
 
-## Phase 1. Intake and story
+## Phase 1 — Pre-production
 
-Use the existing [mechanical tools](../../../docs/tools.md) to bind the final audio, transcript and outline under input with their original names. Audio stays intact at 1x and determines duration. Trust the user's final material as editorial input; do not independently fact-check it. Acquisition obtains visual material for the video, not a second research audit. If an acquired excerpt does not match the narration, report the mismatch without silently rewriting either.
+1. Bind original audio, transcript and outline plus optional supporting materials via [mechanical tools](../../../docs/tools.md). Inspect WAV metadata; align narration using [captions](references/captions.md). Trust final material; acquisition is not a second fact-check.
+2. Read [brand](../../../docs/brand.md), [creative direction](references/creative-direction.md) and relevant [memory](../../../production-memory/README.md). Recall relevant prior feedback in addition to recent cases; distinguish requested changes from approval. Locate visual references in the [reference index](../../../research/index.md). Inspect actual relevant imagery/passage for a new direction; reuse valid studies.
+3. Outline narrative beats and rough visual relationships before acquiring artwork. Follow [asset planning](references/asset-planning.md), search existing episodes, acquire suitable assets, plan crop/cutout/scale and record provenance. Unavailable illustrative artwork becomes an explicitly labeled simple placeholder, not a blocker by itself. Never imitate a missing factual article. Report consequential evidence/editorial issues.
+4. Write [storyboard](references/storyboard.md) for the full narration; record concrete reference-to-design choices and evolving action/handoffs. Read [motion graphics](../motion-graphics/SKILL.md) for object/type choreography, [cinematic camera](../cinematic-camera/SKILL.md) for framing; other techniques only when relevant. Read article highlights for source inserts, terminal inserts only for genuine CLI topics, and reverse-engineer-video only when existing studies are insufficient.
+5. Stop for **one consolidated creative review** in chat: concise story/visual direction, theme/accents/fonts, important asset candidates (show actual thumbnails when useful), missing items/placeholders, and only material questions. Do not assign the user code or long document review. Record the user's actual approval and scope. No moving sample or additional mandatory intermediate approval. If already explicitly approved, do not ask again.
 
-Read up to three recent [production-memory summaries](../../../production-memory/README.md), opening evidence only for relevant findings. Read [brand](../../../docs/brand.md) and [creative direction](references/creative-direction.md). Establish both the explanatory challenge and the intended visual ambition. Engineering/token economy does not lower the creative quality target. Done when inputs, audio duration, story and visual challenges are clear.
+## Phase 2 — Ticket production
 
-## Phase 2. Visual direction and acquisition
+Before writing scene code, verify native delegation in the current harness by actually spawning and waiting for the configured agents in read-only probe mode (serially, then close them). Both motion_designer and visual_critic must be usable. Verify real tool events, not a claimed string. If unavailable or lost during work, persist the blocker and stop production; ask the user to switch to a supporting Codex harness. No single-agent fallback. See [ticket contract](references/ticket-contract.md).
 
-Follow [asset planning](references/asset-planning.md) for every visual layer, including article crops, objects, textures and decor. The asset guide covers cross-episode search, independent acquisition and native/artwork decisions.
+After pre-production approval:
 
-Read [motion graphics](../motion-graphics/SKILL.md) to choose meaningful objects and actions. Use the [reference index](../../../research/index.md) to locate relevant material. For a new direction or rejected design, inspect actual reference images and the useful video passage; translate observed composition/motion into concrete adopted decisions in the storyboard. Reuse valid studies, not vague style labels. Use [reverse-engineer-video](../reverse-engineer-video/SKILL.md) only when a fresh study is necessary. References inform technique, not a mandatory layout or an approved-render quota.
+- Main Agent creates the episode's tickets.json from aligned storyboard beats, prepares episode-local shared art direction, timeline/registration, audio and captions. Reuse stable primitives in src/primitives where appropriate; retain creative choices in episode code. Use relevant Remotion technical references, not their alternate lifecycle rules.
+- Work serially. Choose a ready ticket in timeline order when possible. Spawn a fresh native motion_designer with bounded context and explicit file ownership; do not fork the full parent conversation if the harness provides that option. Wait, collect changes and evidence, close the worker before starting another. Do not let workers edit shared queue, approval, Root or other tickets. Main Agent is sole state writer.
+- Each ticket receives local choreography planning, implementation and proportionate review of actual Studio states. Simple tickets get self-review; complex motion, causal shared worlds, tricky source/camera handoffs or repeated defects get independent visual_critic review. Follow [verification](references/verification.md). No mandatory sample, score, extra approval or MP4 export.
+- Main Agent records review evidence and verdict. Fix material defects with at most two automatic revision attempts per ticket after the initial implementation. If unresolved, mark needs_review and continue independent ready work. Block dependent tickets only when their required state is unavailable. Missing artwork placeholders remain visible and tracked. Never claim unavailable visual or audio verification passed.
+- Integrate each completed ticket into the actual episode composition so previews use real global timing/audio and adjacent states. Main Agent owns integration and checks cross-ticket boundaries. Independently review final continuity with visual_critic, targeting problematic joins rather than rechecking every frame. Persist progress and next action before switching sessions.
 
-Done when the direction has concrete reference-based design decisions and the visual asset list includes suitable source files, planned crop/cutout/composite treatments, native elements with reasons and any unfinished needs. Prefer reviewing this in chat before storyboard; consolidate with the next phase when appropriate. Do not invent missing evidence.
+Deliver the full Studio preview with known limitations, placeholders and any unresolved/blocked tickets. If full coverage is not implemented, call it incomplete, not finished. Review the actual running composition/URL. The user reviews the whole video, not each ticket. No final export unless explicitly requested.
 
-## Phase 3. Storyboard and choreography
+## Phase 3 — Revision and export
 
-Write an episode-specific storyboard, using [storyboard guidance](references/storyboard.md). Specify the composed frame, asset treatment, evolving action, timing character and framing journey with detail proportional to difficulty. Avoid leaving implementation with only narration plus a generic hero/support list.
+Apply user feedback to affected tickets and adjacent handoffs; preserve unrelated work. Reopen only affected tickets, reset automatic retry budget for this new user-directed revision, delegate implementation serially using the same native-agent requirement. Update relevant storyboard decisions, evidence, and [production memory](../../../production-memory/README.md). For a material new editorial/creative direction, clarify that change in chat; do not restart intake or impose a sample gate. Export only within actual explicit export authorization and disclose remaining placeholders/limitations before export.
 
-Read [cinematic camera](../cinematic-camera/SKILL.md) during visual planning to choose framing, scale, focus and handoffs. Choose movement or a deliberately static shot for the passage; avoid defaulting the episode to stationary left-aligned slides. Read [article highlights](../article-highlights/SKILL.md) for source inserts and [terminal inserts](../terminal-inserts/SKILL.md) only for genuine CLI subjects. Read only techniques needed by the passage.
+## State and resume
 
-Done when the full narration is accounted for, asset needs are mapped, and a challenging moving sample with an adjacent handoff is selected. Review direction/assets/storyboard with the user before implementation. This is one creative review point, not a request for approval after every internal phase.
-
-## Phase 4. Moving sample
-
-After implementation is authorized, consult only relevant sections of [Remotion best practices](../remotion-best-practices/SKILL.md). Build a representative fully composed moving scene and handoff at its actual narration position in Studio, preserving full audio. Include the intended asset processing, supporting imagery, camera and motion character; a technical diagram-only prototype does not establish the proposed visual quality. Keep episode-specific design in episode code and position/color/opacity values easy to find. Consult [code recipes](references/visual-code-recipes.md) only for a relevant implementation example. Follow the [caption workflow](references/captions.md); default captions highlight each spoken word.
-
-Use [verification](references/verification.md) for still layout and actual moving playback. Compare the actual composition and pace with the adopted reference mechanism. Inspect moving playback and representative states; distinguish creative judgment from technical playback. Verify the same running URL the user will receive. Report placeholders before review; they permit evaluation of implemented composition/motion, not approval of unfinished artwork.
-
-Done when the sample can be reviewed in Studio with scoped verification and remaining asset needs stated. Wait for sample approval and instructions to continue before building the full episode. Earlier explicit instructions still apply; never ask again for an already settled choice or permission.
-
-## Phase 5. Full episode
-
-Carry the sample's liked explanatory mechanism into the remaining narration, designing each passage for its own meaning. Do not repeat its layout, mascot treatment or entrance pattern automatically. Complete visuals, transitions and audio cues; preserve original narration and valid caption alignment. Inspect representative consecutive shots and important moving passages, especially the explanation outside the approved sample.
-
-Done when the entire narration has visuals, targeted checks are complete and the full Studio preview is ready for user review. State separately what was checked for layout, motion and speech sync. A still pass or running playback clock is not a motion/sync pass.
-
-## Phase 6. Revision and export
-
-For local defects, revise affected shots and adjacent transitions. If the user rejects the overall composition or motion language, redesign that affected passage from its visual treatment rather than adding wallpaper to the rejected layout. Preserve unrelated work and reuse valid checks/data. After two unsuccessful fix/retest cycles, report the remaining issue. Export video only on explicit export approval, into the matching episode's out folder. Review scores, stage labels and tools cannot authorize work or establish user approval.
-
-## Progress and review
-
-Maintain production.md as the compact current state and production.json as structured history. Record phase, next action, active visual decisions, actual scoped approvals with user wording, asset blockers/placeholders and verification limits. Update production memory after meaningful feedback, distinguishing reported fixes from user likes.
-
-At review points, give a concise chat summary, relevant preview/images, grouped requests for missing assets and a recommended next decision. Save the detailed storyboard for continuity; do not require the user to read it all. Missing assets do not block independent ready work within the authorized scope.
-
-The imported promptible gate is retired; its manifests and scores are historical, not approval. Mechanical tools handle files and validation; visual explanation remains a creative decision. Token savings require measurement.
+production.json is canonical for current decisions, actual approvals, blockers, history and next action; production.md is a generated compact summary. tickets.json holds execution state and evidence pointers. Main Agent uses the mechanical status/ticket commands documented in [tools](../../../docs/tools.md). On resume verify current files and approvals, recover an interrupted ticket rather than blindly marking it done, and reuse valid checks. A stage or ticket status is never authorization.

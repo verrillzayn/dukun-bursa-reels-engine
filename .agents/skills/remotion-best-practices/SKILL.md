@@ -4,6 +4,10 @@ description: Router for all Remotion skills
 version: 4.0.543
 ---
 
+## Dukun Bursa scope
+
+For episode work, the Dukun Bursa production skill owns the lifecycle, pre-production approval, ticket orchestration and Studio/export timing. Treat the following lifecycle defaults as technical guidance only; do not open a sample, ask for a second approval, or start Studio contrary to that workflow or an explicit user instruction. Read only the technical sections relevant to the assigned work.
+
 ## Preserve user changes
 
 Users may make edits in the code outside of the conversation.

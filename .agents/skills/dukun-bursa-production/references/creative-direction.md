@@ -4,7 +4,7 @@ Dukun Bursa is editorial motion design for video. Compose an image that changes 
 
 ## Translate the reference into a design
 
-For a new visual direction, a representative scene, or a rejected design, open the actual relevant local reference images and video passage. Read existing breakdowns first to locate it. Use a few relevant frames and moving playback when available; do not rerun whole-video analysis or inspect an arbitrary quota. Static images establish composition, not motion curves. Sampled video frames establish visible state changes, not exact original easing/keyframes.
+For a new visual direction, a complex ticket, or a rejected design, open the actual relevant local reference images and video passage. Read existing breakdowns first to locate it. Use a few relevant frames and moving playback when available; do not rerun whole-video analysis or inspect an arbitrary quota. Static images establish composition, not motion curves. Sampled video frames establish visible state changes, not exact original easing/keyframes.
 
 In the existing storyboard or revision note, record a short bridge from observation to design: what the reference does, what the episode adopts, and how the subject/assets change. "Vox-style, layered, cinematic" is not a design decision. Specify, for example, which large foreground object crosses a document, how the crop leads to the highlighted passage, and where focus settles. Reuse the observation when the same mechanism is unchanged.
 
