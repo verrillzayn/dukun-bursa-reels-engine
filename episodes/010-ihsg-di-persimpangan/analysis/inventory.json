@@ -1,0 +1,28 @@
+{
+  "audio": {
+    "durationSeconds": 171.16,
+    "durationInFrames": 5135,
+    "fps": 30.0,
+    "sampleRate": 44100,
+    "channels": 1,
+    "sampleWidth": 2,
+    "samples": 7548156
+  },
+  "files": [
+    {
+      "path": "input/01a22556-07c3-7004-bf7d-8b37792814a0-1795922902595-36fb995c-088e-489e-bae4-4b5eaaa25302-mono.wav",
+      "bytes": 15096356,
+      "sha256": "72af52dfda0231ed679c0f2cd67c82c2949acc20295ea474add998f4ba80aa41"
+    },
+    {
+      "path": "input/dukun_bursa_ihsg_di_persimpangan_29_november_2026_130detik_alur_materi_dan_sumber.md",
+      "bytes": 18772,
+      "sha256": "cbf468832988f8f101e0ab170c4071329ae4c0df9433041f1c2d6e0963e5495b"
+    },
+    {
+      "path": "input/dukun_bursa_ihsg_di_persimpangan_29_november_2026_130detik_transkrip_tanpa_timestamp.txt",
+      "bytes": 2328,
+      "sha256": "d1443bc1c2816d31ad1b7dadf7dd97585b7d950f90bc9631ba04353388447cca"
+    }
+  ]
+}

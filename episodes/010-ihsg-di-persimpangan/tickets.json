@@ -1,0 +1,223 @@
+{
+  "durationInFrames": 5135,
+  "tickets": [
+    {
+      "id": "T01",
+      "passages": [
+        "T01"
+      ],
+      "startFrame": 0,
+      "endFrame": 696,
+      "objective": "Paradox and calendar warning: DSSA falls; IHSG and foreign inflow revealed; 30 NOV calendar occludes into investigation",
+      "references": [
+        "static-reels-004",
+        "static-reels-006"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "DSSA falls",
+      "exitState": "Clean intentional handoff to next passage; no lingering objects outside owned Sequence",
+      "implementation": "implementation/sequences/T01-Paradox.tsx",
+      "dependencies": [],
+      "complex": false,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Sampled integrated Studio states clear; full perceptual sync unverified",
+        "evidence": [
+          "analysis/tickets/T01/review.md"
+        ]
+      }
+    },
+    {
+      "id": "T02",
+      "passages": [
+        "T02"
+      ],
+      "startFrame": 696,
+      "endFrame": 1496,
+      "objective": "DSSA investigation and distinct amounts: Dugaan manipulation, 3 suspects, 210% in 2024, Rp10T vs Rp16T not added",
+      "references": [
+        "static-reels-004",
+        "static-reels-006"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "Dugaan manipulation, 3 suspects, 210% in 2024, Rp10T vs Rp16T not added",
+      "exitState": "Clean intentional handoff to next passage; no lingering objects outside owned Sequence",
+      "implementation": "implementation/sequences/T02-Investigation.tsx",
+      "dependencies": [],
+      "complex": false,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Sampled actual states and entry boundary clear; perceptual sync unverified",
+        "evidence": [
+          "analysis/tickets/T02/review.md"
+        ]
+      }
+    },
+    {
+      "id": "T03",
+      "passages": [
+        "T03"
+      ],
+      "startFrame": 1496,
+      "endFrame": 1963,
+      "objective": "Reform hope and administrative suspensions: Question becomes hope; five ticker suspensions separate from criminal case",
+      "references": [
+        "static-reels-004",
+        "static-reels-006"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "Question becomes hope",
+      "exitState": "Clean intentional handoff to next passage; no lingering objects outside owned Sequence",
+      "implementation": "implementation/sequences/T03-Reform.tsx",
+      "dependencies": [],
+      "complex": false,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Actual sampled states and T02 join clear; full perceptual sync unverified",
+        "evidence": [
+          "analysis/tickets/T03/review.md",
+          "analysis/tickets/T03/contrast-fix/frame-1648.png"
+        ]
+      }
+    },
+    {
+      "id": "T04",
+      "passages": [
+        "T04"
+      ],
+      "startFrame": 1963,
+      "endFrame": 2961,
+      "objective": "MSCI calendar, migration and portfolio replication: 30NOV close then 1DEC; BRPT exits, BRMS moves; portfolio follows; Ajaib estimate",
+      "references": [
+        "static-reels-004",
+        "static-reels-006"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "30NOV close then 1DEC",
+      "exitState": "Clean intentional handoff to next passage; no lingering objects outside owned Sequence",
+      "implementation": "implementation/sequences/T04-Rebalance.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "implemented",
+      "attempts": 0,
+      "review": {
+        "note": "Initial worker fixes verified in actual Studio: BRPT outside SmallCap, seven exits readable, fund holding visible. Independent critic pending.",
+        "evidence": [
+          "analysis/tickets/T04/studio-fixed/check.json"
+        ]
+      }
+    },
+    {
+      "id": "T05",
+      "passages": [
+        "T05"
+      ],
+      "startFrame": 2961,
+      "endFrame": 3480,
+      "objective": "Reclassification distinction and JISDOR: Separate consultation horizon then travel to six JISDOR observations",
+      "references": [
+        "static-reels-004",
+        "static-reels-006"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "Separate consultation horizon then travel to six JISDOR observations",
+      "exitState": "Clean intentional handoff to next passage; no lingering objects outside owned Sequence",
+      "implementation": "implementation/sequences/T05-Rupiah.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "implemented",
+      "attempts": 0,
+      "review": {
+        "note": "Distinct timelines and six-point JISDOR chart integrated; axis collision fixed; independent critic pending",
+        "evidence": [
+          "analysis/tickets/T05/chart-fix/frame-3341.png"
+        ]
+      }
+    },
+    {
+      "id": "T06",
+      "passages": [
+        "T06"
+      ],
+      "startFrame": 3480,
+      "endFrame": 3934,
+      "objective": "PCE, Treasury yield and employment calendar: Separate annual inflation/yield measurements, NFP as conditional signal",
+      "references": [
+        "static-reels-004",
+        "static-reels-006"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "Separate annual inflation/yield measurements, NFP as conditional signal",
+      "exitState": "Clean intentional handoff to next passage; no lingering objects outside owned Sequence",
+      "implementation": "implementation/sequences/T06-Macro.tsx",
+      "dependencies": [],
+      "complex": false,
+      "status": "in_progress",
+      "attempts": 0,
+      "review": null
+    },
+    {
+      "id": "T07",
+      "passages": [
+        "T07"
+      ],
+      "startFrame": 3934,
+      "endFrame": 4307,
+      "objective": "Energy cost pressure and policy dilemma: Brent and rupiah push import costs, subsidy vs inflation, wacana not decision",
+      "references": [
+        "static-reels-004",
+        "static-reels-006"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "Brent and rupiah push import costs, subsidy vs inflation, wacana not decision",
+      "exitState": "Clean intentional handoff to next passage; no lingering objects outside owned Sequence",
+      "implementation": "implementation/sequences/T07-Energy.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "pending",
+      "attempts": 0,
+      "review": null
+    },
+    {
+      "id": "T08",
+      "passages": [
+        "T08"
+      ],
+      "startFrame": 4307,
+      "endFrame": 5135,
+      "objective": "Wangsit and three monitoring indicators: Mascot editorial close; reconnect MSCI, flow and rupiah; educational disclaimer",
+      "references": [
+        "static-reels-004",
+        "static-reels-006"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "Mascot editorial close",
+      "exitState": "Clean intentional handoff to next passage; no lingering objects outside owned Sequence",
+      "implementation": "implementation/sequences/T08-Wangsit.tsx",
+      "dependencies": [],
+      "complex": false,
+      "status": "pending",
+      "attempts": 0,
+      "review": null
+    }
+  ]
+}

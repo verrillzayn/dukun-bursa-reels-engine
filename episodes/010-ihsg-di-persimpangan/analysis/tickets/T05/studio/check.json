@@ -1,0 +1,38 @@
+{
+  "id": "IhsgPersimpangan",
+  "results": [
+    {
+      "frame": 2961,
+      "missingImages": []
+    },
+    {
+      "frame": 3009,
+      "missingImages": []
+    },
+    {
+      "frame": 3081,
+      "missingImages": []
+    },
+    {
+      "frame": 3171,
+      "missingImages": []
+    },
+    {
+      "frame": 3254,
+      "missingImages": []
+    },
+    {
+      "frame": 3341,
+      "missingImages": []
+    },
+    {
+      "frame": 3440,
+      "missingImages": []
+    },
+    {
+      "frame": 3479,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

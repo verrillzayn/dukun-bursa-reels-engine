@@ -1,0 +1,83 @@
+{
+  "acquiredAt": "2026-11-29",
+  "records": [
+    {
+      "path": "assets/source/brand/logo-dukun-bursa-white.png",
+      "origin": "public/brand/logo-dukun-bursa-white.png",
+      "kind": "brand",
+      "sha256": "fc9e72d1ddf68295be80aa676d3c511365322a5c91f82be2dd4cfbf9c995060b",
+      "note": "Existing fixed identity; grain optional material.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/brand/logo-dukun-bursa-white.png"
+    },
+    {
+      "path": "assets/source/brand/mascot-pointing.png",
+      "origin": "public/brand/mascot-pointing.png",
+      "kind": "brand",
+      "sha256": "837472c5bcec8768bb088e422e7bdd3712ce3f65dd285faf76975fc39d273cf7",
+      "note": "Existing fixed identity; grain optional material.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/brand/mascot-pointing.png"
+    },
+    {
+      "path": "assets/source/brand/mascot-open.png",
+      "origin": "public/brand/mascot-open.png",
+      "kind": "brand",
+      "sha256": "e21938f10a09b9627b43142af6623f512edb70211e3041500e25e4f5cfb4f36f",
+      "note": "Existing fixed identity; grain optional material.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/brand/mascot-open.png"
+    },
+    {
+      "path": "assets/source/currency/Rupiah_100000.png",
+      "origin": "episodes/003-kasta-uang-likuiditas/assets/source/8_Ilustrasi_Uang_Rupiah_PNG/Rupiah_100000.png",
+      "kind": "conceptual artwork",
+      "sha256": "f326461a4bee1e3906db07deb7c765db4a451f143daf125b31b99232051f7b37",
+      "note": "User supplied in episode 3; illustrated rupiah, not a factual banknote photo. Limited raster size, no extreme zoom.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/currency/Rupiah_100000.png"
+    },
+    {
+      "path": "assets/source/elements/the-fed.png",
+      "origin": "episodes/006-global-selloff-part-2/assets/sources/elements/the-fed.png",
+      "kind": "conceptual artwork",
+      "sha256": "2b00a309176eda48e86c4376352c008fabccc64b074ff86581744b26a7fb1aa4",
+      "note": "User-supplied architectural artwork from episode 6, not a current event photo.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/elements/the-fed.png"
+    },
+    {
+      "path": "assets/source/elements/icons8-stack-of-money.svg",
+      "origin": "episodes/007-global-selloff-part-3/assets/sources/manual-assets/icons8-stack-of-money.svg",
+      "kind": "conceptual artwork",
+      "sha256": "66671cd4851532b1b828909e565738c5f38407bf41c6c9dba5f558d37c8da5eb",
+      "note": "Existing user-supplied artwork; original license evidence remains in prior episode/session. SVG screened for executable/external content.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/elements/icons8-stack-of-money.svg"
+    },
+    {
+      "path": "assets/source/identity/msci-official-white.svg",
+      "origin": "episodes/008-msci-klarifikasi/assets/source/identity/msci-official-white.svg",
+      "kind": "identity",
+      "sha256": "c260c14717ab93c27b01e2a641144faf675290328f3475b6cc3bbdca0e1c59d1",
+      "note": "Official SVG acquired previously; origin/provenance remains with episode 8. No new classification decision implied.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/identity/msci-official-white.svg"
+    },
+    {
+      "path": "assets/source/textures/Paper001_1K-JPG_Color.jpg",
+      "origin": "episodes/004-bi-rate-6-persen/assets/source/textures/Paper001_1K-JPG_Color.jpg",
+      "kind": "material",
+      "sha256": "e8db6f5b91f7882f4711ab5b2dc5c2e91f822d4f80a7d0081991532cf5cd9b9a",
+      "note": "Local ambientCG maps; original provenance in episode 4. Candidates, not an approved preset.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/textures/Paper001_1K-JPG_Color.jpg"
+    },
+    {
+      "path": "assets/source/textures/Paper003_1K-JPG_Color.jpg",
+      "origin": "episodes/004-bi-rate-6-persen/assets/source/textures/Paper003_1K-JPG_Color.jpg",
+      "kind": "material",
+      "sha256": "78a89e7a1f0da87ec00bfcd846d9cb9cb84af2180518186d25e9988015b77f9a",
+      "note": "Local ambientCG maps; original provenance in episode 4. Candidates, not an approved preset.",
+      "reusedFrom": "episodes/009-misteri-kejatuhan-rupiah-part-1/assets/source/textures/Paper003_1K-JPG_Color.jpg"
+    },
+    {
+      "path": "assets/derived/fed-readable.png",
+      "origin": "assets/source/elements/the-fed.png",
+      "kind": "conceptual artwork derivative",
+      "treatment": "RGB brightness x2.1, original alpha preserved, architectural illustration, not current event evidence."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "globalStartFrame": 1496,
+  "globalEndFrame": 1963,
+  "fps": 30,
+  "words": [
+    {
+      "text": " Kenapa",
+      "startMs": 49880,
+      "endMs": 50160,
+      "timestampMs": null,
+      "confidence": 0.9765398800373077
+    },
+    {
+      "text": " pasar",
+      "startMs": 50160,
+      "endMs": 50500,
+      "timestampMs": null,
+      "confidence": 0.7248456478118896
+    },
+    {
+      "text": " justru",
+      "startMs": 50500,
+      "endMs": 50920,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " menyambut",
+      "startMs": 50920,
+      "endMs": 51300,
+      "timestampMs": null,
+      "confidence": 0.7454590102036794
+    },
+    {
+      "text": " positif?",
+      "startMs": 51300,
+      "endMs": 51980,
+      "timestampMs": null,
+      "confidence": 0.9398337602615356
+    },
+    {
+      "text": " Karena",
+      "startMs": 52600,
+      "endMs": 52840,
+      "timestampMs": null,
+      "confidence": 0.9318439364433289
+    },
+    {
+      "text": " penegakan",
+      "startMs": 52840,
+      "endMs": 53280,
+      "timestampMs": null,
+      "confidence": 0.6498863299687704
+    },
+    {
+      "text": " hukum",
+      "startMs": 53280,
+      "endMs": 53720,
+      "timestampMs": null,
+      "confidence": 0.9503782391548157
+    },
+    {
+      "text": " memberikan",
+      "startMs": 53720,
+      "endMs": 54160,
+      "timestampMs": null,
+      "confidence": 0.9619570374488831
+    },
+    {
+      "text": " harapan",
+      "startMs": 54160,
+      "endMs": 54640,
+      "timestampMs": null,
+      "confidence": 0.9636469781398773
+    },
+    {
+      "text": " bahwa",
+      "startMs": 54640,
+      "endMs": 55380,
+      "timestampMs": null,
+      "confidence": 0.9750232398509979
+    },
+    {
+      "text": " pasar",
+      "startMs": 55380,
+      "endMs": 55740,
+      "timestampMs": null,
+      "confidence": 0.9039309024810791
+    },
+    {
+      "text": " modal",
+      "startMs": 55740,
+      "endMs": 56060,
+      "timestampMs": null,
+      "confidence": 0.802910327911377
+    },
+    {
+      "text": " Indonesia",
+      "startMs": 56060,
+      "endMs": 56600,
+      "timestampMs": null,
+      "confidence": 0.9685916304588318
+    },
+    {
+      "text": " mulai",
+      "startMs": 56600,
+      "endMs": 57380,
+      "timestampMs": null,
+      "confidence": 0.9528644680976868
+    },
+    {
+      "text": " dibersihkan.",
+      "startMs": 57380,
+      "endMs": 58080,
+      "timestampMs": null,
+      "confidence": 0.8146374225616455
+    },
+    {
+      "text": " Bahkan,",
+      "startMs": 58080,
+      "endMs": 59220,
+      "timestampMs": null,
+      "confidence": 0.67584028840065
+    },
+    {
+      "text": " BEI",
+      "startMs": 59220,
+      "endMs": 60040,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " juga",
+      "startMs": 60040,
+      "endMs": 60280,
+      "timestampMs": null,
+      "confidence": 0.9926778078079224
+    },
+    {
+      "text": " menyuspensi",
+      "startMs": 60280,
+      "endMs": 61000,
+      "timestampMs": null,
+      "confidence": 0.7089348316192627
+    },
+    {
+      "text": " lima",
+      "startMs": 61000,
+      "endMs": 61400,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " emiten",
+      "startMs": 61400,
+      "endMs": 61820,
+      "timestampMs": null,
+      "confidence": 0.5544247031211853
+    },
+    {
+      "text": " akibat",
+      "startMs": 61820,
+      "endMs": 62680,
+      "timestampMs": null,
+      "confidence": 0.8342312375704447
+    },
+    {
+      "text": " ketidaksesuaian",
+      "startMs": 62680,
+      "endMs": 63580,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " laporan",
+      "startMs": 63580,
+      "endMs": 64080,
+      "timestampMs": null,
+      "confidence": 0.8418968319892883
+    },
+    {
+      "text": " free",
+      "startMs": 64080,
+      "endMs": 64360,
+      "timestampMs": null,
+      "confidence": 0.7030935287475586
+    },
+    {
+      "text": " float.",
+      "startMs": 64360,
+      "endMs": 64720,
+      "timestampMs": null,
+      "confidence": 0.6227174997329712
+    }
+  ],
+  "note": "ASR candidate; global timestamps, sequence frame is local. Full perceptual sync unverified."
+}

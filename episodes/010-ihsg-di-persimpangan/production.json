@@ -1,0 +1,38 @@
+{
+  "stage": "production",
+  "notes": [
+    {
+      "stage": "awaiting-approval",
+      "note": "Pra-produksi lengkap: intake, audio metadata, caption candidates, memory/reference review, full-narration storyboard and nine local asset candidates. Audio 171.16s differs from 130s brief. No implementation/export approval."
+    },
+    {
+      "stage": "production",
+      "note": "Creative approval recorded exactly: gue setuju. Both native role probes passed. Eight serial tickets prepared; T01 started."
+    }
+  ],
+  "approvals": [
+    {
+      "wording": "gue setuju",
+      "scope": "Consolidated creative direction, asset approach, fonts/palette and full original 171.16s audio at 1x. Full episode implementation and Studio review authorized; no export.",
+      "source": "User reply to consolidated pre-production review",
+      "date": "2026-11-29"
+    }
+  ],
+  "decisions": {
+    "episode": "Episode 10, IHSG di persimpangan, editorial date 29 November 2026",
+    "audio": "Original WAV unchanged at 1x, 171.16s, 5135 frames at 30fps; brief target 130s differs",
+    "treatment": "storyboard.md covers full narration; assets/asset-plan.md and assets/provenance.json record candidates",
+    "design": "Dark material editorial world, green/olive and restrained risk red; Impact/Arial/Georgia installed locally",
+    "captions": "313 words structurally validated; ASR candidate only, 185 review flags, perceptual sync unverified",
+    "inputAuthority": "User final material trusted; source PDF absent, no fabricated evidence inserts",
+    "implementation": "Approved; native motion_designer and visual_critic probes both returned requested tokens in real tool events, serially; completed probe threads interrupted/closed operationally. No separate close API in this harness."
+  },
+  "blockers": [],
+  "limitations": [
+    "Source PDF referenced in outline not supplied. IDNFinancials and MSCI acquisition stopped at website security challenges.",
+    "Audio exceeds brief target by 41.16s; planned unchanged at 1x.",
+    "ASR first in-memory alignment failed on numpy confidence type; reloaded saved raw JSON to native floats and reused align(), structural validation then passed without changing engine code.",
+    "Visual suitability of some vector candidates and final material derivatives remains to be checked before scene code."
+  ],
+  "nextAction": "Implement and review tickets serially in Studio; preserve full original audio; no export."
+}
