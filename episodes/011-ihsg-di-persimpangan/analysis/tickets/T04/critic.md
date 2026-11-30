@@ -1,0 +1,1 @@
+Native visual_critic ep11_c04 accepted-within-scope: no material defect in sampled2090,2250,2320,2399,2554. Closing calendar readable; memberships and outgoing seven names clear; BRMS resolves inside Small Cap, usable exit. Actual playback/speech sync/intermediate motion and adjacent cuts unverified.

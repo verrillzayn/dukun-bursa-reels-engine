@@ -1,0 +1,3 @@
+Native visual_critic ep11_c07 needs_review. Medium f4200-4395: lime Brent connector upper endpoint detached from price/unit block in empty rightspace. Lower segment crosses banknote near RUPIAH LEMAH, weakening two-input causality. Anchor endpoint visibly to Brent and route both inputs into import-cost band with label clearance. Other dates/units/qualifiers/consequence branches readable, no material clipping. Perceptual motion/sync exactboundary unverified.
+
+Targeted recheck: accepted-within-scope. Prior medium connector issue resolved at4200/4250/4395, both inputs anchored, separately enter costband and clear banknote/RUPIAH LEMAH. Stills only, no perceptual/audio pass.

@@ -1,0 +1,38 @@
+{
+  "id": "IhsgEpisode11",
+  "results": [
+    {
+      "frame": 716,
+      "missingImages": []
+    },
+    {
+      "frame": 900,
+      "missingImages": []
+    },
+    {
+      "frame": 1045,
+      "missingImages": []
+    },
+    {
+      "frame": 1074,
+      "missingImages": []
+    },
+    {
+      "frame": 1150,
+      "missingImages": []
+    },
+    {
+      "frame": 1250,
+      "missingImages": []
+    },
+    {
+      "frame": 1430,
+      "missingImages": []
+    },
+    {
+      "frame": 1524,
+      "missingImages": []
+    }
+  ],
+  "note": "Actual localhost Studio captures. f1250 recaptured after clearance corrections, earlier f1250 superseded. Composition crop 503,65,949,859. Temporal still review only; no export or speech-sync verification."
+}

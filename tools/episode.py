@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 from production_state import STAGES, update_status, summary
-from tickets import validate_queue, update_ticket
+from tickets import validate_queue, update_ticket, compact_queue
 
 
 def inside(base, path):
@@ -186,6 +186,7 @@ def main():
     item.add_argument('--supporting', action='append', default=[])
     item = commands.add_parser('ticket-check')
     item.add_argument('slug')
+    item.add_argument('--full', action='store_true', help='Print the full validated queue on demand')
     item = commands.add_parser('ticket-status')
     item.add_argument('slug')
     item.add_argument('ticket')
@@ -229,6 +230,8 @@ def main():
             markdown = summary(result)  # Validate summary before writing canonical state.
             save(path, result)
             (folder / 'production.md').write_text(markdown, encoding='utf-8')
+            result = {'episode': args.slug, 'stage': result['stage'], 'saved': True,
+                      'nextAction': result.get('nextAction'), 'approvalCount': len(result.get('approvals', []))}
         elif args.command in {'ticket-check', 'ticket-status'}:
             path = folder / 'tickets.json'
             result = validate_queue(json.loads(path.read_text(encoding='utf-8-sig')))
@@ -240,6 +243,9 @@ def main():
             if args.command == 'ticket-status':
                 update_ticket(result, args.ticket, args.status, args.note, args.evidence, args.retry, args.reopen)
                 save(path, result)
+                result = compact_queue(result, args.ticket)
+            elif not args.full:
+                result = compact_queue(result)
         else:
             rows = json.loads(inside(folder, folder / args.captions).read_text(encoding='utf-8-sig'))
             transcript = inside(folder, folder / args.transcript).read_text(encoding='utf-8-sig')

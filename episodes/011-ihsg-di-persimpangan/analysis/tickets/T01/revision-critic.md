@@ -1,0 +1,1 @@
+Native visual_critic: accepted within sampled layout scope. f478 warning clear of net-buy and banknotes. f500/550 calendar clearance good. f0 cropped DSSA depth. f715 calendar/MSCI readable. Continuous motion, continuous early IHSG absence and perceptual audio unverified. Evidence: ../../revision/T01/contact-sheet.png.

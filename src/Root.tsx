@@ -11,6 +11,7 @@ import {MsciKlarifikasiReview} from '../episodes/008-msci-klarifikasi/implementa
 import {RupiahPart1} from '../episodes/009-misteri-kejatuhan-rupiah-part-1/implementation/Episode';
 import {RupiahPart1Redesign} from '../episodes/009-misteri-kejatuhan-rupiah-part-1/implementation/RedesignEpisode';
 import {IhsgPersimpangan} from '../episodes/010-ihsg-di-persimpangan/implementation/Episode';
+import {IhsgEpisode11} from '../episodes/011-ihsg-di-persimpangan/implementation/Episode';
 
 // A setup check, not an episode or reusable scene template.
 const SetupCheck = () => (
@@ -21,6 +22,7 @@ const SetupCheck = () => (
 
 export const RemotionRoot = () => (
   <>
+  <Composition id="IhsgEpisode11" component={IhsgEpisode11} durationInFrames={5231} fps={30} width={1080} height={1920} />
   <Composition id="IhsgPersimpangan" component={IhsgPersimpangan} durationInFrames={5135} fps={30} width={1080} height={1920} />
   <Composition id="RupiahPart1Redesign" component={RupiahPart1Redesign} durationInFrames={4696} fps={30} width={1080} height={1920} />
   <Composition id="RupiahPart1" component={RupiahPart1} durationInFrames={4696} fps={30} width={1080} height={1920} />

@@ -1,0 +1,39 @@
+{
+  "id": "IhsgEpisode11",
+  "url": "http://localhost:3000/IhsgEpisode11",
+  "results": [
+    {
+      "frame": 4423,
+      "missingImages": []
+    },
+    {
+      "frame": 4550,
+      "missingImages": []
+    },
+    {
+      "frame": 4650,
+      "missingImages": []
+    },
+    {
+      "frame": 4750,
+      "missingImages": []
+    },
+    {
+      "frame": 4850,
+      "missingImages": []
+    },
+    {
+      "frame": 4980,
+      "missingImages": []
+    },
+    {
+      "frame": 5135,
+      "missingImages": []
+    },
+    {
+      "frame": 5230,
+      "missingImages": []
+    }
+  ],
+  "note": "Actual Studio viewport captures. f4423 and f4550 recaptured after offscreen-paper correction and supersede previous captures. Remaining states unchanged. No video export or speech-sync verification."
+}

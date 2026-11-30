@@ -1,0 +1,352 @@
+[
+  {
+    "text": " Jumat",
+    "startMs": 23860,
+    "endMs": 24360,
+    "timestampMs": null,
+    "confidence": 0.8255264759063721
+  },
+  {
+    "text": " lalu,",
+    "startMs": 24360,
+    "endMs": 24760,
+    "timestampMs": null,
+    "confidence": 0.8463698923587799
+  },
+  {
+    "text": " Bareskrim",
+    "startMs": 24900,
+    "endMs": 25460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mengungkap",
+    "startMs": 25460,
+    "endMs": 25860,
+    "timestampMs": null,
+    "confidence": 0.8987706104914347
+  },
+  {
+    "text": " kasus",
+    "startMs": 25860,
+    "endMs": 26260,
+    "timestampMs": null,
+    "confidence": 0.7462694644927979
+  },
+  {
+    "text": " dugaan",
+    "startMs": 26260,
+    "endMs": 26740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " manipulasi",
+    "startMs": 26740,
+    "endMs": 27280,
+    "timestampMs": null,
+    "confidence": 0.9460894266764323
+  },
+  {
+    "text": " saham",
+    "startMs": 27280,
+    "endMs": 27700,
+    "timestampMs": null,
+    "confidence": 0.6831173449754715
+  },
+  {
+    "text": " DSSA",
+    "startMs": 27700,
+    "endMs": 28420,
+    "timestampMs": null,
+    "confidence": 0.3154969369061291
+  },
+  {
+    "text": " dengan",
+    "startMs": 28420,
+    "endMs": 28780,
+    "timestampMs": null,
+    "confidence": 0.9850783348083496
+  },
+  {
+    "text": " tiga",
+    "startMs": 28780,
+    "endMs": 29220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tersangka.",
+    "startMs": 29220,
+    "endMs": 29880,
+    "timestampMs": null,
+    "confidence": 0.7237583473324776
+  },
+  {
+    "text": " Menurut",
+    "startMs": 30640,
+    "endMs": 30940,
+    "timestampMs": null,
+    "confidence": 0.9238012631734213
+  },
+  {
+    "text": " penyidik,",
+    "startMs": 30940,
+    "endMs": 31440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " harga",
+    "startMs": 31800,
+    "endMs": 32000,
+    "timestampMs": null,
+    "confidence": 0.9556751251220703
+  },
+  {
+    "text": " sahamnya",
+    "startMs": 32000,
+    "endMs": 32540,
+    "timestampMs": null,
+    "confidence": 0.9731097022692362
+  },
+  {
+    "text": " diduga",
+    "startMs": 32540,
+    "endMs": 32953,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dimanipulasi",
+    "startMs": 32953,
+    "endMs": 33780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hingga",
+    "startMs": 33780,
+    "endMs": 34420,
+    "timestampMs": null,
+    "confidence": 0.9613430202007294
+  },
+  {
+    "text": " naik",
+    "startMs": 34420,
+    "endMs": 34780,
+    "timestampMs": null,
+    "confidence": 0.836310863494873
+  },
+  {
+    "text": " dua",
+    "startMs": 34780,
+    "endMs": 34989,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ratus",
+    "startMs": 34989,
+    "endMs": 35336,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sepuluh",
+    "startMs": 35336,
+    "endMs": 35823,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " persen",
+    "startMs": 35823,
+    "endMs": 36240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pada",
+    "startMs": 36240,
+    "endMs": 36600,
+    "timestampMs": null,
+    "confidence": 0.9858142733573914
+  },
+  {
+    "text": " tahun",
+    "startMs": 36600,
+    "endMs": 36900,
+    "timestampMs": null,
+    "confidence": 0.9930025935173035
+  },
+  {
+    "text": " dua",
+    "startMs": 36900,
+    "endMs": 37068,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ribu",
+    "startMs": 37068,
+    "endMs": 37292,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " dua",
+    "startMs": 37292,
+    "endMs": 37460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puluh",
+    "startMs": 37460,
+    "endMs": 37740,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " empat,",
+    "startMs": 37740,
+    "endMs": 38020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " demi",
+    "startMs": 38640,
+    "endMs": 38820,
+    "timestampMs": null,
+    "confidence": 0.6460584998130798
+  },
+  {
+    "text": " mengejar",
+    "startMs": 38820,
+    "endMs": 39260,
+    "timestampMs": null,
+    "confidence": 0.7786056796709696
+  },
+  {
+    "text": " kriteria",
+    "startMs": 39260,
+    "endMs": 39840,
+    "timestampMs": null,
+    "confidence": 0.6812376280625662
+  },
+  {
+    "text": " masuk",
+    "startMs": 39840,
+    "endMs": 40140,
+    "timestampMs": null,
+    "confidence": 0.8866398930549622
+  },
+  {
+    "text": " indeks",
+    "startMs": 40140,
+    "endMs": 40540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " MSCI.",
+    "startMs": 40540,
+    "endMs": 41600,
+    "timestampMs": null,
+    "confidence": 0.7682799696922302
+  },
+  {
+    "text": " Dugaan",
+    "startMs": 42460,
+    "endMs": 42940,
+    "timestampMs": null,
+    "confidence": 0.7518379092216492
+  },
+  {
+    "text": " keuntungan",
+    "startMs": 42940,
+    "endMs": 43460,
+    "timestampMs": null,
+    "confidence": 0.8497932851314545
+  },
+  {
+    "text": " ilegalnya",
+    "startMs": 43460,
+    "endMs": 44080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mencapai",
+    "startMs": 44080,
+    "endMs": 44520,
+    "timestampMs": null,
+    "confidence": 0.9671549002329508
+  },
+  {
+    "text": " sepuluh",
+    "startMs": 44520,
+    "endMs": 45050,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " triliun,",
+    "startMs": 45050,
+    "endMs": 45580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sementara",
+    "startMs": 46280,
+    "endMs": 46620,
+    "timestampMs": null,
+    "confidence": 0.8885581890741984
+  },
+  {
+    "text": " estimasi",
+    "startMs": 46620,
+    "endMs": 47140,
+    "timestampMs": null,
+    "confidence": 0.8332262436548868
+  },
+  {
+    "text": " kerugiannya",
+    "startMs": 47140,
+    "endMs": 47920,
+    "timestampMs": null,
+    "confidence": 0.8767347931861877
+  },
+  {
+    "text": " mencapai",
+    "startMs": 47920,
+    "endMs": 48740,
+    "timestampMs": null,
+    "confidence": 0.9897472461064657
+  },
+  {
+    "text": " enam",
+    "startMs": 48740,
+    "endMs": 49100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " belas",
+    "startMs": 49100,
+    "endMs": 49550,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " triliun!",
+    "startMs": 49550,
+    "endMs": 50180,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

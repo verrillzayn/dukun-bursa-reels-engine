@@ -1,0 +1,9 @@
+# User revision, 30 November 2026
+
+User authorizes revision of opening IHSG visibility, frame478 warning collision, frame1074 flat case composition and subsequent weak scenes. Original audio, duration, user backdrop edits are protected. No generation or export authorized. User requests economical scoped checks; full perceptual viewing may be manual.
+
+Observed references: supplied 744fb clip is the Adobe Black Friday ad, despite study directory ref-motion. Its sampled states develop a dense dimensional collage then pull back into a large letter. Adopt detail-to-context scale changes and multiple apparent depths, not its artwork. Supplied f5e clip is the motion collage, despite study directory ref-adobe. Sampled states show oversized cropped objects, halftone material, uneven scale, source-like graphic fragments and attention passed by occlusion. Adopt purposeful crops, textured planes and object-led transitions, not faces/skulls or unsupported factual imagery. Automated flow is estimated image motion, not original 3D tracking. OCR/transcription skipped.
+
+Asset plan: reuse local paper and dark texture, banknotes, existing official logos and branded artwork. Native planes, marker strokes, paper edges, registration rules and cast shadows communicate editorial relationships. No new generated asset needed. Existing case sheet is an editorial summary, not an authentic article. Do not disguise it as a published source. Genuine article highlighting only if an authentic excerpt exists.
+
+Scope: reopen T01 through T04, the explicit first problematic section and following reform/rebalance sequences. Inspect later tickets economically and revise material flatness where present. Each implementation remains native and serial. No full reference reanalysis or repeated full-episode checks.

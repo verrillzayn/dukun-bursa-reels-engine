@@ -1,0 +1,29 @@
+{
+  "composition": "IhsgEpisode11",
+  "url": "http://localhost:3000/IhsgEpisode11",
+  "durationSeconds": 174.36,
+  "durationInFrames": 5231,
+  "fps": 30,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "coverage": "8 contiguous accepted tickets, zero pending/blocked/needs_review",
+  "checks": {
+    "episodeLintAndTypecheck": "bun run check:episode 011-ihsg-di-persimpangan pass after removing redundant from0 prop; final exit0",
+    "rootLint": "bunx eslint src/Root.tsx pass",
+    "editorDiagnostics": "Root no errors found; scoped request included episode implementation",
+    "queue": "ticket-check pass",
+    "inputHashes": "All3 original input hashes match inventory, see input-integrity.json",
+    "captions": "324words match supplied transcript, structurally valid; previous valid check reused",
+    "studioImages": "Designer captures plus17 actual boundary captures, no missing images in check.json",
+    "independentReviews": "Complex T01,T02,T04,T05,T06,T07 plus final continuity accepted within documented sampled visual limits",
+    "technicalAudioPlayback": "Integrated browser at0-26.98s,83.33-90.07s,166.67-173.21s; narration1x,readyState4,no mediaError"
+  },
+  "unverified": [
+    "Full perceptual motion/mix and listened word-level sync",
+    "183 ASR review flags remain; interpolation is candidate timing",
+    "External factual accuracy not independently re-researched; final user material trusted"
+  ],
+  "exported": false
+}

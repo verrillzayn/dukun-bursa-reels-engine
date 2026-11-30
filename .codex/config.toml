@@ -1,3 +1,7 @@
+# Experimental project-local auto-compaction threshold; keep model/effort inherited.
+model_auto_compact_token_limit = 80000
+
 [agents]
 enabled = true
-max_concurrent_threads_per_session = 1
+# Two retained threads (designer + critic); run only one worker turn at a time.
+max_concurrent_threads_per_session = 2

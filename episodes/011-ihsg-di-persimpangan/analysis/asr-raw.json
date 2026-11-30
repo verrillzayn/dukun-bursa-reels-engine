@@ -1,0 +1,1856 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.88,
+    "word": " Jumat",
+    "probability": 0.833931585152944
+  },
+  {
+    "start": 0.88,
+    "end": 1.38,
+    "word": " kemarin,",
+    "probability": 0.9502695798873901
+  },
+  {
+    "start": 1.86,
+    "end": 2.28,
+    "word": " tersangkap",
+    "probability": 0.7894260436296463
+  },
+  {
+    "start": 2.28,
+    "end": 2.78,
+    "word": " penggorengan",
+    "probability": 0.7872047305107117
+  },
+  {
+    "start": 2.78,
+    "end": 3.12,
+    "word": " saham",
+    "probability": 0.8593584895133972
+  },
+  {
+    "start": 3.12,
+    "end": 3.26,
+    "word": " di",
+    "probability": 0.9429776072502136
+  },
+  {
+    "start": 3.26,
+    "end": 3.82,
+    "word": " tangkap,",
+    "probability": 0.726821556687355
+  },
+  {
+    "start": 4.36,
+    "end": 4.96,
+    "word": " DSSA",
+    "probability": 0.8356718122959137
+  },
+  {
+    "start": 4.96,
+    "end": 5.44,
+    "word": " menyentuh",
+    "probability": 0.7123452673355738
+  },
+  {
+    "start": 5.44,
+    "end": 5.94,
+    "word": " ARB,",
+    "probability": 0.781632274389267
+  },
+  {
+    "start": 6.52,
+    "end": 6.7,
+    "word": " tapi",
+    "probability": 0.9670979976654053
+  },
+  {
+    "start": 6.7,
+    "end": 7.34,
+    "word": " EHSG",
+    "probability": 0.6428249577681223
+  },
+  {
+    "start": 7.34,
+    "end": 7.76,
+    "word": " jostru",
+    "probability": 0.5731552342573801
+  },
+  {
+    "start": 7.76,
+    "end": 8.1,
+    "word": " merosat",
+    "probability": 0.5823173820972443
+  },
+  {
+    "start": 8.1,
+    "end": 8.58,
+    "word": " 1",
+    "probability": 0.8187205195426941
+  },
+  {
+    "start": 8.58,
+    "end": 10.28,
+    "word": ",84%.",
+    "probability": 0.695766751964887
+  },
+  {
+    "start": 10.28,
+    "end": 10.98,
+    "word": " Bahkan,",
+    "probability": 0.8600075244903564
+  },
+  {
+    "start": 11.26,
+    "end": 11.64,
+    "word": " investor",
+    "probability": 0.6832281947135925
+  },
+  {
+    "start": 11.64,
+    "end": 12.12,
+    "word": " asing",
+    "probability": 0.8214781284332275
+  },
+  {
+    "start": 12.12,
+    "end": 12.7,
+    "word": " mencetatkan",
+    "probability": 0.7484646320343018
+  },
+  {
+    "start": 12.7,
+    "end": 12.94,
+    "word": " net",
+    "probability": 0.6844913363456726
+  },
+  {
+    "start": 12.94,
+    "end": 13.22,
+    "word": " buy",
+    "probability": 0.4167501926422119
+  },
+  {
+    "start": 13.22,
+    "end": 13.88,
+    "word": " lebih",
+    "probability": 0.9794929623603821
+  },
+  {
+    "start": 13.88,
+    "end": 14.14,
+    "word": " dari",
+    "probability": 0.996069073677063
+  },
+  {
+    "start": 14.14,
+    "end": 14.6,
+    "word": " 1",
+    "probability": 0.5417848825454712
+  },
+  {
+    "start": 14.6,
+    "end": 15.06,
+    "word": " trillion,",
+    "probability": 0.7442734241485596
+  },
+  {
+    "start": 15.74,
+    "end": 16.08,
+    "word": " tapi",
+    "probability": 0.9848343133926392
+  },
+  {
+    "start": 16.08,
+    "end": 16.64,
+    "word": " jangan",
+    "probability": 0.8953704833984375
+  },
+  {
+    "start": 16.64,
+    "end": 17.12,
+    "word": " beruburu",
+    "probability": 0.5141132722298304
+  },
+  {
+    "start": 17.12,
+    "end": 17.6,
+    "word": " berpesta.",
+    "probability": 0.7514408628145853
+  },
+  {
+    "start": 18.62,
+    "end": 18.94,
+    "word": " Hari",
+    "probability": 0.9410771131515503
+  },
+  {
+    "start": 18.94,
+    "end": 19.32,
+    "word": " ini,",
+    "probability": 0.9953006505966187
+  },
+  {
+    "start": 19.54,
+    "end": 19.72,
+    "word": " pasar",
+    "probability": 0.906344473361969
+  },
+  {
+    "start": 19.72,
+    "end": 20.04,
+    "word": " modal",
+    "probability": 0.5916194319725037
+  },
+  {
+    "start": 20.04,
+    "end": 20.54,
+    "word": " Indonesia",
+    "probability": 0.8342244029045105
+  },
+  {
+    "start": 20.54,
+    "end": 21.04,
+    "word": " bakal",
+    "probability": 0.9395071864128113
+  },
+  {
+    "start": 21.04,
+    "end": 21.48,
+    "word": " menghadapi",
+    "probability": 0.9697046478589376
+  },
+  {
+    "start": 21.48,
+    "end": 21.94,
+    "word": " ujian",
+    "probability": 0.9168517390886942
+  },
+  {
+    "start": 21.94,
+    "end": 22.22,
+    "word": " dari",
+    "probability": 0.9962496161460876
+  },
+  {
+    "start": 22.22,
+    "end": 23.2,
+    "word": " MSCI.",
+    "probability": 0.8823300302028656
+  },
+  {
+    "start": 23.86,
+    "end": 24.36,
+    "word": " Jumat",
+    "probability": 0.8255264759063721
+  },
+  {
+    "start": 24.36,
+    "end": 24.76,
+    "word": " lalu,",
+    "probability": 0.8463698923587799
+  },
+  {
+    "start": 24.9,
+    "end": 25.26,
+    "word": " baris",
+    "probability": 0.44913920760154724
+  },
+  {
+    "start": 25.26,
+    "end": 25.46,
+    "word": " krim",
+    "probability": 0.6824108958244324
+  },
+  {
+    "start": 25.46,
+    "end": 25.86,
+    "word": " mengungkap",
+    "probability": 0.8987706104914347
+  },
+  {
+    "start": 25.86,
+    "end": 26.26,
+    "word": " kasus",
+    "probability": 0.7462694644927979
+  },
+  {
+    "start": 26.26,
+    "end": 26.74,
+    "word": " jugaan",
+    "probability": 0.5975733548402786
+  },
+  {
+    "start": 26.74,
+    "end": 27.28,
+    "word": " manipulasi",
+    "probability": 0.9460894266764323
+  },
+  {
+    "start": 27.28,
+    "end": 27.7,
+    "word": " saham",
+    "probability": 0.6831173449754715
+  },
+  {
+    "start": 27.7,
+    "end": 28.42,
+    "word": " DSSA",
+    "probability": 0.3154969369061291
+  },
+  {
+    "start": 28.42,
+    "end": 28.78,
+    "word": " dengan",
+    "probability": 0.9850783348083496
+  },
+  {
+    "start": 28.78,
+    "end": 29.22,
+    "word": " 3",
+    "probability": 0.5913698077201843
+  },
+  {
+    "start": 29.22,
+    "end": 29.88,
+    "word": " tersangka.",
+    "probability": 0.7237583473324776
+  },
+  {
+    "start": 30.64,
+    "end": 30.94,
+    "word": " Menurut",
+    "probability": 0.9238012631734213
+  },
+  {
+    "start": 30.94,
+    "end": 31.44,
+    "word": " pendidik,",
+    "probability": 0.7162737051645914
+  },
+  {
+    "start": 31.8,
+    "end": 32.0,
+    "word": " harga",
+    "probability": 0.9556751251220703
+  },
+  {
+    "start": 32.0,
+    "end": 32.54,
+    "word": " sahamnya",
+    "probability": 0.9731097022692362
+  },
+  {
+    "start": 32.54,
+    "end": 32.66,
+    "word": " di",
+    "probability": 0.6006394624710083
+  },
+  {
+    "start": 32.66,
+    "end": 32.9,
+    "word": " juga",
+    "probability": 0.49513453245162964
+  },
+  {
+    "start": 32.9,
+    "end": 33.04,
+    "word": " di",
+    "probability": 0.7064359188079834
+  },
+  {
+    "start": 33.04,
+    "end": 33.78,
+    "word": " manipulasi",
+    "probability": 0.9858730236689249
+  },
+  {
+    "start": 33.78,
+    "end": 34.42,
+    "word": " hingga",
+    "probability": 0.9613430202007294
+  },
+  {
+    "start": 34.42,
+    "end": 34.78,
+    "word": " naik",
+    "probability": 0.836310863494873
+  },
+  {
+    "start": 34.78,
+    "end": 35.4,
+    "word": " 210",
+    "probability": 0.39546820521354675
+  },
+  {
+    "start": 35.4,
+    "end": 36.24,
+    "word": "%",
+    "probability": 0.5284379720687866
+  },
+  {
+    "start": 36.24,
+    "end": 36.6,
+    "word": " pada",
+    "probability": 0.9858142733573914
+  },
+  {
+    "start": 36.6,
+    "end": 36.9,
+    "word": " tahun",
+    "probability": 0.9930025935173035
+  },
+  {
+    "start": 36.9,
+    "end": 38.02,
+    "word": " 2024,",
+    "probability": 0.966586709022522
+  },
+  {
+    "start": 38.64,
+    "end": 38.82,
+    "word": " demi",
+    "probability": 0.6460584998130798
+  },
+  {
+    "start": 38.82,
+    "end": 39.26,
+    "word": " mengejar",
+    "probability": 0.7786056796709696
+  },
+  {
+    "start": 39.26,
+    "end": 39.84,
+    "word": " kriteria",
+    "probability": 0.6812376280625662
+  },
+  {
+    "start": 39.84,
+    "end": 40.14,
+    "word": " masuk",
+    "probability": 0.8866398930549622
+  },
+  {
+    "start": 40.14,
+    "end": 40.54,
+    "word": " index",
+    "probability": 0.6801306009292603
+  },
+  {
+    "start": 40.54,
+    "end": 41.6,
+    "word": " MSCI.",
+    "probability": 0.7682799696922302
+  },
+  {
+    "start": 42.46,
+    "end": 42.94,
+    "word": " Dugaan",
+    "probability": 0.7518379092216492
+  },
+  {
+    "start": 42.94,
+    "end": 43.46,
+    "word": " keuntungan",
+    "probability": 0.8497932851314545
+  },
+  {
+    "start": 43.46,
+    "end": 44.08,
+    "word": " illegalnya",
+    "probability": 0.6822699010372162
+  },
+  {
+    "start": 44.08,
+    "end": 44.52,
+    "word": " mencapai",
+    "probability": 0.9671549002329508
+  },
+  {
+    "start": 44.52,
+    "end": 45.08,
+    "word": " 10",
+    "probability": 0.8847903609275818
+  },
+  {
+    "start": 45.08,
+    "end": 45.58,
+    "word": " trillion,",
+    "probability": 0.5117142796516418
+  },
+  {
+    "start": 46.28,
+    "end": 46.62,
+    "word": " sementara",
+    "probability": 0.8885581890741984
+  },
+  {
+    "start": 46.62,
+    "end": 47.14,
+    "word": " estimasi",
+    "probability": 0.8332262436548868
+  },
+  {
+    "start": 47.14,
+    "end": 47.92,
+    "word": " kerugiannya",
+    "probability": 0.8767347931861877
+  },
+  {
+    "start": 47.92,
+    "end": 48.74,
+    "word": " mencapai",
+    "probability": 0.9897472461064657
+  },
+  {
+    "start": 48.74,
+    "end": 49.62,
+    "word": " 16",
+    "probability": 0.9384410381317139
+  },
+  {
+    "start": 49.62,
+    "end": 50.18,
+    "word": " trillion.",
+    "probability": 0.9815634489059448
+  },
+  {
+    "start": 50.830000000000005,
+    "end": 51.28,
+    "word": " Kenapa",
+    "probability": 0.8761974275112152
+  },
+  {
+    "start": 51.28,
+    "end": 51.68,
+    "word": " pasar",
+    "probability": 0.8187034428119659
+  },
+  {
+    "start": 51.68,
+    "end": 52.06,
+    "word": " jostru",
+    "probability": 0.5462803741296133
+  },
+  {
+    "start": 52.06,
+    "end": 52.42,
+    "word": " menyambut",
+    "probability": 0.8285256624221802
+  },
+  {
+    "start": 52.42,
+    "end": 53.1,
+    "word": " positif?",
+    "probability": 0.932059109210968
+  },
+  {
+    "start": 53.6,
+    "end": 53.9,
+    "word": " Karena",
+    "probability": 0.913651168346405
+  },
+  {
+    "start": 53.9,
+    "end": 54.36,
+    "word": " pendegakan",
+    "probability": 0.7219827771186829
+  },
+  {
+    "start": 54.36,
+    "end": 54.8,
+    "word": " hukum",
+    "probability": 0.9467447797457377
+  },
+  {
+    "start": 54.8,
+    "end": 55.22,
+    "word": " memberikan",
+    "probability": 0.9568541944026947
+  },
+  {
+    "start": 55.22,
+    "end": 55.68,
+    "word": " harapan",
+    "probability": 0.9629349410533905
+  },
+  {
+    "start": 55.68,
+    "end": 56.4,
+    "word": " bahwa",
+    "probability": 0.9697103798389435
+  },
+  {
+    "start": 56.4,
+    "end": 56.8,
+    "word": " pasar",
+    "probability": 0.8458247184753418
+  },
+  {
+    "start": 56.8,
+    "end": 57.02,
+    "word": " modal",
+    "probability": 0.5967335104942322
+  },
+  {
+    "start": 57.02,
+    "end": 57.56,
+    "word": " Indonesia",
+    "probability": 0.9044618010520935
+  },
+  {
+    "start": 57.56,
+    "end": 58.32,
+    "word": " mulai",
+    "probability": 0.9221214354038239
+  },
+  {
+    "start": 58.32,
+    "end": 59.12,
+    "word": " dibersihkan.",
+    "probability": 0.8117239475250244
+  },
+  {
+    "start": 59.62,
+    "end": 60.16,
+    "word": " Bahkan,",
+    "probability": 0.8483589887619019
+  },
+  {
+    "start": 60.54,
+    "end": 61.02,
+    "word": " BAE",
+    "probability": 0.499721959233284
+  },
+  {
+    "start": 61.02,
+    "end": 61.26,
+    "word": " juga",
+    "probability": 0.9959176182746887
+  },
+  {
+    "start": 61.26,
+    "end": 61.98,
+    "word": " menyuspensi",
+    "probability": 0.7255190511544546
+  },
+  {
+    "start": 61.98,
+    "end": 62.32,
+    "word": " 5",
+    "probability": 0.48523208498954773
+  },
+  {
+    "start": 62.32,
+    "end": 62.76,
+    "word": " emiten,",
+    "probability": 0.5098980814218521
+  },
+  {
+    "start": 63.32,
+    "end": 63.58,
+    "word": " akibat",
+    "probability": 0.9654734333356222
+  },
+  {
+    "start": 63.58,
+    "end": 63.96,
+    "word": " ketidak",
+    "probability": 0.7732661962509155
+  },
+  {
+    "start": 63.96,
+    "end": 64.48,
+    "word": " sesuayan",
+    "probability": 0.9118401805559794
+  },
+  {
+    "start": 64.48,
+    "end": 64.96,
+    "word": " laporan",
+    "probability": 0.7740545471509298
+  },
+  {
+    "start": 64.96,
+    "end": 65.28,
+    "word": " free",
+    "probability": 0.627573549747467
+  },
+  {
+    "start": 65.28,
+    "end": 65.64,
+    "word": " float.",
+    "probability": 0.577075183391571
+  },
+  {
+    "start": 66.3,
+    "end": 66.66,
+    "word": " Tapi",
+    "probability": 0.9843703508377075
+  },
+  {
+    "start": 66.66,
+    "end": 67.04,
+    "word": " ujian",
+    "probability": 0.8472522497177124
+  },
+  {
+    "start": 67.04,
+    "end": 67.72,
+    "word": " sesungguhnya",
+    "probability": 0.8866769075393677
+  },
+  {
+    "start": 67.72,
+    "end": 68.2,
+    "word": " datang",
+    "probability": 0.9886021614074707
+  },
+  {
+    "start": 68.2,
+    "end": 68.44,
+    "word": " pada",
+    "probability": 0.9305823445320129
+  },
+  {
+    "start": 68.44,
+    "end": 68.96,
+    "word": " penutupan",
+    "probability": 0.9675602316856384
+  },
+  {
+    "start": 68.96,
+    "end": 69.4,
+    "word": " perdagangan",
+    "probability": 0.5283996760845184
+  },
+  {
+    "start": 69.4,
+    "end": 69.68,
+    "word": " hari",
+    "probability": 0.9764878749847412
+  },
+  {
+    "start": 69.68,
+    "end": 70.02,
+    "word": " ini,",
+    "probability": 0.997664213180542
+  },
+  {
+    "start": 70.4,
+    "end": 70.72,
+    "word": " 30",
+    "probability": 0.9249431490898132
+  },
+  {
+    "start": 70.72,
+    "end": 71.3,
+    "word": " November,",
+    "probability": 0.8092486262321472
+  },
+  {
+    "start": 71.76,
+    "end": 72.0,
+    "word": " saat",
+    "probability": 0.9935798645019531
+  },
+  {
+    "start": 72.0,
+    "end": 72.68,
+    "word": " rebalancing",
+    "probability": 0.8843632737795512
+  },
+  {
+    "start": 72.68,
+    "end": 73.54,
+    "word": " MSCI",
+    "probability": 0.78167524933815
+  },
+  {
+    "start": 73.54,
+    "end": 73.86,
+    "word": " di",
+    "probability": 0.992474377155304
+  },
+  {
+    "start": 73.86,
+    "end": 74.76,
+    "word": " implementasikan.",
+    "probability": 0.9636714259783427
+  },
+  {
+    "start": 74.76,
+    "end": 76.38,
+    "word": " BRPT",
+    "probability": 0.6126135649780432
+  },
+  {
+    "start": 76.38,
+    "end": 76.88,
+    "word": " keluar",
+    "probability": 0.6770800948143005
+  },
+  {
+    "start": 76.88,
+    "end": 77.08,
+    "word": " dari",
+    "probability": 0.9899223446846008
+  },
+  {
+    "start": 77.08,
+    "end": 77.38,
+    "word": " global",
+    "probability": 0.7665213942527771
+  },
+  {
+    "start": 77.38,
+    "end": 77.9,
+    "word": " standard,",
+    "probability": 0.9110135436058044
+  },
+  {
+    "start": 78.56,
+    "end": 79.22,
+    "word": " BRMS",
+    "probability": 0.9480375051498413
+  },
+  {
+    "start": 79.22,
+    "end": 79.72,
+    "word": " turun",
+    "probability": 0.959775984287262
+  },
+  {
+    "start": 79.72,
+    "end": 80.0,
+    "word": " kelas",
+    "probability": 0.9723462462425232
+  },
+  {
+    "start": 80.0,
+    "end": 80.18,
+    "word": " ke",
+    "probability": 0.8950267434120178
+  },
+  {
+    "start": 80.18,
+    "end": 80.52,
+    "word": " small",
+    "probability": 0.8549245595932007
+  },
+  {
+    "start": 80.52,
+    "end": 80.8,
+    "word": " cap,",
+    "probability": 0.7873085737228394
+  },
+  {
+    "start": 81.36,
+    "end": 81.48,
+    "word": " dan",
+    "probability": 0.9917559623718262
+  },
+  {
+    "start": 81.48,
+    "end": 81.98,
+    "word": " tujus",
+    "probability": 0.6251503030459086
+  },
+  {
+    "start": 81.98,
+    "end": 82.28,
+    "word": " saham",
+    "probability": 0.7040228098630905
+  },
+  {
+    "start": 82.28,
+    "end": 82.82,
+    "word": " lainnya",
+    "probability": 0.9254121482372284
+  },
+  {
+    "start": 82.82,
+    "end": 83.6,
+    "word": " dikeluarkan",
+    "probability": 0.8948592245578766
+  },
+  {
+    "start": 83.6,
+    "end": 83.9,
+    "word": " dari",
+    "probability": 0.9966909885406494
+  },
+  {
+    "start": 83.9,
+    "end": 84.18,
+    "word": " small",
+    "probability": 0.9929794669151306
+  },
+  {
+    "start": 84.18,
+    "end": 84.62,
+    "word": " cap.",
+    "probability": 0.9881395101547241
+  },
+  {
+    "start": 85.18,
+    "end": 85.52,
+    "word": " Dana",
+    "probability": 0.5561789125204086
+  },
+  {
+    "start": 85.52,
+    "end": 86.22,
+    "word": " investasi",
+    "probability": 0.8743923902511597
+  },
+  {
+    "start": 86.22,
+    "end": 86.38,
+    "word": " yang",
+    "probability": 0.9901427030563354
+  },
+  {
+    "start": 86.38,
+    "end": 86.74,
+    "word": " mengikuti",
+    "probability": 0.900162398815155
+  },
+  {
+    "start": 86.74,
+    "end": 87.18,
+    "word": " index",
+    "probability": 0.9100164175033569
+  },
+  {
+    "start": 87.18,
+    "end": 87.8,
+    "word": " harus",
+    "probability": 0.8061750531196594
+  },
+  {
+    "start": 87.8,
+    "end": 88.5,
+    "word": " menyesuaikan",
+    "probability": 0.6484484001994133
+  },
+  {
+    "start": 88.5,
+    "end": 89.16,
+    "word": " portofolio",
+    "probability": 0.6941127777099609
+  },
+  {
+    "start": 89.16,
+    "end": 89.46,
+    "word": "-nya.",
+    "probability": 0.7799201011657715
+  },
+  {
+    "start": 89.88,
+    "end": 90.48,
+    "word": " Bahkan,",
+    "probability": 0.9061976373195648
+  },
+  {
+    "start": 90.82,
+    "end": 91.26,
+    "word": " ajaib",
+    "probability": 0.3466744050383568
+  },
+  {
+    "start": 91.26,
+    "end": 91.78,
+    "word": " memperkilakan",
+    "probability": 0.7177712395787239
+  },
+  {
+    "start": 91.78,
+    "end": 92.48,
+    "word": " potensi",
+    "probability": 0.8988840182622274
+  },
+  {
+    "start": 92.48,
+    "end": 92.82,
+    "word": " passive",
+    "probability": 0.4376614987850189
+  },
+  {
+    "start": 92.82,
+    "end": 93.3,
+    "word": " outflow",
+    "probability": 0.9126338362693787
+  },
+  {
+    "start": 93.3,
+    "end": 94.16,
+    "word": " BRPT",
+    "probability": 0.9971505403518677
+  },
+  {
+    "start": 94.16,
+    "end": 94.38,
+    "word": " dan",
+    "probability": 0.9858092665672302
+  },
+  {
+    "start": 94.38,
+    "end": 95.2,
+    "word": " BRMS",
+    "probability": 0.9878674745559692
+  },
+  {
+    "start": 95.2,
+    "end": 96.04,
+    "word": " mencapai",
+    "probability": 0.9592589338620504
+  },
+  {
+    "start": 96.04,
+    "end": 97.6,
+    "word": " 980",
+    "probability": 0.6522600650787354
+  },
+  {
+    "start": 97.6,
+    "end": 98.38,
+    "word": " miliar.",
+    "probability": 0.8178461492061615
+  },
+  {
+    "start": 99.02,
+    "end": 99.26,
+    "word": " Tapi",
+    "probability": 0.9876095056533813
+  },
+  {
+    "start": 99.26,
+    "end": 99.64,
+    "word": " ingat,",
+    "probability": 0.9446692168712616
+  },
+  {
+    "start": 100.14,
+    "end": 100.52,
+    "word": " rebalancing",
+    "probability": 0.7777064740657806
+  },
+  {
+    "start": 100.52,
+    "end": 100.84,
+    "word": " ini",
+    "probability": 0.9963861703872681
+  },
+  {
+    "start": 100.84,
+    "end": 101.38,
+    "word": " berbeda",
+    "probability": 0.9890838265419006
+  },
+  {
+    "start": 101.38,
+    "end": 101.6,
+    "word": " dengan",
+    "probability": 0.9926659464836121
+  },
+  {
+    "start": 101.6,
+    "end": 102.04,
+    "word": " ancaman",
+    "probability": 0.7334495186805725
+  },
+  {
+    "start": 102.04,
+    "end": 102.58,
+    "word": " downgrade",
+    "probability": 0.7038696706295013
+  },
+  {
+    "start": 102.58,
+    "end": 103.14,
+    "word": " Indonesia",
+    "probability": 0.9862931966781616
+  },
+  {
+    "start": 103.14,
+    "end": 103.72,
+    "word": " yang",
+    "probability": 0.6648866534233093
+  },
+  {
+    "start": 103.72,
+    "end": 104.4,
+    "word": " keputusannya",
+    "probability": 0.8458333611488342
+  },
+  {
+    "start": 104.4,
+    "end": 104.84,
+    "word": " paling",
+    "probability": 0.9192063212394714
+  },
+  {
+    "start": 104.84,
+    "end": 105.26,
+    "word": " lambat",
+    "probability": 0.89311683177948
+  },
+  {
+    "start": 105.26,
+    "end": 106.1,
+    "word": " diumumkan",
+    "probability": 0.8521716445684433
+  },
+  {
+    "start": 106.1,
+    "end": 106.58,
+    "word": " juni",
+    "probability": 0.6463010460138321
+  },
+  {
+    "start": 106.58,
+    "end": 106.88,
+    "word": " tahun",
+    "probability": 0.9070728421211243
+  },
+  {
+    "start": 106.88,
+    "end": 107.34,
+    "word": " depan.",
+    "probability": 0.9978268146514893
+  },
+  {
+    "start": 108.0,
+    "end": 108.36,
+    "word": " Sementara",
+    "probability": 0.8104281425476074
+  },
+  {
+    "start": 108.36,
+    "end": 108.78,
+    "word": " itu,",
+    "probability": 0.9944392442703247
+  },
+  {
+    "start": 109.0,
+    "end": 109.14,
+    "word": " dari",
+    "probability": 0.9926826357841492
+  },
+  {
+    "start": 109.14,
+    "end": 109.42,
+    "word": " sisi",
+    "probability": 0.7367829829454422
+  },
+  {
+    "start": 109.42,
+    "end": 109.84,
+    "word": " makro,",
+    "probability": 0.8027950525283813
+  },
+  {
+    "start": 110.36,
+    "end": 110.7,
+    "word": " Rupiah",
+    "probability": 0.777120033899943
+  },
+  {
+    "start": 110.7,
+    "end": 110.96,
+    "word": " pada",
+    "probability": 0.9822404980659485
+  },
+  {
+    "start": 110.96,
+    "end": 111.44,
+    "word": " penutupan",
+    "probability": 0.9605778604745865
+  },
+  {
+    "start": 111.44,
+    "end": 111.72,
+    "word": " pekan",
+    "probability": 0.8443515300750732
+  },
+  {
+    "start": 111.72,
+    "end": 112.1,
+    "word": " lalu",
+    "probability": 0.9688746929168701
+  },
+  {
+    "start": 112.1,
+    "end": 112.7,
+    "word": " masih",
+    "probability": 0.9463512301445007
+  },
+  {
+    "start": 112.7,
+    "end": 113.08,
+    "word": " berada",
+    "probability": 0.9952780306339264
+  },
+  {
+    "start": 113.08,
+    "end": 113.28,
+    "word": " di",
+    "probability": 0.9836016297340393
+  },
+  {
+    "start": 113.28,
+    "end": 113.5,
+    "word": " level",
+    "probability": 0.6361668705940247
+  },
+  {
+    "start": 113.5,
+    "end": 114.12,
+    "word": " 18",
+    "probability": 0.9739557504653931
+  },
+  {
+    "start": 114.12,
+    "end": 115.88,
+    "word": ",375",
+    "probability": 0.7117371459801992
+  },
+  {
+    "start": 115.88,
+    "end": 116.84,
+    "word": " berdasarkan",
+    "probability": 0.8974530696868896
+  },
+  {
+    "start": 116.84,
+    "end": 117.56,
+    "word": " jisdor.",
+    "probability": 0.6779852733016014
+  },
+  {
+    "start": 118.14,
+    "end": 118.74,
+    "word": " Inflasi",
+    "probability": 0.7840089599291483
+  },
+  {
+    "start": 118.74,
+    "end": 119.24,
+    "word": " PCI",
+    "probability": 0.7402575016021729
+  },
+  {
+    "start": 119.24,
+    "end": 119.66,
+    "word": " Amerika",
+    "probability": 0.795354425907135
+  },
+  {
+    "start": 119.66,
+    "end": 119.94,
+    "word": " masih",
+    "probability": 0.9676782488822937
+  },
+  {
+    "start": 119.94,
+    "end": 120.38,
+    "word": " tinggi,",
+    "probability": 0.9816292822360992
+  },
+  {
+    "start": 120.92,
+    "end": 121.28,
+    "word": " Sementara",
+    "probability": 0.8246577779452006
+  },
+  {
+    "start": 121.28,
+    "end": 121.6,
+    "word": " yield",
+    "probability": 0.5175601840019226
+  },
+  {
+    "start": 121.6,
+    "end": 122.16,
+    "word": " obligasi",
+    "probability": 0.6697422862052917
+  },
+  {
+    "start": 122.16,
+    "end": 122.5,
+    "word": " Amerika",
+    "probability": 0.9323954582214355
+  },
+  {
+    "start": 122.5,
+    "end": 122.84,
+    "word": " 10",
+    "probability": 0.32138246297836304
+  },
+  {
+    "start": 122.84,
+    "end": 123.58,
+    "word": " tahun",
+    "probability": 0.9914480447769165
+  },
+  {
+    "start": 123.58,
+    "end": 124.44,
+    "word": " mendekati",
+    "probability": 0.9019614656766256
+  },
+  {
+    "start": 124.44,
+    "end": 125.14,
+    "word": " 5%.",
+    "probability": 0.5716174393892288
+  },
+  {
+    "start": 126.06,
+    "end": 126.52,
+    "word": " Jumat",
+    "probability": 0.6898449659347534
+  },
+  {
+    "start": 126.52,
+    "end": 126.76,
+    "word": " pekan",
+    "probability": 0.8481606245040894
+  },
+  {
+    "start": 126.76,
+    "end": 127.12,
+    "word": " ini,",
+    "probability": 0.9857776761054993
+  },
+  {
+    "start": 127.76,
+    "end": 127.76,
+    "word": " data",
+    "probability": 0.9376570582389832
+  },
+  {
+    "start": 127.76,
+    "end": 128.08,
+    "word": " ternaga",
+    "probability": 0.5663722405831019
+  },
+  {
+    "start": 128.08,
+    "end": 128.42,
+    "word": " kerja",
+    "probability": 0.949294775724411
+  },
+  {
+    "start": 128.42,
+    "end": 128.92,
+    "word": " Amerika",
+    "probability": 0.9124691486358643
+  },
+  {
+    "start": 128.92,
+    "end": 129.56,
+    "word": " bakal",
+    "probability": 0.9664158821105957
+  },
+  {
+    "start": 129.56,
+    "end": 129.82,
+    "word": " menjadi",
+    "probability": 0.9858716130256653
+  },
+  {
+    "start": 129.82,
+    "end": 130.3,
+    "word": " petunjuk",
+    "probability": 0.9471180438995361
+  },
+  {
+    "start": 130.3,
+    "end": 130.84,
+    "word": " tambahan",
+    "probability": 0.9642428755760193
+  },
+  {
+    "start": 130.84,
+    "end": 131.56,
+    "word": " mengenai",
+    "probability": 0.8627846240997314
+  },
+  {
+    "start": 131.56,
+    "end": 132.06,
+    "word": " arah",
+    "probability": 0.9613270461559296
+  },
+  {
+    "start": 132.06,
+    "end": 132.66,
+    "word": " sukubunga",
+    "probability": 0.7828012183308601
+  },
+  {
+    "start": 132.66,
+    "end": 133.02,
+    "word": " deved.",
+    "probability": 0.3203916549682617
+  },
+  {
+    "start": 133.44,
+    "end": 134.0,
+    "word": " Belum",
+    "probability": 0.957448810338974
+  },
+  {
+    "start": 134.0,
+    "end": 134.26,
+    "word": " lagi",
+    "probability": 0.9703092575073242
+  },
+  {
+    "start": 134.26,
+    "end": 134.58,
+    "word": " minyak",
+    "probability": 0.7986723383267721
+  },
+  {
+    "start": 134.58,
+    "end": 134.82,
+    "word": " brand",
+    "probability": 0.47705692052841187
+  },
+  {
+    "start": 134.82,
+    "end": 135.16,
+    "word": " yang",
+    "probability": 0.7976427674293518
+  },
+  {
+    "start": 135.16,
+    "end": 135.36,
+    "word": " pada",
+    "probability": 0.5784569382667542
+  },
+  {
+    "start": 135.36,
+    "end": 135.86,
+    "word": " penutupan",
+    "probability": 0.9740163236856461
+  },
+  {
+    "start": 135.86,
+    "end": 136.12,
+    "word": " pekan",
+    "probability": 0.9161171615123749
+  },
+  {
+    "start": 136.12,
+    "end": 136.52,
+    "word": " lalu",
+    "probability": 0.9719309210777283
+  },
+  {
+    "start": 136.52,
+    "end": 137.22,
+    "word": " menembus",
+    "probability": 0.7296320994695028
+  },
+  {
+    "start": 137.22,
+    "end": 137.82,
+    "word": " $9",
+    "probability": 0.3358713835477829
+  },
+  {
+    "start": 137.82,
+    "end": 138.66,
+    "word": ".5,",
+    "probability": 0.6191856861114502
+  },
+  {
+    "start": 139.08,
+    "end": 139.7,
+    "word": " memperbesar",
+    "probability": 0.9259071797132492
+  },
+  {
+    "start": 139.7,
+    "end": 140.26,
+    "word": " tekanan",
+    "probability": 0.9297630786895752
+  },
+  {
+    "start": 140.26,
+    "end": 140.62,
+    "word": " terhadap",
+    "probability": 0.9913453658421835
+  },
+  {
+    "start": 140.62,
+    "end": 141.02,
+    "word": " subsidi",
+    "probability": 0.6057501435279846
+  },
+  {
+    "start": 141.02,
+    "end": 141.48,
+    "word": " energi",
+    "probability": 0.8658919334411621
+  },
+  {
+    "start": 141.48,
+    "end": 141.94,
+    "word": " Indonesia",
+    "probability": 0.9386858344078064
+  },
+  {
+    "start": 141.94,
+    "end": 142.76,
+    "word": " hingga",
+    "probability": 0.9684918820858002
+  },
+  {
+    "start": 142.76,
+    "end": 143.1,
+    "word": " muncul",
+    "probability": 0.9729657173156738
+  },
+  {
+    "start": 143.1,
+    "end": 143.54,
+    "word": " wacana",
+    "probability": 0.6816901663939158
+  },
+  {
+    "start": 143.54,
+    "end": 144.04,
+    "word": " kenaikan",
+    "probability": 0.4699441095193227
+  },
+  {
+    "start": 144.04,
+    "end": 144.36,
+    "word": " harga",
+    "probability": 0.9605114161968231
+  },
+  {
+    "start": 144.36,
+    "end": 144.9,
+    "word": " BBM",
+    "probability": 0.7194108664989471
+  },
+  {
+    "start": 144.9,
+    "end": 145.5,
+    "word": " bersupsi",
+    "probability": 0.6375522017478943
+  },
+  {
+    "start": 145.5,
+    "end": 145.72,
+    "word": " di",
+    "probability": 0.9787552952766418
+  },
+  {
+    "start": 145.72,
+    "end": 146.16,
+    "word": " tahun",
+    "probability": 0.8514456748962402
+  },
+  {
+    "start": 146.16,
+    "end": 146.64,
+    "word": " depan.",
+    "probability": 0.9933075904846191
+  },
+  {
+    "start": 147.44,
+    "end": 147.88,
+    "word": " Wangsit,",
+    "probability": 0.4770670582850774
+  },
+  {
+    "start": 148.52,
+    "end": 148.8,
+    "word": " pasar",
+    "probability": 0.6270362138748169
+  },
+  {
+    "start": 148.8,
+    "end": 148.96,
+    "word": " model",
+    "probability": 0.6385228037834167
+  },
+  {
+    "start": 148.96,
+    "end": 149.5,
+    "word": " Indonesia",
+    "probability": 0.9609265327453613
+  },
+  {
+    "start": 149.5,
+    "end": 149.94,
+    "word": " mulai",
+    "probability": 0.985049694776535
+  },
+  {
+    "start": 149.94,
+    "end": 150.36,
+    "word": " membangun",
+    "probability": 0.8260913491249084
+  },
+  {
+    "start": 150.36,
+    "end": 150.82,
+    "word": " kembali",
+    "probability": 0.9728676478068033
+  },
+  {
+    "start": 150.82,
+    "end": 151.68,
+    "word": " kepercayaan.",
+    "probability": 0.8975060701370239
+  },
+  {
+    "start": 152.1,
+    "end": 152.38,
+    "word": " Tapi",
+    "probability": 0.8821127414703369
+  },
+  {
+    "start": 152.38,
+    "end": 152.64,
+    "word": " satu",
+    "probability": 0.6953672766685486
+  },
+  {
+    "start": 152.64,
+    "end": 153.36,
+    "word": " penangkapan",
+    "probability": 0.8937310874462128
+  },
+  {
+    "start": 153.36,
+    "end": 153.78,
+    "word": " bukan",
+    "probability": 0.8287163376808167
+  },
+  {
+    "start": 153.78,
+    "end": 154.24,
+    "word": " akhir",
+    "probability": 0.896816611289978
+  },
+  {
+    "start": 154.24,
+    "end": 154.5,
+    "word": " dari",
+    "probability": 0.9907756447792053
+  },
+  {
+    "start": 154.5,
+    "end": 155.16,
+    "word": " reformasi,",
+    "probability": 0.9300675392150879
+  },
+  {
+    "start": 155.66,
+    "end": 155.76,
+    "word": " dan",
+    "probability": 0.9925508499145508
+  },
+  {
+    "start": 155.76,
+    "end": 156.14,
+    "word": " satu",
+    "probability": 0.9849331974983215
+  },
+  {
+    "start": 156.14,
+    "end": 156.38,
+    "word": " hari",
+    "probability": 0.9252317547798157
+  },
+  {
+    "start": 156.38,
+    "end": 156.84,
+    "word": " hijau",
+    "probability": 0.9562501013278961
+  },
+  {
+    "start": 156.84,
+    "end": 157.36,
+    "word": " bukan",
+    "probability": 0.9249789118766785
+  },
+  {
+    "start": 157.36,
+    "end": 157.86,
+    "word": " bukti",
+    "probability": 0.8278172612190247
+  },
+  {
+    "start": 157.86,
+    "end": 158.44,
+    "word": " berakhirnya",
+    "probability": 0.9743858575820923
+  },
+  {
+    "start": 158.44,
+    "end": 158.86,
+    "word": " krisis",
+    "probability": 0.9077173471450806
+  },
+  {
+    "start": 158.86,
+    "end": 159.74,
+    "word": " kepercayaan.",
+    "probability": 0.9879213809967041
+  },
+  {
+    "start": 160.42,
+    "end": 160.72,
+    "word": " Sebelum",
+    "probability": 0.9439506530761719
+  },
+  {
+    "start": 160.72,
+    "end": 160.88,
+    "word": " lo",
+    "probability": 0.5764657258987427
+  },
+  {
+    "start": 160.88,
+    "end": 161.2,
+    "word": " terhip",
+    "probability": 0.7457280158996582
+  },
+  {
+    "start": 161.2,
+    "end": 161.56,
+    "word": " notis",
+    "probability": 0.5768241956830025
+  },
+  {
+    "start": 161.56,
+    "end": 161.98,
+    "word": " euphoria",
+    "probability": 0.6072078347206116
+  },
+  {
+    "start": 161.98,
+    "end": 162.44,
+    "word": " window",
+    "probability": 0.8701781034469604
+  },
+  {
+    "start": 162.44,
+    "end": 162.8,
+    "word": " dressing",
+    "probability": 0.9813134670257568
+  },
+  {
+    "start": 162.8,
+    "end": 163.36,
+    "word": " desember,",
+    "probability": 0.41205910593271255
+  },
+  {
+    "start": 163.94,
+    "end": 164.08,
+    "word": " lihat",
+    "probability": 0.6800700426101685
+  },
+  {
+    "start": 164.08,
+    "end": 164.46,
+    "word": " dulu",
+    "probability": 0.957299530506134
+  },
+  {
+    "start": 164.46,
+    "end": 165.1,
+    "word": " apakah",
+    "probability": 0.9511795043945312
+  },
+  {
+    "start": 165.1,
+    "end": 165.6,
+    "word": " pasar",
+    "probability": 0.980425626039505
+  },
+  {
+    "start": 165.6,
+    "end": 166.1,
+    "word": " mampu",
+    "probability": 0.906821091969808
+  },
+  {
+    "start": 166.1,
+    "end": 166.46,
+    "word": " menyerap",
+    "probability": 0.8412131269772848
+  },
+  {
+    "start": 166.46,
+    "end": 166.88,
+    "word": " tekanan",
+    "probability": 0.9063454667727152
+  },
+  {
+    "start": 166.88,
+    "end": 167.18,
+    "word": " jual",
+    "probability": 0.6439035981893539
+  },
+  {
+    "start": 167.18,
+    "end": 167.96,
+    "word": " MSCI,",
+    "probability": 0.8137838542461395
+  },
+  {
+    "start": 168.58,
+    "end": 169.24,
+    "word": " pempertahankan",
+    "probability": 0.7129912053545316
+  },
+  {
+    "start": 169.24,
+    "end": 169.56,
+    "word": " aliran",
+    "probability": 0.9721600711345673
+  },
+  {
+    "start": 169.56,
+    "end": 169.82,
+    "word": " model",
+    "probability": 0.9327206611633301
+  },
+  {
+    "start": 169.82,
+    "end": 170.36,
+    "word": " asing",
+    "probability": 0.8382348120212555
+  },
+  {
+    "start": 170.36,
+    "end": 170.8,
+    "word": " dan",
+    "probability": 0.4981552064418793
+  },
+  {
+    "start": 170.8,
+    "end": 171.64,
+    "word": " menstabilkan",
+    "probability": 0.7007244154810905
+  },
+  {
+    "start": 171.64,
+    "end": 172.12,
+    "word": " Rupiah.",
+    "probability": 0.6386607040961584
+  }
+]

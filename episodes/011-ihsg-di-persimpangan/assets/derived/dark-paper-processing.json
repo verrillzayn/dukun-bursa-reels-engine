@@ -1,0 +1,8 @@
+{
+  "sources": [
+    "source/textures/Paper003_1K-JPG_Color.jpg",
+    "source/textures/Paper001_1K-JPG_Color.jpg"
+  ],
+  "method": "Grayscale, 1080x1920 resize, autocontrast 1% cutoff, blend Paper003/Paper001 65/35, map RGB to dark olive ranges 9-41,16-50,9-39. No procedural noise. Originals preserved.",
+  "purpose": "Episode9 redesign dark olive, more visible physical paper texture without washing dark tone."
+}

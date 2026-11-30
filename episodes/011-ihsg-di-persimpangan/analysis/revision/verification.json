@@ -1,0 +1,130 @@
+{
+  "composition": "IhsgEpisode11",
+  "url": "http://localhost:3000/IhsgEpisode11",
+  "durationInFrames": 5231,
+  "fps": 30,
+  "revisedTickets": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T08"
+  ],
+  "sharedChange": "Paper edge, contact/cast shadow and directional light; Backdrop unchanged",
+  "technical": {
+    "episodeLintAndTypeScript": "pass, bun run check:episode 011-ihsg-di-persimpangan exit0",
+    "editorProblems": "No errors found in episode implementation",
+    "ticketCheck": "8 accepted; no pending, blocked or active tickets",
+    "originalInputs": "3 files checked, hashes unchanged; input-integrity.json",
+    "backdrop": "Protected Backdrop function hash unchanged"
+  },
+  "studioCaptures": {
+    "analysis\\revision\\before\\check.json": {
+      "frames": [
+        0,
+        478,
+        1074,
+        1450,
+        1700
+      ],
+      "missingImages": 0
+    },
+    "analysis\\revision\\integration\\check.json": {
+      "frames": [
+        4422
+      ],
+      "missingImages": 0
+    },
+    "analysis\\revision\\later-survey\\check.json": {
+      "frames": [
+        2800,
+        3480,
+        4250,
+        4550
+      ],
+      "missingImages": 0
+    },
+    "analysis\\revision\\T01\\check.json": {
+      "frames": [
+        0,
+        196,
+        465,
+        478,
+        500,
+        550,
+        715
+      ],
+      "missingImages": 0
+    },
+    "analysis\\revision\\T02\\check.json": {
+      "frames": [
+        716,
+        900,
+        1045,
+        1074,
+        1150,
+        1250,
+        1430,
+        1524
+      ],
+      "missingImages": 0
+    },
+    "analysis\\revision\\T03\\check.json": {
+      "frames": [
+        1525,
+        1620,
+        1700,
+        1743,
+        1760,
+        1850,
+        1988
+      ],
+      "missingImages": 0
+    },
+    "analysis\\revision\\T04\\check.json": {
+      "frames": [
+        1989,
+        2150,
+        2230,
+        2330,
+        2420,
+        2505,
+        2554,
+        2555
+      ],
+      "missingImages": 0
+    },
+    "analysis\\revision\\T04\\turn\\check.json": {
+      "frames": [
+        2195
+      ],
+      "missingImages": 0
+    },
+    "analysis\\revision\\T08\\check.json": {
+      "frames": [
+        4423,
+        4550,
+        4650,
+        4750,
+        4850,
+        4980,
+        5135,
+        5230
+      ],
+      "missingImages": 0
+    }
+  },
+  "independentReview": [
+    "../tickets/T01/revision-critic.md",
+    "../tickets/T02/revision-critic.md",
+    "../tickets/T04/revision-critic.md",
+    "../tickets/T08/revision-critic.md",
+    "integration/critic.md"
+  ],
+  "limits": [
+    "Sampled layout and boundary checks only",
+    "Continuous perceptual camera movement, audio mix and listened speech sync unverified",
+    "Exact global4812 internal Wangsit handoff not sampled; adjacent4750/4850 accepted"
+  ],
+  "exported": false
+}

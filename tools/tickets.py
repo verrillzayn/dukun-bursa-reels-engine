@@ -47,6 +47,21 @@ def validate_queue(data):
     return data
 
 
+def compact_queue(data, tid=None):
+    """Small CLI response, not a replacement for persisted queue data."""
+    rows = data['tickets']
+    by_id = {t['id']: t for t in rows}
+    counts = {s: sum(t['status'] == s for t in rows) for s in sorted(STATUSES)}
+    ready = next((t['id'] for t in rows if t['status'] == 'pending' and
+                  all(by_id[d]['status'] in {'accepted', 'needs_review'} for d in t['dependencies'])), None)
+    result = {'total': len(rows), 'counts': counts, 'nextCandidate': ready,
+              'active': next((t['id'] for t in rows if t['status'] == 'in_progress'), None)}
+    if tid is not None:
+        t = by_id[tid]
+        result.update(ticket=tid, status=t['status'], attempts=t['attempts'])
+    return result
+
+
 def update_ticket(data, tid, status, note='', evidence=None, retry=False, reopen=False):
     validate_queue(data)
     working = deepcopy(data)
