@@ -1,0 +1,38 @@
+{
+  "id": "IhsgEpisode11",
+  "results": [
+    {
+      "frame": 1525,
+      "missingImages": []
+    },
+    {
+      "frame": 1620,
+      "missingImages": []
+    },
+    {
+      "frame": 1700,
+      "missingImages": []
+    },
+    {
+      "frame": 1743,
+      "missingImages": []
+    },
+    {
+      "frame": 1760,
+      "missingImages": []
+    },
+    {
+      "frame": 1850,
+      "missingImages": []
+    },
+    {
+      "frame": 1988,
+      "missingImages": []
+    }
+  ],
+  "recapturedAfterTickerSpacingFix": [
+    1850,
+    1988
+  ],
+  "note": "Actual Studio viewport captures; crop bounds x503 y65 x949 y859. Sampled layout only, no video export or 1x playback review."
+}

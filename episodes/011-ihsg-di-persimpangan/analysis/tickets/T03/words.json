@@ -1,0 +1,191 @@
+[
+  {
+    "text": " Kenapa",
+    "startMs": 50830,
+    "endMs": 51280,
+    "timestampMs": null,
+    "confidence": 0.8761974275112152
+  },
+  {
+    "text": " pasar",
+    "startMs": 51280,
+    "endMs": 51680,
+    "timestampMs": null,
+    "confidence": 0.8187034428119659
+  },
+  {
+    "text": " justru",
+    "startMs": 51680,
+    "endMs": 52060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " menyambut",
+    "startMs": 52060,
+    "endMs": 52420,
+    "timestampMs": null,
+    "confidence": 0.8285256624221802
+  },
+  {
+    "text": " positif?",
+    "startMs": 52420,
+    "endMs": 53100,
+    "timestampMs": null,
+    "confidence": 0.932059109210968
+  },
+  {
+    "text": " Karena",
+    "startMs": 53600,
+    "endMs": 53900,
+    "timestampMs": null,
+    "confidence": 0.913651168346405
+  },
+  {
+    "text": " penegakan",
+    "startMs": 53900,
+    "endMs": 54360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hukum",
+    "startMs": 54360,
+    "endMs": 54800,
+    "timestampMs": null,
+    "confidence": 0.9467447797457377
+  },
+  {
+    "text": " memberikan",
+    "startMs": 54800,
+    "endMs": 55220,
+    "timestampMs": null,
+    "confidence": 0.9568541944026947
+  },
+  {
+    "text": " harapan",
+    "startMs": 55220,
+    "endMs": 55680,
+    "timestampMs": null,
+    "confidence": 0.9629349410533905
+  },
+  {
+    "text": " bahwa",
+    "startMs": 55680,
+    "endMs": 56400,
+    "timestampMs": null,
+    "confidence": 0.9697103798389435
+  },
+  {
+    "text": " pasar",
+    "startMs": 56400,
+    "endMs": 56800,
+    "timestampMs": null,
+    "confidence": 0.8458247184753418
+  },
+  {
+    "text": " modal",
+    "startMs": 56800,
+    "endMs": 57020,
+    "timestampMs": null,
+    "confidence": 0.5967335104942322
+  },
+  {
+    "text": " Indonesia",
+    "startMs": 57020,
+    "endMs": 57560,
+    "timestampMs": null,
+    "confidence": 0.9044618010520935
+  },
+  {
+    "text": " mulai",
+    "startMs": 57560,
+    "endMs": 58320,
+    "timestampMs": null,
+    "confidence": 0.9221214354038239
+  },
+  {
+    "text": " dibersihkan.",
+    "startMs": 58320,
+    "endMs": 59120,
+    "timestampMs": null,
+    "confidence": 0.8117239475250244
+  },
+  {
+    "text": " Bahkan,",
+    "startMs": 59620,
+    "endMs": 60160,
+    "timestampMs": null,
+    "confidence": 0.8483589887619019
+  },
+  {
+    "text": " BEI",
+    "startMs": 60540,
+    "endMs": 61020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " juga",
+    "startMs": 61020,
+    "endMs": 61260,
+    "timestampMs": null,
+    "confidence": 0.9959176182746887
+  },
+  {
+    "text": " menyuspensi",
+    "startMs": 61260,
+    "endMs": 61980,
+    "timestampMs": null,
+    "confidence": 0.7255190511544546
+  },
+  {
+    "text": " lima",
+    "startMs": 61980,
+    "endMs": 62320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " emiten",
+    "startMs": 62320,
+    "endMs": 62760,
+    "timestampMs": null,
+    "confidence": 0.5098980814218521
+  },
+  {
+    "text": " akibat",
+    "startMs": 63320,
+    "endMs": 63580,
+    "timestampMs": null,
+    "confidence": 0.9654734333356222
+  },
+  {
+    "text": " ketidaksesuaian",
+    "startMs": 63580,
+    "endMs": 64480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " laporan",
+    "startMs": 64480,
+    "endMs": 64960,
+    "timestampMs": null,
+    "confidence": 0.7740545471509298
+  },
+  {
+    "text": " free",
+    "startMs": 64960,
+    "endMs": 65280,
+    "timestampMs": null,
+    "confidence": 0.627573549747467
+  },
+  {
+    "text": " float.",
+    "startMs": 65280,
+    "endMs": 65640,
+    "timestampMs": null,
+    "confidence": 0.577075183391571
+  }
+]

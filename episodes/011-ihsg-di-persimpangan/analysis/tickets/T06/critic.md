@@ -1,0 +1,1 @@
+Native visual_critic ep11_c06 accepted within sampled visual scope, no material defects. Six dates/values legible, weekend spacing and truncated IDR/USD axis explicit. f3545 transition clear with no sampled caption collision. f3750 PCE/target same scale and UST10Y separate. Perceptual motion/listened sync and exact last boundary unverified.

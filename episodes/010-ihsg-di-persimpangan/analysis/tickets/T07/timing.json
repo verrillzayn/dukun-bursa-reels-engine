@@ -1,0 +1,190 @@
+{
+  "globalStartFrame": 3934,
+  "globalEndFrame": 4307,
+  "fps": 30,
+  "words": [
+    {
+      "text": " Belum",
+      "startMs": 131120,
+      "endMs": 131920,
+      "timestampMs": null,
+      "confidence": 0.8982615172863007
+    },
+    {
+      "text": " lagi",
+      "startMs": 131920,
+      "endMs": 132160,
+      "timestampMs": null,
+      "confidence": 0.9717667102813721
+    },
+    {
+      "text": " minyak",
+      "startMs": 132160,
+      "endMs": 132480,
+      "timestampMs": null,
+      "confidence": 0.8954915205637614
+    },
+    {
+      "text": " Brent",
+      "startMs": 132480,
+      "endMs": 132660,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 132660,
+      "endMs": 132900,
+      "timestampMs": null,
+      "confidence": 0.9574049711227417
+    },
+    {
+      "text": " menembus",
+      "startMs": 132900,
+      "endMs": 133280,
+      "timestampMs": null,
+      "confidence": 0.5986644228299459
+    },
+    {
+      "text": " sembilan",
+      "startMs": 133280,
+      "endMs": 133760,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puluh",
+      "startMs": 133760,
+      "endMs": 134060,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lima",
+      "startMs": 134060,
+      "endMs": 134300,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dolar,",
+      "startMs": 134300,
+      "endMs": 134800,
+      "timestampMs": null,
+      "confidence": 0.8104347884654999
+    },
+    {
+      "text": " memperbesar",
+      "startMs": 135140,
+      "endMs": 135640,
+      "timestampMs": null,
+      "confidence": 0.9246579855680466
+    },
+    {
+      "text": " tekanan",
+      "startMs": 135640,
+      "endMs": 136160,
+      "timestampMs": null,
+      "confidence": 0.8891771833101908
+    },
+    {
+      "text": " terhadap",
+      "startMs": 136160,
+      "endMs": 136500,
+      "timestampMs": null,
+      "confidence": 0.9949488441149393
+    },
+    {
+      "text": " subsidi",
+      "startMs": 136500,
+      "endMs": 136960,
+      "timestampMs": null,
+      "confidence": 0.530654102563858
+    },
+    {
+      "text": " energi",
+      "startMs": 136960,
+      "endMs": 137420,
+      "timestampMs": null,
+      "confidence": 0.8044609427452087
+    },
+    {
+      "text": " Indonesia",
+      "startMs": 137420,
+      "endMs": 137900,
+      "timestampMs": null,
+      "confidence": 0.9737609624862671
+    },
+    {
+      "text": " hingga",
+      "startMs": 137900,
+      "endMs": 138700,
+      "timestampMs": null,
+      "confidence": 0.9692667126655579
+    },
+    {
+      "text": " muncul",
+      "startMs": 138700,
+      "endMs": 139100,
+      "timestampMs": null,
+      "confidence": 0.9697010517120361
+    },
+    {
+      "text": " wacana",
+      "startMs": 139100,
+      "endMs": 139560,
+      "timestampMs": null,
+      "confidence": 0.7120872437953949
+    },
+    {
+      "text": " kenaikan",
+      "startMs": 139560,
+      "endMs": 139980,
+      "timestampMs": null,
+      "confidence": 0.6982419093449911
+    },
+    {
+      "text": " harga",
+      "startMs": 139980,
+      "endMs": 140360,
+      "timestampMs": null,
+      "confidence": 0.9510875940322876
+    },
+    {
+      "text": " BBM",
+      "startMs": 140360,
+      "endMs": 140900,
+      "timestampMs": null,
+      "confidence": 0.6506463140249252
+    },
+    {
+      "text": " bersubsidi",
+      "startMs": 140900,
+      "endMs": 141640,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tahun",
+      "startMs": 141640,
+      "endMs": 142040,
+      "timestampMs": null,
+      "confidence": 0.9638835191726685
+    },
+    {
+      "text": " depan.",
+      "startMs": 142040,
+      "endMs": 142460,
+      "timestampMs": null,
+      "confidence": 0.9940432608127594
+    },
+    {
+      "text": " Wangsit...",
+      "startMs": 143560,
+      "endMs": 144276,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "note": "ASR candidate; global timestamps, sequence frame is local. Full perceptual sync unverified."
+}

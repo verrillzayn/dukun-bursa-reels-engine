@@ -12,3 +12,13 @@ All sources below are bundled regular files. IDs include their collection to avo
 | static-reels-001–006 | [Frames](visual-references/dukun-bursa-reels/frames/), [notes](visual-references/dukun-bursa-reels/notes.json) | Object/text relationships, asymmetry, depth, supporting details | Six exports present. Static-reels-002 inspected in prior production; inspect others before making new claims |
 
 Use `observed` for visible/measured facts, `inferred` for plausible techniques, and `adopted` for explicit project/episode decisions. Static frames cannot prove motion, exact fonts or source asset formats. Automated cut/beat/camera labels are candidates to review, not original timeline metadata. Source files remain immutable. New studies go in separate directories and should record method, inspected range, rights/provenance, uncertainties and any adopted decision.
+
+## Mechanism lookup
+
+- Focus/scale and type hierarchy: video-001, video-003.
+- Object-led travel and attention handoff: video-002; inspect the relevant passage.
+- Material depth and large crops: static-reels-004–006; use actual images and creative-direction notes.
+- Transformation, conditional branching and comparison: look up relevant production-memory findings (e.g. `--query "conversion camera"`), then inspect their scoped evidence.
+- Source discovery: article-highlights technique; choose actual source crop, not a fixed card.
+
+These are retrieval pointers, not templates or a claim that a mechanism was approved globally.

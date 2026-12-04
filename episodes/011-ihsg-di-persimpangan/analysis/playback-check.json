@@ -1,0 +1,86 @@
+{
+  "composition": "IhsgEpisode11",
+  "url": "http://localhost:3000/IhsgEpisode11",
+  "checks": [
+    {
+      "scope": "opening live technical playback",
+      "requestedStartSeconds": 0,
+      "observedAudioTimeSeconds": 5.5,
+      "playbackRate": 1,
+      "paused": false,
+      "readyState": 1,
+      "mediaErrorCode": 2,
+      "verdict": "unverified audio, clock advances but browser media error remains"
+    },
+    {
+      "scope": "HTTP source integrity",
+      "audioBytes": 15378596,
+      "audioSha256": "055f0196a5d56d0ffd9053b4a0db3690514a83ba62803ebb6026360830ffa5f2",
+      "rangeResponses": "206 correct lengths for bytes0-,500000-1000000,15350000-",
+      "verdict": "source file and HTTP delivery integrity pass"
+    },
+    {
+      "scope": "actual integrated-browser playback0-27s",
+      "browser": "integrated browser page c9ca8c23-72c5-4e54-9a56-fe68fbeff7ab",
+      "narration": {
+        "observedTime": 26.98051,
+        "rate": 1,
+        "readyState": 4,
+        "paused": false,
+        "mediaError": null
+      },
+      "music": {
+        "observedTime": 26.875758,
+        "rate": 1,
+        "readyState": 4,
+        "paused": false,
+        "mediaError": null
+      },
+      "verdict": "Technical media playback passes within sampled scope; no listened sync or perceptual motion claim"
+    },
+    {
+      "scope": "integrated-browser MSCI-to-portfolio boundary83.33-90.07s",
+      "narration": {
+        "time": 90.07211,
+        "rate": 1,
+        "readyState": 4,
+        "paused": false,
+        "mediaError": null
+      },
+      "music": {
+        "time": 89.921405,
+        "rate": 1,
+        "readyState": 4,
+        "paused": false,
+        "mediaError": null
+      },
+      "cue": {
+        "name": "money-card-tap.wav",
+        "readyState": 4,
+        "mediaError": null
+      },
+      "verdict": "Technical media playback passes, no listened sync claim"
+    },
+    {
+      "scope": "integrated-browser closing166.67-173.21s",
+      "narration": {
+        "time": 173.210666,
+        "rate": 1,
+        "readyState": 4,
+        "paused": false,
+        "mediaError": null
+      },
+      "music": {
+        "time": 171.351338,
+        "rate": 1,
+        "readyState": 4,
+        "ended": true,
+        "mediaError": null
+      },
+      "verdict": "Technical closing playback passes; no listened sync or perceptual motion claim"
+    }
+  ],
+  "attempts": "CLI browser media retry issue isolated by actual integrated browser playback. Native prefetch trial yielded empty blobs in CLI browser and was fully removed. Original static audio remains unchanged; Studio Node runtime on3000.",
+  "verifiedSpeechSync": false,
+  "finalPlayerState": "Paused at frame0 on actual integrated Studio composition URL"
+}

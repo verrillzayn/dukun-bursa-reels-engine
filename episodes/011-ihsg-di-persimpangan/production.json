@@ -1,0 +1,99 @@
+{
+  "stage": "full-preview",
+  "notes": [
+    {
+      "stage": "awaiting-approval",
+      "note": "Pre-production prepared: full 174.36s storyboard, 324-word caption candidates, local asset candidates and provenance. Source PDF absent; authentic article acquisition challenged. Await one consolidated creative review; no scene implementation or export approval."
+    },
+    {
+      "stage": "awaiting-approval",
+      "note": "User directed background to follow episode 9 redesign with stronger paper texture. Storyboard/asset plan updated and local bg-1 copied. This is scoped background direction, not full implementation/export approval.",
+      "userWording": "Bro, untuk background utamanya itu kan dark. Yang bagian dark itu, bisa nggak lo ikutin yang di episode 9 yang redesign? Bahkan, kalau bisa, tekstur kertasnya lebih diperlihatkan lagi."
+    },
+    {
+      "stage": "awaiting-approval",
+      "note": "Background direction updated per user: episode 9 redesign dark olive, more visible paper fibers/folds. Reference code and overview inspected; bg-1 copied locally. Full implementation approval remains pending."
+    },
+    {
+      "stage": "production",
+      "note": "User approval recorded. Both native role probes passed serially using actual native tools. Eight tickets prepared; Studio running localhost:3000. Background follows episode 9 redesign with stronger paper texture. No export."
+    },
+    {
+      "stage": "production",
+      "note": "T01-T04 accepted within sampled visual scope; T05 integrated and under native designer review. T02 shallow-overlap revision passed independent review. Studio running Node runtime localhost:3000. Browser media range retry returns204 though HTTP file/range integrity passes; playback/speech sync unverified."
+    },
+    {
+      "stage": "full-preview",
+      "note": "Full174.36s Studio preview delivered:8serial native tickets accepted within sampled review scope. Episode lint/TypeScript,Rootlint,queue,inputintegrity pass; final independent boundary review accepted. Actual integrated-browser technical audio playback sampled successfully. Full perceptual/listenedsync pending; no export."
+    },
+    {
+      "stage": "revision",
+      "note": "User revision in progress. T01 opening/warning and T02 case dossier revised by native designers and accepted in independent sampled review. T03 reform redesign active. Shared paper material upgraded; user Backdrop and original audio protected. No export."
+    },
+    {
+      "stage": "revision",
+      "note": "Resumed after user-reported usage limit. T01-T03 accepted in scoped revision evidence; T04 implemented with captures, interrupted native critic thread unavailable and replaced with scoped native visual_critic. T08 remains to revise. Reuse prior evidence/checks."
+    },
+    {
+      "stage": "full-preview",
+      "note": "Revision preview ready: T01-T04 andT08 revised by serial native designers; f478 overlap fixed, crafted material/camera/object staging improved. Focused episode lint/TypeScript, editor, queue, original input/Backdrop integrity and independent sampled visual/joins pass. Full perceptual motion/audio remains manual; no export."
+    },
+    {
+      "stage": "revision",
+      "note": "T05 reopened for user-requested full black focus backdrop before Ajaib estimate and permanent Funds exit. Native designer assigned scoped file; preserve current user layout edits."
+    },
+    {
+      "stage": "revision",
+      "note": "T05 focus backdrop and permanent Funds exit implemented. Independent review caught outgoing card/title collision and faint SmallCap fragment; one scoped native correction in progress."
+    },
+    {
+      "stage": "full-preview",
+      "note": "T05 focus revision ready in existing Studio: black backdrop precedes Ajaib, Funds/SmallCap permanently clear, estimate/backdrop exit before agenda title. User layout edits preserved. Focused lint/editor and native sampled entry/exit review pass; no export."
+    }
+  ],
+  "approvals": [
+    {
+      "wording": "Oke, gue setuju, bro. Lanjut.",
+      "scope": "Consolidated pre-production episode 11, full implementation and Studio review, original 174.36s narration at 1x, episode 9 redesign dark olive background with stronger paper texture. No export.",
+      "source": "User reply following background direction and consolidated creative review",
+      "date": "2026-11-29"
+    },
+    {
+      "wording": "Coba lo revisi, ya. Maksimalin direvisi dulu ya untuk testing dan lain-lain.",
+      "scope": "User-directed visual revision: opening IHSG, frame478 collision, frame1074 and subsequent flat visual scenes; references as inspiration; economical checks. Preserve user backdrop and audio. Ask before generating assets. No export.",
+      "date": "2026-11-30"
+    },
+    {
+      "wording": "Gue pengen ada overlay hitam dulu, kayak backdrop yang full layer, biar lebih fokus ke div tersebut. Dan pas keluar juga, apakah Funds follow index changes sengaja masih dipertahankan?",
+      "scope": "T05 Ajaib focus backdrop and outgoing Funds layer cleanup; preserve user layout edits and narration. No export.",
+      "date": "2026-11-30"
+    }
+  ],
+  "decisions": {
+    "episode": "Episode 11, IHSG di persimpangan, publication 30 Nov 2026 before IDX close",
+    "audio": "Original unchanged at 1x, 174.36s, 5231 frames at 30fps; target 130s mismatch",
+    "design": "storyboard.md; assets/asset-plan.md and assets/provenance.json",
+    "captions": "324 words structurally validated; 183 flags; perceptual speech sync unverified",
+    "approvalScope": "Full episode 11 implementation and Studio review authorized; export not authorized.",
+    "background": "Episode9 redesign dark olive, stronger visible paper fiber/folds via local dark-paper derivative; actual Studio frames reviewed",
+    "nativeDelegation": "Both configured native motion_designer and visual_critic probed serially via actual collaboration spawn/response events. Probe turns completed and interrupted/closed operationally. No separate close-thread API available.",
+    "coverage": "Full5231frames original narration. T01-T05 andT08 revised within recorded scopes; T06-T07 narrative structure retained. All8 internally accepted within scoped evidence.",
+    "preview": "http://localhost:3000/IhsgEpisode11 existing user-started Studio; no restart/export",
+    "verification": "Revision: episode ESLint/TypeScript exit0, editor no episode errors, queue8accepted, original3inputs/Backdrop hashes unchanged; selected actual Studio layouts/joins independently accepted. Full perceptual motion/audio manual.",
+    "reviewEvidence": "analysis/revision/review.md; analysis/revision/verification.json; analysis/revision/integration/critic.md",
+    "captionStatus": "324 transcript-matching words structurally valid;183 flags, full listened speech-sync unverified",
+    "revision": "T01-T04,T08 complete within sampled layout scope; shared Paper material improved, user Backdrop unchanged. Native critic recovered after usage interruption.",
+    "revisionT05Focus": "User-requested black full-frame backdrop90percent enters local4.35-4.85 before estimate; Funds and oldSmallCap route permanently exit with it. Card/backdrop exit13.25-14.0 before nexttitle14.05. User layout/entrance edits retained.",
+    "verificationT05Focus": "Changed-file ESLint exit0, editor no errors; seven actual Studio frames, four corrected recaptures; native critic accepts current focus/exit states. Full playback not checked."
+  },
+  "blockers": [],
+  "limitations": [
+    "Referenced original research PDF absent; authentic article acquisition challenged, so editorial diagrams used without fabricated evidence",
+    "Audio174.36s exceeds outline130s; preserved unchanged per approved scope",
+    "Full perceptual motion/mix and listened speech synchronization unverified;183 ASR review flags retained",
+    "Revision stills do not verify continuous camera/perceptual motion/audio or exact4812 handoff; T05f2660 transient occlusion is a historical nonblocking observation not reopened in this scope."
+  ],
+  "nextAction": "User views revised T05 entrance/exit at01:29.24 onward in Studio.",
+  "finalApproval": null,
+  "exportAuthorized": false
+}

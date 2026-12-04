@@ -1,0 +1,17 @@
+{
+  "studio": "http://localhost:3000/IhsgPersimpangan",
+  "method": "Set Studio to frame1963; clicked Play at1x, inspected media elements, clicked Pause",
+  "narration": {
+    "currentTime": 71.166666,
+    "duration": 171.16,
+    "paused": false,
+    "volume": 1
+  },
+  "music": {
+    "currentTime": 71.6,
+    "duration": 171.351338,
+    "paused": false,
+    "volume": 0.035
+  },
+  "verdict": "Technical playback and narration media loading observed; this is not perceptual motion/audio sync or mix approval. Media readout times differ and require perceptual review, no sync pass inferred."
+}

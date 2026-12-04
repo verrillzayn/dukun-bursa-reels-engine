@@ -1,0 +1,275 @@
+[
+  {
+    "text": " Sementara",
+    "startMs": 108000,
+    "endMs": 108360,
+    "timestampMs": null,
+    "confidence": 0.8104281425476074
+  },
+  {
+    "text": " itu,",
+    "startMs": 108360,
+    "endMs": 108780,
+    "timestampMs": null,
+    "confidence": 0.9944392442703247
+  },
+  {
+    "text": " dari",
+    "startMs": 109000,
+    "endMs": 109140,
+    "timestampMs": null,
+    "confidence": 0.9926826357841492
+  },
+  {
+    "text": " sisi",
+    "startMs": 109140,
+    "endMs": 109420,
+    "timestampMs": null,
+    "confidence": 0.7367829829454422
+  },
+  {
+    "text": " makro,",
+    "startMs": 109420,
+    "endMs": 109840,
+    "timestampMs": null,
+    "confidence": 0.8027950525283813
+  },
+  {
+    "text": " rupiah",
+    "startMs": 110360,
+    "endMs": 110700,
+    "timestampMs": null,
+    "confidence": 0.777120033899943
+  },
+  {
+    "text": " pada",
+    "startMs": 110700,
+    "endMs": 110960,
+    "timestampMs": null,
+    "confidence": 0.9822404980659485
+  },
+  {
+    "text": " penutupan",
+    "startMs": 110960,
+    "endMs": 111440,
+    "timestampMs": null,
+    "confidence": 0.9605778604745865
+  },
+  {
+    "text": " pekan",
+    "startMs": 111440,
+    "endMs": 111720,
+    "timestampMs": null,
+    "confidence": 0.8443515300750732
+  },
+  {
+    "text": " lalu",
+    "startMs": 111720,
+    "endMs": 112100,
+    "timestampMs": null,
+    "confidence": 0.9688746929168701
+  },
+  {
+    "text": " masih",
+    "startMs": 112100,
+    "endMs": 112700,
+    "timestampMs": null,
+    "confidence": 0.9463512301445007
+  },
+  {
+    "text": " berada",
+    "startMs": 112700,
+    "endMs": 113080,
+    "timestampMs": null,
+    "confidence": 0.9952780306339264
+  },
+  {
+    "text": " di",
+    "startMs": 113080,
+    "endMs": 113280,
+    "timestampMs": null,
+    "confidence": 0.9836016297340393
+  },
+  {
+    "text": " level",
+    "startMs": 113280,
+    "endMs": 113500,
+    "timestampMs": null,
+    "confidence": 0.6361668705940247
+  },
+  {
+    "text": " delapan",
+    "startMs": 113500,
+    "endMs": 113927,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " belas",
+    "startMs": 113927,
+    "endMs": 114232,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ribu",
+    "startMs": 114232,
+    "endMs": 114476,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiga",
+    "startMs": 114476,
+    "endMs": 114721,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ratus",
+    "startMs": 114721,
+    "endMs": 115026,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tujuh",
+    "startMs": 115026,
+    "endMs": 115331,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puluh",
+    "startMs": 115331,
+    "endMs": 115636,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " lima",
+    "startMs": 115636,
+    "endMs": 115880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " berdasarkan",
+    "startMs": 115880,
+    "endMs": 116840,
+    "timestampMs": null,
+    "confidence": 0.8974530696868896
+  },
+  {
+    "text": " JISDOR.",
+    "startMs": 116840,
+    "endMs": 117560,
+    "timestampMs": null,
+    "confidence": 0.6779852733016014
+  },
+  {
+    "text": " Inflasi",
+    "startMs": 118140,
+    "endMs": 118740,
+    "timestampMs": null,
+    "confidence": 0.7840089599291483
+  },
+  {
+    "text": " PCE",
+    "startMs": 118740,
+    "endMs": 119240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Amerika",
+    "startMs": 119240,
+    "endMs": 119660,
+    "timestampMs": null,
+    "confidence": 0.795354425907135
+  },
+  {
+    "text": " masih",
+    "startMs": 119660,
+    "endMs": 119940,
+    "timestampMs": null,
+    "confidence": 0.9676782488822937
+  },
+  {
+    "text": " tinggi,",
+    "startMs": 119940,
+    "endMs": 120380,
+    "timestampMs": null,
+    "confidence": 0.9816292822360992
+  },
+  {
+    "text": " sementara",
+    "startMs": 120920,
+    "endMs": 121280,
+    "timestampMs": null,
+    "confidence": 0.8246577779452006
+  },
+  {
+    "text": " yield",
+    "startMs": 121280,
+    "endMs": 121600,
+    "timestampMs": null,
+    "confidence": 0.5175601840019226
+  },
+  {
+    "text": " obligasi",
+    "startMs": 121600,
+    "endMs": 122160,
+    "timestampMs": null,
+    "confidence": 0.6697422862052917
+  },
+  {
+    "text": " Amerika",
+    "startMs": 122160,
+    "endMs": 122500,
+    "timestampMs": null,
+    "confidence": 0.9323954582214355
+  },
+  {
+    "text": " tenor",
+    "startMs": 122500,
+    "endMs": 122642,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sepuluh",
+    "startMs": 122642,
+    "endMs": 122840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tahun",
+    "startMs": 122840,
+    "endMs": 123580,
+    "timestampMs": null,
+    "confidence": 0.9914480447769165
+  },
+  {
+    "text": " mendekati",
+    "startMs": 123580,
+    "endMs": 124440,
+    "timestampMs": null,
+    "confidence": 0.9019614656766256
+  },
+  {
+    "text": " lima",
+    "startMs": 124440,
+    "endMs": 124720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " persen!",
+    "startMs": 124720,
+    "endMs": 125140,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

@@ -1,19 +1,21 @@
 # Proportionate production verification
 
-## Verify the preview being delivered
+Main Agent owns review state; workers return evidence, not user approval. No creative score or mandatory sample. Check only what changed and the adjacent boundaries. Use `bun run check:episode <slug>` once at appropriate integration points; use narrow checks for local fixes. Do not repeat successful checks without relevant changes.
 
-Use the same Studio composition and running URL that the user will receive. After structural code/timeline changes, compare the served scene with the current source at a known timestamp. If old/new scenes appear superimposed or the wrong chapter is mounted, refresh or restart that project's Studio and confirm again. A correct capture on another port does not establish that the user's existing preview is correct. Keep the delivered server available; report if it cannot be kept running.
+## Internal ticket review
 
-## Judge design as well as correctness
+- Technical: assets load, frame coverage, input integrity, no runtime/type errors in scope, no unintended overlap/clipping. Check actual Studio composition and URL, refresh/restart if served content differs from source. Do not restart unrelated services.
+- Composition: inspect actual representative frames at phone size, compare adopted reference mechanisms, scale, overlap, hierarchy, readable source and captions, decor/depth. Check before/during/after important handoffs.
+- Temporal: compare successive states at meaningful spoken anchors and transitions. Look for explanatory action/reaction, attention journey, unwanted dead holds or uniform motion, outgoing fragments and collisions. Play at 1x with narration if capability allows. A moving clock, stills and structurally valid captions cannot establish perceptual motion or speech-sync quality. Explicitly report unavailable checks as unverified.
 
-Compare representative consecutive frames with the selected reference mechanism at phone size. Inspect focal hierarchy, object scale, crop, source readability, material treatment, support/decor and depth. Ask whether the result actually carries the adopted relationships, rather than merely having the right colors and a texture file. Repeated heading/icon/body stacks or wallpaper added to a rejected composition remain a design problem.
+Simple tickets self-review. Complex camera/shared-world sequences, source-heavy handoffs or recurring material problems require the independent native visual_critic. Final integration also requires independent targeted continuity review. Critic findings identify time/frame, concrete problem, evidence and suggested correction; no file edits by critic. If no rendered evidence can be captured, state limitations and leave visual verdict unverified rather than passing it.
 
-Play the important passage and handoff at 1x with narration when possible. Judge speed changes, arrival/settle, object reactions, focus, continuing action and reading holds. Crossfading two slides does not by itself demonstrate a camera journey. Inspect before/during/after states for clipped words, leftover rails, connector collisions and transient double exposures.
+Main Agent may schedule at most two automatic revisions per ticket after initial implementation. Unresolved issues become needs_review; proceed with independent work. A dependency that cannot be met is blocked, not silently skipped. For user-directed revisions apply the same budget to the new scope. Never conflate internal acceptance, user approval, or export permission.
 
-A still cannot prove motion quality. Technical playback, changing frames and valid caption arrays do not prove perceptual timing or speech sync. If the available tool only supports sampled states, report the limitation explicitly and leave the motion verdict pending. Never use lint, asset loading or a score to claim that the visual result is liked or creatively ready.
+## Evidence reuse
 
-## Bound the checks
+The designer captures representative actual composition states once per implementation/revision scope, saving paths, composition ID, frame/time and evidence limits. Prefer cropped composition images or readable contact sheets over full Studio viewport when available; do not crop away needed context or shrink evidence below readability. The independent critic consumes the current evidence first and requests more only for a concrete coverage gap, stale capture or changed scene. After a fix, recapture only affected states and adjacent handoffs; identify superseded evidence. The parent reads concise findings and checks integration boundaries/high-risk joins, not a duplicate full interior review. Reuse does not mean passing unverified motion or audio, and image input still costs tokens when read by another agent.
 
-Run targeted ESLint and TypeScript for changed code. The base check lints src and typechecks src plus episodes; lint changed episode TSX explicitly. Inspect uncertain caption spans against audio and reuse unaffected verified timings. Reuse successful checks when the corresponding code/data has not changed.
+## Full preview
 
-Capture only the representative frames/transitions needed to resolve the concern. Once criteria pass, stop checking. After two unsuccessful fix/retest cycles, stop and report the remaining issue. Rendering/exporting any video still needs explicit approval; selected Studio frames and cropped reference/asset studies are not video exports.
+Inspect actual running Studio URL and the integrated sequence boundaries; check selected high-risk passages, not all frames. Report incomplete coverage, known defects, placeholders, missing evidence and separate technical/layout/temporal/perceptual audio status. Full perceptual viewing remains the user's responsibility when tools cannot support it. Keep the delivered server available when possible, report if it cannot be kept running. Export only on explicit user authorization per AGENTS.md.

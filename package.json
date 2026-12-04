@@ -13,7 +13,9 @@
     "setup:python": "node tools/setup-python.mjs",
     "doctor": "node tools/doctor.mjs",
     "episode": "python tools/episode.py",
-    "preview:frames": "node tools/capture-preview.mjs"
+    "preview:frames": "node tools/capture-preview.mjs",
+    "check:episode": "node tools/check-episode.mjs",
+    "test:workflow": "python tools/test_workflow_v2.py"
   },
   "dependencies": {
     "@remotion/captions": "4.0.543",

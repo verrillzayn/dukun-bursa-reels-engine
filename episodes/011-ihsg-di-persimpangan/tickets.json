@@ -1,0 +1,247 @@
+{
+  "durationInFrames": 5231,
+  "tickets": [
+    {
+      "id": "T01",
+      "passages": [
+        "Paradox"
+      ],
+      "startFrame": 0,
+      "endFrame": 716,
+      "objective": "DSSA/ARB vs IHSG and foreign buy, then today MSCI warning",
+      "references": [
+        "static-reels-004",
+        "static-reels-006",
+        "episode-9-redesign-background"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "DSSA red close foreground, IHSG behind",
+      "exitState": "30 NOV calendar remains dominant",
+      "implementation": "implementation/sequences/T01-Paradox.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Independent critic accepts sampled revised layouts; perceptual motion/audio unverified.",
+        "evidence": [
+          "analysis/tickets/T01/revision-critic.md"
+        ]
+      }
+    },
+    {
+      "id": "T02",
+      "passages": [
+        "Investigation"
+      ],
+      "startFrame": 716,
+      "endFrame": 1525,
+      "objective": "Three suspects, alleged 210% rise, separate Rp10T gain and Rp16T loss",
+      "references": [
+        "static-reels-004",
+        "static-reels-006",
+        "episode-9-redesign-background"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "DSSA investigation paper",
+      "exitState": "Two labeled amounts open space for question",
+      "implementation": "implementation/sequences/T02-Investigation.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Independent critic accepts crafted dossier and gain/loss distinction within sampled scope.",
+        "evidence": [
+          "analysis/tickets/T02/revision-critic.md"
+        ]
+      }
+    },
+    {
+      "id": "T03",
+      "passages": [
+        "Reform"
+      ],
+      "startFrame": 1525,
+      "endFrame": 1989,
+      "objective": "Hope of market cleanup and five administrative suspensions",
+      "references": [
+        "static-reels-004",
+        "static-reels-006",
+        "episode-9-redesign-background"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "KENAPA in negative space",
+      "exitState": "Five tickers at suspension boundary, then calendar approaches",
+      "implementation": "implementation/sequences/T03-Reform.tsx",
+      "dependencies": [],
+      "complex": false,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Bounded ticket self-review accepted in sampled layouts; final targeted independent continuity review still pending.",
+        "evidence": [
+          "analysis/tickets/T03/revision.md"
+        ]
+      }
+    },
+    {
+      "id": "T04",
+      "passages": [
+        "Rebalance"
+      ],
+      "startFrame": 1989,
+      "endFrame": 2555,
+      "objective": "Closing 30 Nov and index membership changes",
+      "references": [
+        "static-reels-004",
+        "static-reels-006",
+        "episode-9-redesign-background"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "30 NOV calendar close",
+      "exitState": "BRPT exits Standard, BRMS remains in Small Cap",
+      "implementation": "implementation/sequences/T04-Rebalance.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Recovered independent native review accepts sampled calendar/index sorting and T05 boundary.",
+        "evidence": [
+          "analysis/tickets/T04/revision-critic.md"
+        ]
+      }
+    },
+    {
+      "id": "T05",
+      "passages": [
+        "Portfolio"
+      ],
+      "startFrame": 2555,
+      "endFrame": 3240,
+      "objective": "Index-following funds adjust, Rp980bn estimate, separate country consultation",
+      "references": [
+        "static-reels-004",
+        "static-reels-006",
+        "episode-9-redesign-background"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "Standard and Small Cap ownership context",
+      "exitState": "30 JUN 2027 consultation deadline, no final decision",
+      "implementation": "implementation/sequences/T05-Portfolio.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "accepted",
+      "attempts": 1,
+      "review": {
+        "note": "Native critic accepts corrected focus and exit: no Funds/SmallCap residuals or agenda-title obstruction; file lint/editor checks pass.",
+        "evidence": [
+          "analysis/tickets/T05/focus-critic.md"
+        ]
+      }
+    },
+    {
+      "id": "T06",
+      "passages": [
+        "Macro"
+      ],
+      "startFrame": 3240,
+      "endFrame": 3782,
+      "objective": "JISDOR six observations, PCE and Treasury yield",
+      "references": [
+        "static-reels-004",
+        "static-reels-006",
+        "episode-9-redesign-background"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "Rupiah foreground at medium scale",
+      "exitState": "PCE vs target and UST10Y 4.94% readable",
+      "implementation": "implementation/sequences/T06-Macro.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Independent critic accepts sampled visual scope; dates/axis/units and PCE/yield distinction readable. Technical playback sampled separately; perceptual sync unverified.",
+        "evidence": [
+          "analysis/tickets/T06/review.md",
+          "analysis/tickets/T06/critic.md"
+        ]
+      }
+    },
+    {
+      "id": "T07",
+      "passages": [
+        "Energy"
+      ],
+      "startFrame": 3782,
+      "endFrame": 4423,
+      "objective": "NFP calendar, Brent and rupiah pressure on energy subsidy",
+      "references": [
+        "static-reels-004",
+        "static-reels-006",
+        "episode-9-redesign-background"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "4 DES calendar",
+      "exitState": "Energy cost choices with WACANA 2027",
+      "implementation": "implementation/sequences/T07-Energy.tsx",
+      "dependencies": [],
+      "complex": true,
+      "status": "accepted",
+      "attempts": 1,
+      "review": {
+        "note": "Independent critic accepts corrected connector states. Both inputs clearly anchored and separate, text/artwork clearance resolved. Perceptual motion/sync unverified.",
+        "evidence": [
+          "analysis/tickets/T07/review.md",
+          "analysis/tickets/T07/critic.md"
+        ]
+      }
+    },
+    {
+      "id": "T08",
+      "passages": [
+        "Wangsit"
+      ],
+      "startFrame": 4423,
+      "endFrame": 5231,
+      "objective": "Reform is unfinished, observe MSCI absorption, flows and rupiah",
+      "references": [
+        "static-reels-004",
+        "static-reels-006",
+        "episode-9-redesign-background"
+      ],
+      "assets": [
+        "assets/asset-plan.md"
+      ],
+      "entryState": "WANGSIT and original mascot",
+      "exitState": "Logo and educational disclaimer after final speech",
+      "implementation": "implementation/sequences/T08-Wangsit.tsx",
+      "dependencies": [],
+      "complex": false,
+      "status": "accepted",
+      "attempts": 0,
+      "review": {
+        "note": "Independent native critic accepts sampled Wangsit redesign and targeted final joins; continuous motion/audio reserved for manual playback.",
+        "evidence": [
+          "analysis/tickets/T08/revision-critic.md"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "files": [
+    {
+      "path": "input/01a227a2-77db-7005-acc1-84e179db1ad0-1795961469378-ee0f9433-81c4-41a8-8911-dcf8dc94b6c1-mono.wav",
+      "matchesOriginal": true
+    },
+    {
+      "path": "input/dukun_bursa_ihsg_di_persimpangan_30_november_2026_130detik_alur_materi_dan_sumber.md",
+      "matchesOriginal": true
+    },
+    {
+      "path": "input/dukun_bursa_ihsg_di_persimpangan_30_november_2026_130detik_transkrip_tanpa_timestamp.txt",
+      "matchesOriginal": true
+    }
+  ],
+  "audio": "174.36s at1x, original unchanged",
+  "result": "pass"
+}

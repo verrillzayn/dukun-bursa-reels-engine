@@ -1,0 +1,1 @@
+Native final visual_critic: accepted within sampled continuity scope. No outgoing fragments or collisions at1524/1525,1988/1989,4422/4423. Index geometry continuous at2554/2555. Cropped Wangsit entrance4423 intentional. Evidence joins.jpg and ../T08/contact-sheet.jpg. Perceptual motion/audio and exact4812 internal handoff unverified.

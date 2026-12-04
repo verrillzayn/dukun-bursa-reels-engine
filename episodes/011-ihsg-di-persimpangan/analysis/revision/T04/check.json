@@ -1,0 +1,38 @@
+{
+  "id": "IhsgEpisode11",
+  "results": [
+    {
+      "frame": 1989,
+      "missingImages": []
+    },
+    {
+      "frame": 2150,
+      "missingImages": []
+    },
+    {
+      "frame": 2230,
+      "missingImages": []
+    },
+    {
+      "frame": 2330,
+      "missingImages": []
+    },
+    {
+      "frame": 2420,
+      "missingImages": []
+    },
+    {
+      "frame": 2505,
+      "missingImages": []
+    },
+    {
+      "frame": 2554,
+      "missingImages": []
+    },
+    {
+      "frame": 2555,
+      "missingImages": []
+    }
+  ],
+  "note": "Studio viewport captures only; no video export or speech-sync verification"
+}

@@ -1,0 +1,232 @@
+{
+  "globalStartFrame": 3480,
+  "globalEndFrame": 3934,
+  "fps": 30,
+  "words": [
+    {
+      "text": " Inflasi",
+      "startMs": 116440,
+      "endMs": 117040,
+      "timestampMs": null,
+      "confidence": 0.798016627629598
+    },
+    {
+      "text": " PCE",
+      "startMs": 117040,
+      "endMs": 117560,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Amerika",
+      "startMs": 117560,
+      "endMs": 117960,
+      "timestampMs": null,
+      "confidence": 0.6847885847091675
+    },
+    {
+      "text": " masih",
+      "startMs": 117960,
+      "endMs": 118280,
+      "timestampMs": null,
+      "confidence": 0.9850516319274902
+    },
+    {
+      "text": " tinggi,",
+      "startMs": 118280,
+      "endMs": 118700,
+      "timestampMs": null,
+      "confidence": 0.9762510657310486
+    },
+    {
+      "text": " sementara",
+      "startMs": 119280,
+      "endMs": 119660,
+      "timestampMs": null,
+      "confidence": 0.8750293453534445
+    },
+    {
+      "text": " yield",
+      "startMs": 119660,
+      "endMs": 120040,
+      "timestampMs": null,
+      "confidence": 0.28478896617889404
+    },
+    {
+      "text": " obligasi",
+      "startMs": 120040,
+      "endMs": 120620,
+      "timestampMs": null,
+      "confidence": 0.6843201369047165
+    },
+    {
+      "text": " Amerika",
+      "startMs": 120620,
+      "endMs": 120980,
+      "timestampMs": null,
+      "confidence": 0.9521973133087158
+    },
+    {
+      "text": " tenor",
+      "startMs": 120980,
+      "endMs": 121130,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sepuluh",
+      "startMs": 121130,
+      "endMs": 121340,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tahun",
+      "startMs": 121340,
+      "endMs": 122120,
+      "timestampMs": null,
+      "confidence": 0.9610396027565002
+    },
+    {
+      "text": " mendekati",
+      "startMs": 122120,
+      "endMs": 122940,
+      "timestampMs": null,
+      "confidence": 0.946192224820455
+    },
+    {
+      "text": " lima",
+      "startMs": 122940,
+      "endMs": 123420,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " persen!",
+      "startMs": 123420,
+      "endMs": 124140,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Jumat",
+      "startMs": 124140,
+      "endMs": 124880,
+      "timestampMs": null,
+      "confidence": 0.7966859340667725
+    },
+    {
+      "text": " nanti,",
+      "startMs": 124880,
+      "endMs": 125280,
+      "timestampMs": null,
+      "confidence": 0.9131308197975159
+    },
+    {
+      "text": " data",
+      "startMs": 125800,
+      "endMs": 125920,
+      "timestampMs": null,
+      "confidence": 0.9018303155899048
+    },
+    {
+      "text": " tenaga",
+      "startMs": 125920,
+      "endMs": 126320,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " kerja",
+      "startMs": 126320,
+      "endMs": 126640,
+      "timestampMs": null,
+      "confidence": 0.9758288562297821
+    },
+    {
+      "text": " Amerika",
+      "startMs": 126640,
+      "endMs": 127120,
+      "timestampMs": null,
+      "confidence": 0.9757334589958191
+    },
+    {
+      "text": " bakal",
+      "startMs": 127120,
+      "endMs": 127520,
+      "timestampMs": null,
+      "confidence": 0.9840469360351562
+    },
+    {
+      "text": " menjadi",
+      "startMs": 127520,
+      "endMs": 127740,
+      "timestampMs": null,
+      "confidence": 0.9973996877670288
+    },
+    {
+      "text": " petunjuk",
+      "startMs": 127740,
+      "endMs": 128240,
+      "timestampMs": null,
+      "confidence": 0.951282262802124
+    },
+    {
+      "text": " tambahan",
+      "startMs": 128240,
+      "endMs": 128780,
+      "timestampMs": null,
+      "confidence": 0.9650888442993164
+    },
+    {
+      "text": " mengenai",
+      "startMs": 128780,
+      "endMs": 129600,
+      "timestampMs": null,
+      "confidence": 0.919650157292684
+    },
+    {
+      "text": " arah",
+      "startMs": 129600,
+      "endMs": 130080,
+      "timestampMs": null,
+      "confidence": 0.9009095132350922
+    },
+    {
+      "text": " suku",
+      "startMs": 130080,
+      "endMs": 130357,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bunga",
+      "startMs": 130357,
+      "endMs": 130704,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 130704,
+      "endMs": 130912,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Fed.",
+      "startMs": 130912,
+      "endMs": 131120,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Belum",
+      "startMs": 131120,
+      "endMs": 131920,
+      "timestampMs": null,
+      "confidence": 0.8982615172863007
+    }
+  ],
+  "note": "ASR candidate; global timestamps, sequence frame is local. Full perceptual sync unverified."
+}

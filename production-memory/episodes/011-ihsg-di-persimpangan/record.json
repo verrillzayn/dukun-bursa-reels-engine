@@ -1,0 +1,57 @@
+{
+  "episodeId": "011-ihsg-di-persimpangan",
+  "sequence": 11,
+  "productionState": "revised-preview",
+  "finalApproval": null,
+  "summary": "Episode11 revised after user feedback: opening IHSG timing andf478 collision fixed; case/reform/MSCI/Wangsit recomposed with dimensional material and camera/object relationships inspired by supplied references. User Backdrop and174.36s1x narration preserved. Scoped technical and independent sampled visual checks pass. Full perceptual playback and final aesthetic approval unknown; no export.",
+  "findings": [
+    {
+      "scope": "episode11 background",
+      "status": "requested_change",
+      "summary": "User requested dark background to follow episode9 redesign and make paper texture more visible. This is scoped background direction, not a global layout rule.",
+      "evidence": "../../../episodes/011-ihsg-di-persimpangan/production.json"
+    },
+    {
+      "scope": "episode11 full implementation",
+      "status": "documented_approval",
+      "summary": "User: Oke, gue setuju, bro. Lanjut. Approval follows consolidated creative review and background direction, includes full174.36s1x audio and full Studio implementation, no export or final-result approval.",
+      "evidence": "../../../episodes/011-ihsg-di-persimpangan/production.json"
+    },
+    {
+      "scope": "full implementation and review",
+      "status": "reported_fixed",
+      "summary": "Eight native designer tickets cover5231frames. Complex tickets and final continuity independently reviewed. Fixed paper overlap, text/mascot clearance and Brent/rupiah connector anchors. Actual technical media playback succeeds in integrated browser; CLI browser range issue isolated. No full perceptual sync claim.",
+      "evidence": "../../../episodes/011-ihsg-di-persimpangan/analysis/full-review.md"
+    },
+    {
+      "scope": "Episode11 visual revision, 30 November 2026",
+      "status": "explicit_like",
+      "summary": "User says episode11 is a significant improvement over previous episode and prefers the current elements overall. This is partial positive feedback, not final approval.",
+      "evidence": "../../../episodes/011-ihsg-di-persimpangan/analysis/revision/direction.md"
+    },
+    {
+      "scope": "Episode11 opening, f478, f1074 and subsequent scenes",
+      "status": "requested_change",
+      "summary": "User questions premature IHSG opening, reports warning overlap f478, rejects flat boxes/type and repeated left-aligned layouts f1074 onward. Wants crafted depth, texture, gradient/light/shadow and creative camera/crop/angle/transition inspired by two supplied videos. Preserve their background edit.",
+      "evidence": "../../../episodes/011-ihsg-di-persimpangan/analysis/revision/direction.md"
+    },
+    {
+      "scope": "Revision workflow and assets",
+      "status": "requested_change",
+      "summary": "User requests economical focused verification, manual heavy review when needed, and discussion before any image generation or new illustrative asset. No export request.",
+      "evidence": "../../../episodes/011-ihsg-di-persimpangan/analysis/revision/direction.md"
+    },
+    {
+      "scope": "30 November user-directed visual revision",
+      "status": "reported_fixed",
+      "summary": "T01-T04 andT08 revised by serial native designers; premature IHSG hidden, f478 cleared, dossier/210 percent/amounts/reform/index/Wangsit material and choreography improved. Shared paper upgraded. Independent sampled reviews and focused episode checks pass; no full perceptual playback claim or final user approval.",
+      "evidence": "../../../episodes/011-ihsg-di-persimpangan/analysis/revision/review.md"
+    },
+    {
+      "scope": "T05 Ajaib focus,01:29.24",
+      "status": "reported_fixed",
+      "summary": "User requested full black overlay before estimate and questioned persistent Funds. Added90percent backdrop preceding hero, permanent Funds/SmallCap exit, clean card/backdrop exit before nexttitle. User layout edits preserved. Scoped lint/editor and native sampled review pass; no perceptual playback claim.",
+      "evidence": "../../../episodes/011-ihsg-di-persimpangan/analysis/tickets/T05/focus-critic.md"
+    }
+  ]
+}
